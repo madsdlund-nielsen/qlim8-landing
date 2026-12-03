@@ -44,7 +44,7 @@ export interface ContactCopy {
 export const CONTACT_COPY: ContactCopy = {
   hero: {
     title: "Ring, skriv eller tag en uformel snak",
-    subtitle: "Du vælger selv, hvordan vi taler sammen. Ring direkte på +45 93 90 13 84, skriv en besked her på siden, eller vælg Book en demo i formularen, hvis du vil have en uformel snak på 15 minutter om din virksomhed. Der sidder ingen telefonsælgere hos os.",
+    subtitle: "Du vælger selv, hvordan vi taler sammen. Ring direkte på +45 93 90 13 84, skriv en besked her på siden, eller vælg Book en demo i formularen, hvis du vil have en uformel snak på 30 minutter om din virksomhed. Der sidder ingen telefonsælgere hos os.",
   },
   form: {
     title: "Skriv en besked eller book en snak",
@@ -70,7 +70,7 @@ export const CONTACT_COPY: ContactCopy = {
         body: "Har du stillet et spørgsmål, vender vi tilbage hurtigst muligt. Vi svarer i åbningstiden, mandag til fredag mellem 9 og 17. Skriver du i weekenden, hører du fra os på en hverdag.",
       },
       {
-        title: "En uformel snak på 15 minutter",
+        title: "En uformel snak på 30 minutter",
         body: "Har du valgt Book en demo, kontakter vi dig for at aftale et tidspunkt. Vi viser qlim8 med udgangspunkt i din virksomhed og svarer på det, du er i tvivl om. Du forpligter dig ikke til noget.",
       },
     ],

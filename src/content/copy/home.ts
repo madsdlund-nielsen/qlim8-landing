@@ -144,7 +144,7 @@ export const HOME_COPY: HomeCopy = {
     subtitle:
       "Du behøver ikke være ekspert i regler og udledninger for at levere et troværdigt klimaregnskab. qlim8 samler automatisk tallene fra de systemer, du allerede bruger i hverdagen, og guider dig sikkert igennem resten. Vi hjælper dig personligt i mål, så du kan stå inde for resultatet.",
     primaryCta: { label: "Kom gratis i gang, helt uden binding", href: "/priser" },
-    secondaryCta: { label: "Tag en uformel snak (Book 15 min)", href: DEMO_HREF },
+    secondaryCta: { label: "Tag en uformel snak (Book 30 min)", href: DEMO_HREF },
     trustLine: STANDARD_TRUST,
     microLine: STANDARD_MICRO,
     imageAlt: "Lys kontorplads i dagslys med bærbar, notesblok, kaffekop og plante",
@@ -340,7 +340,7 @@ export const HOME_COPY: HomeCopy = {
       personRole: "Stifter og civilingeniør i energiteknologi",
       phoneLine: `Ring direkte til mig på ${PHONE_DISPLAY}`,
       emailLine: "Eller skriv til kontakt@qlim8.com",
-      cta: { label: "Book en uformel gennemgang (15 min)", href: DEMO_HREF },
+      cta: { label: "Book en uformel gennemgang (30 min)", href: DEMO_HREF },
     },
   },
   faq: {

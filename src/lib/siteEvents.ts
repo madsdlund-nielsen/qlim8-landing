@@ -21,6 +21,7 @@ export const SITE_EVENT_NAMES = [
   "demo_cta_clicked",
   "demo_dialog_opened",
   "demo_requested",
+  "demo_details_sent",
   "dma_started",
   "dma_halfway",
   "dma_completed",

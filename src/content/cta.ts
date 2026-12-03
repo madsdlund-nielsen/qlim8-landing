@@ -11,8 +11,10 @@
 // (to a calendar tool, say) is a one-line change. A demo CTA is a plain link to
 // DEMO_HREF; DemoDialog (src/components/public/DemoDialog.tsx) intercepts a
 // click on it, bundled and CMS-published copy alike, and opens the demo dialog:
-// name and e-mail, then the number of employees. Up to nine goes to the film on
-// /demo (DEMO_VIDEO_HREF), ten or more to the calendar page the app names. `scripts/check-sales-led.mjs`
+// e-mail (the lead is saved at once), then the booking calendar embedded
+// (DEMO_BOOKING_EMBED_URL), then name and company, then the number of
+// employees, and a thank-you with the film on /demo (DEMO_VIDEO_HREF) as an
+// extra. `scripts/check-sales-led.mjs`
 // fails `npm run lint` when a package price, a signup or checkout link or a
 // trial appears in the bundled copy; `scripts/check-cms-copy.mjs` does the
 // same for CMS-published copy.
@@ -28,13 +30,31 @@ export const DEMO_LABEL = "Book demo";
 
 export const CONTACT_HREF = "/kontakt";
 
-/** The film of the platform, where a company with fewer than ten employees is sent (app/demo). */
+/** The film of the platform (app/demo), offered on the demo dialog's thank-you step. */
 export const DEMO_VIDEO_HREF = "/demo";
 
 /**
- * The employee bands of the demo dialog: the same four as the app's slide-in
- * ("Hvor mange ansatte er I?"), with the same values. A small company (the
- * first band) sees the film; the others book a time in the calendar.
+ * The 30-minute demo, as a Google Calendar appointment page. The short link is
+ * the one to share and to open in a new tab; DemoDialog shows it as the
+ * fallback under the embedded calendar.
+ */
+export const DEMO_BOOKING_URL = "https://calendar.app.google/HSQwvVG7s883GQwg6";
+
+/**
+ * The same appointment page in its embeddable form: the short link's redirect
+ * target, with `gv=true`, which Google serves to a frame. DemoDialog frames it
+ * on step 2, which is why nginx.conf allows `frame-src https://calendar.google.com`.
+ * If the booking page is replaced, change both addresses: the short link
+ * redirects to the long one.
+ */
+export const DEMO_BOOKING_EMBED_URL =
+  "https://calendar.google.com/calendar/appointments/schedules/AcZssZ0JS-HxukBKXIS-Md1fHXIibsTPMEmvJGiFSw5xu6YxOH1GDvWFYqGEv2rbqNUlzAa3EQC_5nMC?gv=true";
+
+/**
+ * The employee bands of the demo dialog (the last question, "Antal ansatte"):
+ * the same four as the app's slide-in ("Hvor mange ansatte er I?"), with the
+ * same values. The band is sent to the app with the other details, and no
+ * band leads anywhere different: everyone books a time in the calendar.
  */
 export const EMPLOYEE_BANDS = [
   { value: "1-9", label: "1-9 ansatte" },
@@ -43,7 +63,6 @@ export const EMPLOYEE_BANDS = [
   { value: "250+", label: "250 eller flere ansatte" },
 ] as const;
 export type EmployeeBand = (typeof EMPLOYEE_BANDS)[number]["value"];
-export const SMALL_COMPANY_BAND: EmployeeBand = "1-9";
 
 export const PHONE_DISPLAY = "+45 93 90 13 84";
 export const PHONE_HREF = "tel:+4593901384";

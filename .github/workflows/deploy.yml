@@ -118,4 +118,14 @@ jobs:
             fi
             docker compose pull web
             docker compose up -d --no-build
+            # nginx.conf is a single-file bind mount that nginx only re-reads
+            # when the container reloads (every 6 hours), and scp may leave the
+            # container holding the old inode. So when the file changed since
+            # the last deploy, restart the container (a missing marker counts
+            # as changed) and record the new checksum.
+            NGINX_SUM="$(sha256sum nginx.conf | cut -d' ' -f1)"
+            if [ "$(cat .nginx.conf.sha 2>/dev/null || true)" != "$NGINX_SUM" ]; then
+              docker compose restart nginx
+              printf '%s\n' "$NGINX_SUM" > .nginx.conf.sha
+            fi
             docker image prune -f
