@@ -187,6 +187,7 @@
         "Offentlig profil & Brag Board badge",
         "Reduktionsmål på hele scopes, med i VS-rapportens C3",
         "Reduktionstiltag: egne tiltag, pakker og overgangsplan",
+        "Politikker",
         "VS Udvidet-rapport",
         "MCP-adgang",
         "Slack/Teams-notifikationer",
@@ -213,7 +214,7 @@
         },
         {
           "label": "Politikker",
-          "status": "planned"
+          "status": "live"
         },
         {
           "label": "VS Udvidet-rapport",
@@ -693,6 +694,19 @@
           "free": false,
           "starter": false,
           "premium": false,
+          "business": true,
+          "enterprise": true
+        }
+      },
+      {
+        "key": "policies",
+        "label": "Politikker",
+        "status": "live",
+        "group": "functions",
+        "cells": {
+          "free": false,
+          "starter": false,
+          "premium": true,
           "business": true,
           "enterprise": true
         }
@@ -1264,7 +1278,7 @@
           {
             "key": "policies",
             "label": "Politikker",
-            "status": "planned",
+            "status": "live",
             "group": "functions",
             "cells": {
               "free": false,
