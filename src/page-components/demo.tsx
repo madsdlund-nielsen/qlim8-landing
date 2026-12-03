@@ -6,8 +6,8 @@ import { FREE_START_CTA, MEMBERSHIP_HREF, STANDARD_MICRO, STANDARD_TRUST } from 
 import { fetchPublicPackages } from "@/lib/packages";
 import { freeStartHref, isSelfServe } from "@/lib/packageView";
 
-// /demo: the film of the platform, where the demo dialog sends a company with
-// fewer than ten employees (src/components/public/DemoDialog.tsx). The film is
+// /demo: the film of the platform, which the demo dialog offers on its
+// thank-you step once a time is booked (src/components/public/DemoDialog.tsx). The film is
 // the app's own (qlim8-app, demo/qlim8-demo.mp4), copied into public/demo with
 // its poster. It is the app's own film, with made-up demo data.
 const VIDEO_SRC = "/demo/qlim8-demo.mp4";

@@ -308,13 +308,36 @@ The other ways in stay: **Book demo** (`DEMO_HREF`, `/kontakt?emne=demo`; a
 plain link, so the contact form with "Book en demo" preselected is the no-JS
 fallback). With JavaScript `DemoDialog` (`src/components/public/DemoDialog.tsx`,
 mounted once in `app/layout.tsx`) catches a click on any such link in the capture
-phase, bundled and CMS-published copy alike, and opens a dialog instead: name and
-e-mail, then "Hvor mange ansatte er I?" in the app slide-in's four bands
-(`EMPLOYEE_BANDS`). `1-9` goes to `/demo` (`DEMO_VIDEO_HREF`, the film
-`public/demo/qlim8-demo.mp4`, copied from qlim8-app's `demo/`); `10-49` and up
-shows the Google Calendar booking page the app names as `bookingUrl` in its
-answer to `POST /api/contact` (linked, never framed: the CSP has no `frame-src`).
-The lead is posted either way, and the film is never held back by it. A demo CTA
+phase, bundled and CMS-published copy alike, and opens a dialog instead, in
+four steps ("Trin X af 4") and a thank-you. (1) The e-mail alone, posted at once
+to `POST /api/contact` (`topic: "demo"`, no name), so a visitor who never
+finishes is still a lead; the app answers with the lead's `id`. (2) The booking
+calendar, framed: `DEMO_BOOKING_EMBED_URL` in `src/content/cta.ts` (the Google
+Calendar appointment page in its embeddable `?gv=true` form, the redirect target
+of the short link), with `DEMO_BOOKING_URL` (the short link) under it as "Åbn
+kalenderen i en ny fane", the way out when the frame does not load. The booking
+itself happens inside Google's page, which asks for name and e-mail again; the
+dialog cannot see it, so "Fortsæt" is always available and the thank-you never
+claims a time was booked. (3) Name, company and phone, held in the browser only.
+(4) Number of employees (`EMPLOYEE_BANDS`, the app slide-in's four bands, now a
+select) and job title, sent with step 3's fields to the lead
+(`POST /api/contact/<id>/details`, through the same-origin proxy
+`app/api/contact/[id]/details/route.ts`, which rejects a non-UUID id with 404 and
+forwards to qlim8-app's `POST /api/public/contact/<id>/details`; the payload is
+built by `detailsPayload`). Closing the dialog on step 4 sends what is filled in
+once (`keepalive`), and a failed details request never blocks step 5: the
+booking is what matters. (5) Thanks, with the film on `/demo` (`DEMO_VIDEO_HREF`,
+`public/demo/qlim8-demo.mp4`, copied from qlim8-app's `demo/`) offered as an
+extra and the phone number. An app that predates the lead `id` skips the details
+request. Events: `demo_dialog_opened`, `demo_requested` (step 1), and
+`demo_details_sent` with the band (step 4); add a name to `SITE_EVENT_NAMES` in
+qlim8-app's `shared/siteEvents.ts` first. **The frame needs the CSP:**
+`nginx.conf` has `frame-src https://calendar.google.com`, and the nginx
+container only re-reads that file when it reloads (every 6 hours) and a
+single-file bind mount can keep the old inode after the copy, so `deploy.yml`
+compares the checksum of `nginx.conf` with `.nginx.conf.sha` on the host and
+restarts the nginx container when it changed. A demo lasts 30 minutes; copy that
+names the length says 30. A demo CTA
 needs no code: write the link as `DEMO_HREF` (the rule is `isDemoHref` in
 `src/lib/demoDialog.ts`, tested in `demoDialog.test.ts`); `openDemoDialog()`
 opens it from a button. **The contact form** on

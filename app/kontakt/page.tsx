@@ -11,7 +11,7 @@ export const revalidate = 300;
 export const metadata: Metadata = {
   title: "Kontakt: ring, skriv eller tag en uformel snak",
   description:
-    "Ring direkte på +45 93 90 13 84, skriv til os, eller book en uformel snak på 15 minutter. Ingen telefonsælgere, bare et menneske, der kender qlim8.",
+    "Ring direkte på +45 93 90 13 84, skriv til os, eller book en uformel snak på 30 minutter. Ingen telefonsælgere, bare et menneske, der kender qlim8.",
   alternates: { canonical: "https://qlim8.com/kontakt" },
   openGraph: {
     title: "Kontakt qlim8: ring, skriv eller tag en snak",

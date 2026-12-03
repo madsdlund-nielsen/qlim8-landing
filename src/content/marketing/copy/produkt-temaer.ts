@@ -23,7 +23,7 @@ export const PRODUKT_HUB_COPY: MarketingHubCopy = {
       href: PRISER,
     },
     secondaryCta: {
-      label: "Tag en uformel snak (Book 15 min)",
+      label: "Tag en uformel snak (Book 30 min)",
       href: DEMO_HREF,
     },
     imageUrl: "",
@@ -82,7 +82,7 @@ export const PRODUKT_HUB_COPY: MarketingHubCopy = {
     phoneLine: "Ring direkte til mig på +45 93 90 13 84",
     emailLine: "Eller skriv til kontakt@qlim8.com",
     cta: {
-      label: "Book en uformel gennemgang (15 min)",
+      label: "Book en uformel gennemgang (30 min)",
       href: DEMO_HREF,
     },
   },
@@ -111,7 +111,7 @@ export const PRODUKT_HUB_COPY: MarketingHubCopy = {
       href: PRISER,
     },
     secondary: {
-      label: "Tag en uformel snak (Book 15 min)",
+      label: "Tag en uformel snak (Book 30 min)",
       href: DEMO_HREF,
     },
     trustLine: [

@@ -1,8 +1,7 @@
 // The pure parts of the demo dialog (src/components/public/DemoDialog.tsx),
 // kept apart so they can be tested without a browser: which link the dialog
-// takes over, where an employee band leads, and which booking address is safe
-// to show.
-import { DEMO_HREF, EMPLOYEE_BANDS, SMALL_COMPANY_BAND, type EmployeeBand } from "../content/cta.ts";
+// takes over, what a lead id looks like, and what the details step sends.
+import { DEMO_HREF, EMPLOYEE_BANDS, type EmployeeBand } from "../content/cta.ts";
 
 /** Dispatched on window by openDemoDialog(); DemoDialog listens for it. */
 export const OPEN_DEMO_DIALOG_EVENT = "qlim8:open-demo-dialog";
@@ -36,24 +35,47 @@ export function isDemoHref(href: string | null | undefined, base: string): boole
   return path === target.pathname && url.searchParams.get("emne") === target.searchParams.get("emne");
 }
 
-/** Where a band leads: the film for the smallest companies, the calendar for the rest. */
-export function routeForBand(band: string): "video" | "booking" {
-  return band === SMALL_COMPANY_BAND ? "video" : "booking";
-}
-
 export function isEmployeeBand(value: string): value is EmployeeBand {
   return EMPLOYEE_BANDS.some((b) => b.value === value);
 }
 
-/** The booking address from the app's answer, only when it is an https URL. */
-export function safeBookingUrl(value: unknown): string | null {
-  if (typeof value !== "string") return null;
-  try {
-    const url = new URL(value.trim());
-    return url.protocol === "https:" ? url.href : null;
-  } catch {
-    return null;
-  }
+/** The id the app gives a saved lead (a UUID), which the details step addresses. */
+export function isLeadId(value: unknown): value is string {
+  return typeof value === "string" && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(value);
+}
+
+export interface DemoDetailsInput {
+  name?: string;
+  company?: string;
+  phone?: string;
+  band?: string;
+  jobTitle?: string;
+}
+
+export interface DemoDetailsPayload {
+  name?: string;
+  company?: string;
+  phone?: string;
+  employees?: EmployeeBand;
+  jobTitle?: string;
+}
+
+/**
+ * The fields of the details step as the app takes them: trimmed, an empty one
+ * left out, and the number of employees only when it is one of the bands.
+ */
+export function detailsPayload(input: DemoDetailsInput): DemoDetailsPayload {
+  const out: DemoDetailsPayload = {};
+  const name = input.name?.trim();
+  const company = input.company?.trim();
+  const phone = input.phone?.trim();
+  const jobTitle = input.jobTitle?.trim();
+  if (name) out.name = name;
+  if (company) out.company = company;
+  if (phone) out.phone = phone;
+  if (input.band && isEmployeeBand(input.band)) out.employees = input.band;
+  if (jobTitle) out.jobTitle = jobTitle;
+  return out;
 }
 
 /** A deliberately loose e-mail check: something@something.tld, no spaces. The app validates for real. */

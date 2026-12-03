@@ -21,7 +21,7 @@ const node = {
   defaults: {},
 } as never;
 
-const cta = { label: "Book en uformel gennemgang (15 min)", href: "/kontakt?emne=demo" };
+const cta = { label: "Book en uformel gennemgang (30 min)", href: "/kontakt?emne=demo" };
 const full = {
   hero: { title: "Overskrift", subtitle: "Undertekst", primaryCta: cta },
   reassurance: { title: "Det er ikke svært", body: "Du kommer trygt i gang." },
@@ -66,7 +66,7 @@ test("every new block has a plain markdown rendering", () => {
   assert.match(md, /## Tryghed\n\n- \*\*Danske data\*\*: Ingen gæt/);
   assert.match(md, /### Selv\n\nDu styrer\n\n- a\n- b/);
   assert.match(md, /### Metoden\n\nFaktorerne kommer fra Klimakompasset\./);
-  assert.match(md, /## Vil du snakke\?\n\nJeg hjælper gerne\.\n\nMads, Stifter {2}\nRing på \+45 93 90 13 84 {2}\nSkriv til kontakt@qlim8\.com\n\n\[Book en uformel gennemgang \(15 min\)\]\(https:\/\/qlim8\.com\/kontakt\?emne=demo\)/);
+  assert.match(md, /## Vil du snakke\?\n\nJeg hjælper gerne\.\n\nMads, Stifter {2}\nRing på \+45 93 90 13 84 {2}\nSkriv til kontakt@qlim8\.com\n\n\[Book en uformel gennemgang \(30 min\)\]\(https:\/\/qlim8\.com\/kontakt\?emne=demo\)/);
   assert.match(md, /> Det virker\.\n\nKari, Mester/);
   assert.match(md, /## Vi bygger på det, du har\n\nSystemer: .*Dinero.*\n\nLogoer tilhører deres ejere/);
 });

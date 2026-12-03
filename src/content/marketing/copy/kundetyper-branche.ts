@@ -24,7 +24,7 @@ export const KUNDETYPER_HUB_COPY: MarketingHubCopy = {
       href: PRISER,
     },
     secondaryCta: {
-      label: "Tag en uformel snak (Book 15 min)",
+      label: "Tag en uformel snak (Book 30 min)",
       href: DEMO_HREF,
     },
     // Bundled while the app cannot serve CMS images (app.qlim8.com/api/cms/assets
@@ -86,7 +86,7 @@ export const KUNDETYPER_HUB_COPY: MarketingHubCopy = {
     phoneLine: "Ring direkte til mig på +45 93 90 13 84",
     emailLine: "Eller skriv til kontakt@qlim8.com",
     cta: {
-      label: "Book en uformel gennemgang (15 min)",
+      label: "Book en uformel gennemgang (30 min)",
       href: DEMO_HREF,
     },
   },
@@ -136,7 +136,7 @@ export const KT_BYGGERI: MarketingPageCopy = {
       href: PRISER,
     },
     secondaryCta: {
-      label: "Tag en uformel snak på 15 minutter",
+      label: "Tag en uformel snak på 30 minutter",
       href: DEMO_HREF,
     },
     imageUrl: "",
@@ -253,7 +253,7 @@ export const KT_BYGGERI: MarketingPageCopy = {
     phoneLine: "Ring direkte til mig på +45 93 90 13 84",
     emailLine: "Eller skriv til kontakt@qlim8.com",
     cta: {
-      label: "Book en uformel snak på 15 minutter",
+      label: "Book en uformel snak på 30 minutter",
       href: DEMO_HREF,
     },
   },
@@ -298,7 +298,7 @@ export const KT_BYGGERI: MarketingPageCopy = {
       href: PRISER,
     },
     secondary: {
-      label: "Tag en uformel snak på 15 minutter",
+      label: "Tag en uformel snak på 30 minutter",
       href: DEMO_HREF,
     },
     trustLine: [
@@ -319,7 +319,7 @@ export const KT_TRANSPORT: MarketingPageCopy = {
       href: PRISER,
     },
     secondaryCta: {
-      label: "Tag en uformel snak på 15 minutter",
+      label: "Tag en uformel snak på 30 minutter",
       href: DEMO_HREF,
     },
     imageUrl: "",
@@ -428,7 +428,7 @@ export const KT_TRANSPORT: MarketingPageCopy = {
     phoneLine: "Ring direkte til mig på +45 93 90 13 84",
     emailLine: "Eller skriv til kontakt@qlim8.com",
     cta: {
-      label: "Book 15 minutter med mig",
+      label: "Book 30 minutter med mig",
       href: DEMO_HREF,
     },
   },
@@ -469,7 +469,7 @@ export const KT_TRANSPORT: MarketingPageCopy = {
       href: PRISER,
     },
     secondary: {
-      label: "Tag en uformel snak på 15 minutter",
+      label: "Tag en uformel snak på 30 minutter",
       href: DEMO_HREF,
     },
     trustLine: [
@@ -490,7 +490,7 @@ export const KT_PRODUKTION: MarketingPageCopy = {
       href: PRISER,
     },
     secondaryCta: {
-      label: "Book en uformel gennemgang (15 min)",
+      label: "Book en uformel gennemgang (30 min)",
       href: DEMO_HREF,
     },
     imageUrl: "",
@@ -599,7 +599,7 @@ export const KT_PRODUKTION: MarketingPageCopy = {
     phoneLine: "Ring direkte til mig på +45 93 90 13 84",
     emailLine: "Eller skriv til kontakt@qlim8.com",
     cta: {
-      label: "Book en uformel snak på 15 minutter",
+      label: "Book en uformel snak på 30 minutter",
       href: DEMO_HREF,
     },
   },
@@ -634,13 +634,13 @@ export const KT_PRODUKTION: MarketingPageCopy = {
   },
   closingCta: {
     title: "Få ro på kundekravene, før det næste skema lander",
-    description: "Opret en gratis konto, og se dit klimaregnskab ud fra bogføringen og elmåleren. Eller tag 15 minutter med Mads om jeres produktion.",
+    description: "Opret en gratis konto, og se dit klimaregnskab ud fra bogføringen og elmåleren. Eller tag 30 minutter med Mads om jeres produktion.",
     primary: {
       label: "Kom gratis i gang, helt uden binding",
       href: PRISER,
     },
     secondary: {
-      label: "Book en uformel gennemgang (15 min)",
+      label: "Book en uformel gennemgang (30 min)",
       href: DEMO_HREF,
     },
     trustLine: [
@@ -657,7 +657,7 @@ export const KT_REVISORER: MarketingPageCopy = {
     title: "Klimaregnskaber og VSME-rapporter, der kan efterprøves linje for linje",
     subtitle: "Brug timerne på kontrol og rådgivning frem for datarensning i regneark. qlim8 bygger klimaregnskabet på kundens bogføring, og hver udledningslinje kan spores tilbage til bilaget eller måleraflæsningen.",
     primaryCta: {
-      label: "Book en teknisk gennemgang (20 min)",
+      label: "Book en teknisk gennemgang (30 min)",
       href: DEMO_HREF,
     },
     secondaryCta: {
@@ -791,7 +791,7 @@ export const KT_REVISORER: MarketingPageCopy = {
     phoneLine: "Ring direkte til mig på +45 93 90 13 84",
     emailLine: "Eller skriv til kontakt@qlim8.com",
     cta: {
-      label: "Book en teknisk gennemgang (20 min)",
+      label: "Book en teknisk gennemgang (30 min)",
       href: DEMO_HREF,
     },
   },
@@ -843,9 +843,9 @@ export const KT_REVISORER: MarketingPageCopy = {
   },
   closingCta: {
     title: "Se metoden, før du stoler på tallene",
-    description: "På 20 minutter gennemgår vi faktorhierarkiet, Scope 2 og revisionssporet i platformen.",
+    description: "På 30 minutter gennemgår vi faktorhierarkiet, Scope 2 og revisionssporet i platformen.",
     primary: {
-      label: "Book en teknisk gennemgang (20 min)",
+      label: "Book en teknisk gennemgang (30 min)",
       href: DEMO_HREF,
     },
     secondary: {
