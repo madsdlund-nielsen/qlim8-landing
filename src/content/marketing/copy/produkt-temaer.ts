@@ -36,7 +36,7 @@ export const PRODUKT_HUB_COPY: MarketingHubCopy = {
   },
   intro: {
     heading: "Ét datagrundlag, mange svar",
-    body: "Det hele starter i din bogføring. qlim8 forbindes med e-conomic, Dinero eller Billy og Eloverblik, sorterer fakturalinjerne automatisk, når systemet er sikkert nok, og lægger resten til gennemsyn.\n\nFra det samme grundlag får du overblik, rapporter, VSME-rapporten, revisionsspor, reduktionsmål og en måde at samle dine leverandørers klimarapporter på. Hvad pakkerne indeholder, ser du på prissiden.",
+    body: "Det hele starter i din bogføring. qlim8 forbindes med e-conomic, Dinero eller Billy og Eloverblik, sorterer fakturalinjerne automatisk, når systemet er sikkert nok, og lægger resten til gennemsyn.\n\nFra det samme grundlag får du overblik, rapporter, VS-rapporten (tidl. VSME), revisionsspor, reduktionsmål og en måde at samle dine leverandørers klimarapporter på. Hvad pakkerne indeholder, ser du på prissiden.",
   },
   cardsHeading: "Udforsk platformen",
   cardsSubheading: "Seks områder og ét datagrundlag, fra overblik til færdig rapport.",
@@ -377,7 +377,7 @@ export const PR_RAPPORTERING: MarketingPageCopy = {
       {
         icon: "FileCheck",
         title: "Bygget på anerkendte standarder",
-        body: "Rapporten bygger på VSME og GHG-protokollen, så læseren kan se, hvad tallene er opgjort efter.",
+        body: "Rapporten bygger på VS (tidl. VSME) og GHG-protokollen, så læseren kan se, hvad tallene er opgjort efter.",
       },
       {
         icon: "Eye",
@@ -401,8 +401,8 @@ export const PR_RAPPORTERING: MarketingPageCopy = {
       body: "Hver linje står med dato, kategori, mængde, emissionsfaktor og kilde, så bogholderen og revisoren kan regne efter.",
     },
     {
-      title: "VSME Basic og Comprehensive",
-      body: "Skal du levere en VSME-rapport, laver qlim8 den i både Basic-modulet og Comprehensive-modulet.",
+      title: "VS Basis og Comprehensive",
+      body: "Skal du levere en VS-rapport, laver qlim8 den i både Basis-modulet og Comprehensive-modulet.",
     },
     {
       title: "Mere end CO2",
@@ -419,7 +419,7 @@ export const PR_RAPPORTERING: MarketingPageCopy = {
       },
       {
         title: "Vælg rapport",
-        body: "Vælg PDF i Light, Dark eller Consulting, Excel-rapporten eller VSME-rapporten.",
+        body: "Vælg PDF i Light, Dark eller Consulting, Excel-rapporten eller VS-rapporten.",
       },
       {
         title: "Del den med dem, der spørger",
@@ -444,7 +444,7 @@ export const PR_RAPPORTERING: MarketingPageCopy = {
       {
         a: "Bank",
         b: "Hvad er jeres udledning, og hvad bygger tallene på",
-        c: "Udledningen og metoden: VSME og GHG-protokollen",
+        c: "Udledningen og metoden: VS og GHG-protokollen",
       },
       {
         a: "Investorer",
@@ -454,7 +454,7 @@ export const PR_RAPPORTERING: MarketingPageCopy = {
       {
         a: "Store kunder",
         b: "Jeres tal til deres eget Scope 3",
-        c: "PDF-rapporten, eller jeres VSME Comprehensive-rapport delt gennem qlim8",
+        c: "PDF-rapporten, eller jeres VS Comprehensive-rapport delt gennem qlim8",
       },
       {
         a: "Revisor",
@@ -485,7 +485,7 @@ export const PR_RAPPORTERING: MarketingPageCopy = {
       },
       {
         summary: "Kunder, samarbejdspartnere og Bragboard",
-        body: "Bruger en af dine store kunder selv qlim8, kan de [invitere jer som leverandør](/produkt/leverandoerkaede), og I kan dele jeres VSME Comprehensive-rapport med dem.\n\nUdadtil kan I slå en offentlig profil med et Brag Board-badge til, og inde i qlim8 viser Bragboard de milepæle, I har nået i jeres reduktionsmål.",
+        body: "Bruger en af dine store kunder selv qlim8, kan de [invitere jer som leverandør](/produkt/leverandoerkaede), og I kan dele jeres VS Comprehensive-rapport med dem.\n\nUdadtil kan I slå en offentlig profil med et Brag Board-badge til, og inde i qlim8 viser Bragboard de milepæle, I har nået i jeres reduktionsmål.",
       },
     ],
   },
@@ -551,9 +551,9 @@ export const PR_RAPPORTERING: MarketingPageCopy = {
 
 export const PR_VSME: MarketingPageCopy = {
   hero: {
-    eyebrow: "VSME",
-    title: "VSME-rapporten i Basic eller Comprehensive, bygget på din bogføring",
-    subtitle: "VSME er EFRAG's frivillige standard for bæredygtighedsrapportering til små og mellemstore virksomheder. qlim8 danner rapporten i både Basic-modulet og Comprehensive-modulet ud fra det klimaregnskab, der allerede bygger på din bogføring.",
+    eyebrow: "VS",
+    title: "VS-rapporten i Basis eller Comprehensive, bygget på din bogføring",
+    subtitle: "VS (tidl. VSME) er den frivillige standard for bæredygtighedsrapportering til små og mellemstore virksomheder, udviklet af EFRAG og fastsat af EU-Kommissionen. qlim8 danner rapporten i både Basis-modulet og Comprehensive-modulet ud fra det klimaregnskab, der allerede bygger på din bogføring.",
     primaryCta: {
       label: "Kom gratis i gang, helt uden binding",
       href: PRISER,
@@ -565,15 +565,15 @@ export const PR_VSME: MarketingPageCopy = {
     imageUrl: "",
     imageAlt: "En virksomhedsejer ved et træbord med en kop kaffe læser en rapport på sin bærbare computer",
     trustLine: [
-      "Basic- og Comprehensive-modulet",
-      "Bygget på VSME og GHG-protokollen",
+      "Basis- og Comprehensive-modulet",
+      "Bygget på VS og GHG-protokollen",
       "Hver linje kan spores tilbage til grundlaget",
     ],
     microLine: "Ingen kreditkort påkrævet · Personlig hjælp på +45 93 90 13 84",
   },
   intro: {
-    heading: "Når kunden eller banken beder om en VSME-rapport",
-    body: "Måske har en stor kunde sendt et spørgeskema, eller banken har spurgt til din CO₂-udledning. VSME giver dig ét fælles format at svare i, så du ikke skal lede efter tallene hver gang.\n\nI qlim8 bygger rapporten på det klimaregnskab, du allerede har fra bogføringen. Klimadelen er regnet ud, og de sociale og ledelsesmæssige oplysninger skriver du selv ind.",
+    heading: "Når kunden eller banken beder om en VS-rapport",
+    body: "Måske har en stor kunde sendt et spørgeskema, eller banken har spurgt til din CO₂-udledning. VS giver dig ét fælles format at svare i, så du ikke skal lede efter tallene hver gang.\n\nI qlim8 bygger rapporten på det klimaregnskab, du allerede har fra bogføringen. Klimadelen er regnet ud, og de sociale og ledelsesmæssige oplysninger skriver du selv ind.",
   },
   trust: {
     title: "Det, rapporten hviler på",
@@ -581,7 +581,7 @@ export const PR_VSME: MarketingPageCopy = {
       {
         icon: "FileCheck",
         title: "Bygget på standarderne",
-        body: "Rapporten bygger på VSME og GHG-protokollen.",
+        body: "Rapporten bygger på VS og GHG-protokollen.",
       },
       {
         icon: "Landmark",
@@ -597,8 +597,8 @@ export const PR_VSME: MarketingPageCopy = {
   },
   features: [
     {
-      title: "Basic og Comprehensive",
-      body: "qlim8 danner VSME-rapporten i begge moduler fra det samme klimaregnskab, så I ikke starter forfra.",
+      title: "Basis og Comprehensive",
+      body: "qlim8 danner VS-rapporten i begge moduler fra det samme klimaregnskab, så I ikke starter forfra.",
     },
     {
       title: "Klimadelen fra bogføringen",
@@ -610,7 +610,7 @@ export const PR_VSME: MarketingPageCopy = {
     },
     {
       title: "Excel, som revisoren kan hente",
-      body: "VSME-rapporten dannes som Excel. Revisoren kan downloade den og attestere rapporten.",
+      body: "VS-rapporten dannes som Excel. Revisoren kan downloade den og attestere rapporten.",
     },
     {
       title: "Én rapport til alle modtagere",
@@ -618,22 +618,22 @@ export const PR_VSME: MarketingPageCopy = {
     },
     {
       title: "Start fra en AI-assistent",
-      body: "Gennem qlim8's MCP-server kan en AI-assistent som Claude sætte rapporten i gang. Se integrationssiden [VSME-rapport med AI-agent](/integrationer/vsme-rapport-med-ai-agent).",
+      body: "Gennem qlim8's MCP-server kan en AI-assistent som Claude sætte rapporten i gang. Se integrationssiden [VS-rapport med AI-agent](/integrationer/vsme-rapport-med-ai-agent).",
     },
   ],
   table: {
-    title: "Basic-modulet og Comprehensive-modulet",
-    intro: "Comprehensive er et tillæg oven på Basic, ikke en anden rapport.",
+    title: "Basis-modulet og Comprehensive-modulet",
+    intro: "Comprehensive er et tillæg oven på Basis, ikke en anden rapport.",
     headers: {
       a: "Område",
-      b: "Basic-modulet (B1-B11)",
+      b: "Basis-modulet (B1-B11)",
       c: "Comprehensive-modulet (C1-C9)",
     },
     rows: [
       {
         a: "Hvornår",
-        b: "Grundmodulet, som alle VSME-rapporter indeholder",
-        c: "Når modtageren beder om mere end Basic",
+        b: "Grundmodulet, som alle VS-rapporter indeholder",
+        c: "Når modtageren beder om mere end Basis",
       },
       {
         a: "Virksomheden",
@@ -664,7 +664,7 @@ export const PR_VSME: MarketingPageCopy = {
     note: "Tabellen beskriver standarden. qlim8 regner klimadelen ud fra klimaregnskabet. De øvrige oplysninger indtaster I, dog kan medarbejdertal og FTE hentes fra Zenegy.",
   },
   howItWorks: {
-    title: "Fra bogføring til VSME-rapport",
+    title: "Fra bogføring til VS-rapport",
     intro: "",
     steps: [
       {
@@ -677,34 +677,34 @@ export const PR_VSME: MarketingPageCopy = {
       },
       {
         title: "Dan og del rapporten",
-        body: "Vælg Basic eller Comprehensive efter, hvad modtageren beder om, og del rapporten.",
+        body: "Vælg Basis eller Comprehensive efter, hvad modtageren beder om, og del rapporten.",
       },
     ],
   },
   depth: {
-    title: "VSME i detaljer",
+    title: "VS i detaljer",
     items: [
       {
         summary: "Hvem beder om hvad",
-        body: "Banken spørger typisk til energi, udledning og ledelsesforhold i forbindelse med lån og kredit. Spørg banken, hvilket modul den ønsker.\n\nStørre kunder spørger gennem indkøbsafdelingen, ofte til Scope 1 og 2 og til arbejdsmiljø.\n\nBag mange af spørgsmålene ligger CSRD: store virksomheder skal også opgøre udledningen i deres værdikæde og spørger derfor leverandørerne, også dem, der ikke selv er omfattet. VSME er lavet, så en mindre virksomhed kan svare dem alle med én rapport.",
+        body: "Banken spørger typisk til energi, udledning og ledelsesforhold i forbindelse med lån og kredit. Spørg banken, hvilket modul den ønsker.\n\nStørre kunder spørger gennem indkøbsafdelingen, ofte til Scope 1 og 2 og til arbejdsmiljø.\n\nBag mange af spørgsmålene ligger CSRD: store virksomheder skal også opgøre udledningen i deres værdikæde og spørger derfor leverandørerne, også dem, der ikke selv er omfattet. VS er lavet, så en mindre virksomhed kan svare dem alle med én rapport.\n\nFra regnskabsåret 2027 sætter et værdikædeloft en grænse for, hvad CSRD-virksomheder må kræve af leverandører med højst 1.000 ansatte til deres egen rapportering: kun de datapunkter, der står i bilag II til VS.",
       },
       {
-        summary: "Basic-modulet i praksis",
-        body: "Basic er grundmodulet, og alle VSME-rapporter indeholder det. Udledningen kommer fra klimaregnskabet, hvor elforbruget fra Eloverblik regnes med Energinets data, og brændstof, I selv køber, tæller i Scope 1.\n\nDet øvrige, fx affald, arbejdsulykker og sikkerhedstræning, skriver I ind.",
+        summary: "Basis-modulet i praksis",
+        body: "Basis er grundmodulet, og alle VS-rapporter indeholder det. Udledningen kommer fra klimaregnskabet, hvor elforbruget fra Eloverblik regnes med Energinets data, og brændstof, I selv køber, tæller i Scope 1.\n\nDet øvrige, fx affald, arbejdsulykker og sikkerhedstræning, skriver I ind.",
       },
       {
         summary: "Hvornår Comprehensive er det rigtige",
-        body: "Comprehensive bruges, når modtageren vil vide mere om strategi, reduktionsmål, omstilling og klimarisici.\n\nEr I leverandør til en virksomhed, der bruger qlim8, kan I dele jeres VSME Comprehensive-rapport med kunden, når I har takket ja til kundens invitation.",
+        body: "Comprehensive bruges, når modtageren vil vide mere om strategi, reduktionsmål, omstilling og klimarisici.\n\nEr I leverandør til en virksomhed, der bruger qlim8, kan I dele jeres VS Comprehensive-rapport med kunden, når I har takket ja til kundens invitation.",
       },
       {
         summary: "Når kravene vokser",
-        body: "Rapporten bygger på VSME og GHG-protokollen, så opgørelsen kan bruges igen, hvis kravene vokser.\n\nKlimaregnskabet bag den er det samme, uanset om du sender en VSME-rapport, en ESG-rapport eller et udtræk i Excel. Du skal ikke indsamle tallene forfra.",
+        body: "Rapporten bygger på VS og GHG-protokollen, så opgørelsen kan bruges igen, hvis kravene vokser.\n\nKlimaregnskabet bag den er det samme, uanset om du sender en VS-rapport, en ESG-rapport eller et udtræk i Excel. Du skal ikke indsamle tallene forfra.",
       },
     ],
   },
   contact: {
     title: "Er du i tvivl om, hvilket modul du skal bruge?",
-    body: "Send mig spørgsmålet fra kunden eller banken, så finder vi sammen ud af, om Basic er nok.",
+    body: "Send mig spørgsmålet fra kunden eller banken, så finder vi sammen ud af, om Basis er nok.",
     personName: "Mads Dahlén Lund-Nielsen",
     personRole: "Civilingeniør i energiteknologi og stifter af qlim8",
     phoneLine: "Ring direkte til mig på +45 93 90 13 84",
@@ -715,41 +715,41 @@ export const PR_VSME: MarketingPageCopy = {
     },
   },
   faq: {
-    title: "Spørgsmål om VSME-rapporten",
+    title: "Spørgsmål om VS-rapporten",
     items: [
       {
-        q: "Hvad er forskellen på Basic-modulet og Comprehensive-modulet i VSME?",
-        a: "Basic er grundmodulet med blandt andet energi, udledning i Scope 1 og 2, affald, medarbejdere og korruption. Comprehensive er [et tillæg oven på Basic](/blog/vsme-basis-vs-comprehensive) med blandt andet strategi, reduktionsmål, klimarisici og flere oplysninger om medarbejdere og ledelse. qlim8 danner begge moduler.",
+        q: "Hvad er forskellen på Basis-modulet og Comprehensive-modulet i VS?",
+        a: "Basis er grundmodulet med blandt andet energi, udledning i Scope 1 og 2, affald, medarbejdere og korruption. Comprehensive er [et tillæg oven på Basis](/blog/vsme-basis-vs-comprehensive) med blandt andet strategi, reduktionsmål, klimarisici og flere oplysninger om medarbejdere og ledelse. qlim8 danner begge moduler.",
       },
       {
-        q: "Hvilket VSME-modul skal vi vælge?",
-        a: "Spørg den, der beder om rapporten. Basic er altid grundlaget, og Comprehensive lægges oven i, når en bank, investor eller stor kunde beder om mere.",
+        q: "Hvilket VS-modul skal vi vælge?",
+        a: "Spørg den, der beder om rapporten. Basis er altid grundlaget, og Comprehensive lægges oven i, når en bank, investor eller stor kunde beder om mere.",
       },
       {
-        q: "Hvilke sociale data skal vi selv indtaste til VSME-rapporten?",
+        q: "Hvilke sociale data skal vi selv indtaste til VS-rapporten?",
         a: "Arbejdsulykker, nærved-hændelser, sikkerhedstræning, lærlinge, sygefravær og affald fordelt på fraktioner indtastes i qlim8. Medarbejdertal og FTE kan hentes fra Zenegy, og en løn-CSV kan give medarbejdertal, FTE og køn.",
       },
       {
-        q: "Kan vi gå fra VSME Basic til Comprehensive senere?",
+        q: "Kan vi gå fra VS Basis til Comprehensive senere?",
         a: "Ja. Begge moduler bygger på det samme klimaregnskab i qlim8, så I indsamler ikke klimadata forfra. Comprehensive kræver de ekstra oplysninger, standarden beder om, fx reduktionsmål, omstillingsplan og klimarisici.",
       },
       {
-        q: "Bygger VSME-rapporten i qlim8 på en bankstandard?",
-        a: "Nej. Rapporten bygger på VSME og GHG-protokollen. Har banken særlige ønsker, så spørg, hvilket VSME-modul den vil have.",
+        q: "Bygger VS-rapporten i qlim8 på en bankstandard?",
+        a: "Nej. Rapporten bygger på VS og GHG-protokollen. Har banken særlige ønsker, så spørg, hvilket VS-modul den vil have.",
       },
       {
-        q: "Hvorfor beder kunderne om VSME, når vi ikke er omfattet af CSRD?",
-        a: "Store virksomheder, der rapporterer efter CSRD, skal også opgøre udledningen i deres værdikæde. Derfor spørger de deres leverandører. [VSME giver mindre virksomheder ét format](/blog/hvad-er-vsme-vs), de kan svare alle kunder i.",
+        q: "Hvorfor beder kunderne om VS, når vi ikke er omfattet af CSRD?",
+        a: "Store virksomheder, der rapporterer efter CSRD, skal også opgøre udledningen i deres værdikæde. Derfor spørger de deres leverandører. [VS giver mindre virksomheder ét format](/blog/hvad-er-vsme-vs), de kan svare alle kunder i.",
       },
       {
-        q: "Kan revisoren gennemgå VSME-rapporten?",
-        a: "Ja. Revisoren kan downloade VSME-rapporten som Excel og attestere den, og ID'erne og bilagsreferencerne bag hver linje ligger i revisionspakken.",
+        q: "Kan revisoren gennemgå VS-rapporten?",
+        a: "Ja. Revisoren kan downloade VS-rapporten som Excel og attestere den, og ID'erne og bilagsreferencerne bag hver linje ligger i revisionspakken.",
       },
     ],
   },
   closingCta: {
     title: "Svar kunden og banken med én rapport",
-    description: "Opret en gratis konto og se dit klimaregnskab, eller book en gennemgang af VSME-rapporten.",
+    description: "Opret en gratis konto og se dit klimaregnskab, eller book en gennemgang af VS-rapporten.",
     primary: {
       label: "Kom gratis i gang, helt uden binding",
       href: PRISER,
@@ -860,7 +860,7 @@ export const PR_AUDIT: MarketingPageCopy = {
       {
         a: "Downloade de rapporter, virksomheden har dannet",
         b: "Ja",
-        c: "Også VSME-rapporten som Excel",
+        c: "Også VS-rapporten (tidl. VSME) som Excel",
       },
       {
         a: "Selv eksportere hele udledningsregnskabet til Excel",
@@ -940,7 +940,7 @@ export const PR_AUDIT: MarketingPageCopy = {
       },
       {
         q: "Kan revisoren eksportere hele udledningsregnskabet til Excel?",
-        a: "Nej. Revisoren kan downloade de rapporter, virksomheden har dannet, også VSME-rapporten som Excel, men kan ikke selv eksportere regnearket med alle udregninger. Har revisoren brug for det, eksporterer virksomheden Excel-rapporten og sender den.",
+        a: "Nej. Revisoren kan downloade de rapporter, virksomheden har dannet, også VS-rapporten som Excel, men kan ikke selv eksportere regnearket med alle udregninger. Har revisoren brug for det, eksporterer virksomheden Excel-rapporten og sender den.",
       },
       {
         q: "Hvordan kan man se, om en post i revisionssporet er ændret?",
@@ -1028,7 +1028,7 @@ export const PR_REDUKTION: MarketingPageCopy = {
   features: [
     {
       title: "Mål for kilder, scopes og intensitet",
-      body: "Sæt et mål for en enkelt kilde som diesel eller el, for hele Scope 1 og 2, eller for udledning pr. million kroner i omsætning eller pr. fuldtidsansat. Mål for Scope 1 og 2 kommer med i VSME-rapporten.",
+      body: "Sæt et mål for en enkelt kilde som diesel eller el, for hele Scope 1 og 2, eller for udledning pr. million kroner i omsætning eller pr. fuldtidsansat. Mål for Scope 1 og 2 kommer med i VS-rapporten (tidl. VSME).",
     },
     {
       title: "Målkurve med en lineær sti",
@@ -1051,12 +1051,12 @@ export const PR_REDUKTION: MarketingPageCopy = {
       body: "Linjen for det forventede forløb viser udledningen, hvis du ikke gør mere, og følger Energistyrelsens fremskrevne elfaktor. Planlinjen er forløbet minus tiltagene, og afstanden til målet vises som \"Mangler en plan\".",
     },
     {
-      title: "Omstillingsplan til VSME-rapporten",
+      title: "Omstillingsplan til VS-rapporten",
       body: "Hører du til en branche med stor klimapåvirkning, samler qlim8 dine tiltag med investering, driftsomkostning og delmål for hvert år i en omstillingsplan. Mangler vi din branchekode, spørger vi efter den.",
     },
     {
       title: "Samme tal i appen og i rapporterne",
-      body: "Målene regnes ét sted, så de samme tal står i appen, i rapporterne og på den offentlige profil. Mål for Scope 1 og 2 skrives ind i afsnit C3 i VSME-rapporten, og de tiltag, du har knyttet til dem, kommer med på listen over de vigtigste handlinger.",
+      body: "Målene regnes ét sted, så de samme tal står i appen, i rapporterne og på den offentlige profil. Mål for Scope 1 og 2 skrives ind i afsnit C3 i VS-rapporten, og de tiltag, du har knyttet til dem, kommer med på listen over de vigtigste handlinger.",
     },
     {
       title: "Bragboard og offentlig profil",
@@ -1123,15 +1123,15 @@ export const PR_REDUKTION: MarketingPageCopy = {
     items: [
       {
         summary: "Sådan vælger du basisår, og hvad der sker, hvis det flytter sig",
-        body: "Basisåret, også kaldet baseline, er det år, målet måles imod. GHG-protokollen anbefaler et år med pålidelige data, og at basisåret regnes om, hvis virksomheden ændrer sig væsentligt, fx ved opkøb eller frasalg, eller hvis beregningsmetoden ændres.\n\nI qlim8 skal basisåret være et helt regnskabsår med data i det, målet dækker. Har virksomheden et regnskabsår, der ikke følger kalenderåret, følger målet det, så tallene er de samme som i VSME-rapporten. Det første år med et komplet klimaregnskab er ofte et godt udgangspunkt.\n\nNår målet er sat, ligger basisværdien fast. qlim8 regner basisåret igen på dine nuværende tal og giver besked, hvis det afviger med mere end 5 %, fx efter en opdateret emissionsfaktor eller sene fakturaer. Så kan du genberegne basisåret, og målet flytter med, så den aftalte reduktion står fast. Genberegningen kræver en begrundelse, som [gemmes i revisionssporet](/produkt/audit-trail-og-revisor). Tal med din revisor, før du ændrer et basisår, du har rapporteret på.",
+        body: "Basisåret, også kaldet baseline, er det år, målet måles imod. GHG-protokollen anbefaler et år med pålidelige data, og at basisåret regnes om, hvis virksomheden ændrer sig væsentligt, fx ved opkøb eller frasalg, eller hvis beregningsmetoden ændres.\n\nI qlim8 skal basisåret være et helt regnskabsår med data i det, målet dækker. Har virksomheden et regnskabsår, der ikke følger kalenderåret, følger målet det, så tallene er de samme som i VS-rapporten. Det første år med et komplet klimaregnskab er ofte et godt udgangspunkt.\n\nNår målet er sat, ligger basisværdien fast. qlim8 regner basisåret igen på dine nuværende tal og giver besked, hvis det afviger med mere end 5 %, fx efter en opdateret emissionsfaktor eller sene fakturaer. Så kan du genberegne basisåret, og målet flytter med, så den aftalte reduktion står fast. Genberegningen kræver en begrundelse, som [gemmes i revisionssporet](/produkt/audit-trail-og-revisor). Tal med din revisor, før du ændrer et basisår, du har rapporteret på.",
       },
       {
         summary: "Hvilke mål kan du sætte",
-        body: "Et kategorimål gælder en enkelt kilde i Scope 1 eller 2, fx diesel eller el. Et mål for Scope 1 og 2 samler dem begge og er det, der kommer med i VSME-rapporten. Et intensitetsmål måler udledningen pr. million kroner i omsætning (nominelt) eller pr. fuldtidsansat, så du kan se, om du reducerer, selv om virksomheden vokser. Omsætningen hentes fra dit regnskabsprogram, hvis det er forbundet, ellers skriver du den selv. Antal fuldtidsansatte kommer fra lønsystemet eller indtastes.\n\nÆndrer udledningen sig fra ét år til det næste, deler qlim8 ændringen op for et intensitetsmål: hvor meget skyldes vækst eller lavere aktivitet, og hvor meget skyldes højere eller lavere udledning pr. enhed.\n\n[Scope 3-kategorier](/blog/scope-3-smv-guide) kan få et mål, når mindst 80 % af udledningen i basisåret bygger på målte mængder eller leverandørdata og ikke på indkøbsbeløb. Er en kategori ikke med, viser qlim8 andelen og hvorfor.",
+        body: "Et kategorimål gælder en enkelt kilde i Scope 1 eller 2, fx diesel eller el. Et mål for Scope 1 og 2 samler dem begge og er det, der kommer med i VS-rapporten. Et intensitetsmål måler udledningen pr. million kroner i omsætning (nominelt) eller pr. fuldtidsansat, så du kan se, om du reducerer, selv om virksomheden vokser. Omsætningen hentes fra dit regnskabsprogram, hvis det er forbundet, ellers skriver du den selv. Antal fuldtidsansatte kommer fra lønsystemet eller indtastes.\n\nÆndrer udledningen sig fra ét år til det næste, deler qlim8 ændringen op for et intensitetsmål: hvor meget skyldes vækst eller lavere aktivitet, og hvor meget skyldes højere eller lavere udledning pr. enhed.\n\n[Scope 3-kategorier](/blog/scope-3-smv-guide) kan få et mål, når mindst 80 % af udledningen i basisåret bygger på målte mængder eller leverandørdata og ikke på indkøbsbeløb. Er en kategori ikke med, viser qlim8 andelen og hvorfor.",
       },
       {
         summary: "Grøn strøm flytter ikke målet",
-        body: "Målene følger den lokationsbaserede metode, hvor strømmens udledning er det danske nets gennemsnit og ikke din elaftale. Køb af grøn strøm og oprindelsesgarantier flytter derfor ikke et mål. Det gør lavere forbrug og et renere elnet.\n\nHar du et markedsbaseret tal for Scope 2, kan det stadig stå i VSME-rapporten ved siden af.",
+        body: "Målene følger den lokationsbaserede metode, hvor strømmens udledning er det danske nets gennemsnit og ikke din elaftale. Køb af grøn strøm og oprindelsesgarantier flytter derfor ikke et mål. Det gør lavere forbrug og et renere elnet.\n\nHar du et markedsbaseret tal for Scope 2, kan det stadig stå i VS-rapporten ved siden af.",
       },
       {
         summary: "Fra diesel til el i klimaregnskabet",
@@ -1147,7 +1147,7 @@ export const PR_REDUKTION: MarketingPageCopy = {
       },
       {
         summary: "Omstillingsplan for brancher med stor klimapåvirkning",
-        body: "[VSME-standarden](/blog/hvad-er-vsme-vs) spørger virksomheder i brancher med stor klimapåvirkning, om de har en omstillingsplan. Det gælder blandt andet landbrug, industri, byggeri, handel, transport og ejendomme. Angiv din branchekode, så viser qlim8 planen, hvis den er relevant for dig.\n\nPlanen samler de tiltag, der har reduktionspotentiale, med investering (CapEx), driftsomkostning (OpEx) og delmål for hvert år langs den lige linje fra basisåret til målet.",
+        body: "[VS-standarden](/blog/hvad-er-vsme-vs) spørger virksomheder i brancher med stor klimapåvirkning, om de har en omstillingsplan. Det gælder blandt andet landbrug, industri, byggeri, handel, transport og ejendomme. Angiv din branchekode, så viser qlim8 planen, hvis den er relevant for dig.\n\nPlanen samler de tiltag, der har reduktionspotentiale, med investering (CapEx), driftsomkostning (OpEx) og delmål for hvert år langs den lige linje fra basisåret til målet.",
       },
     ],
   },
@@ -1231,7 +1231,7 @@ export const PR_LEVERANDOER: MarketingPageCopy = {
   hero: {
     eyebrow: "Leverandørkæde og Scope 3",
     title: "Saml leverandørernes klimadata ét sted og i ét format",
-    subtitle: "Invitér leverandørerne enkeltvis eller mange ad gangen fra en CSV- eller Excel-fil. Når de har takket ja, kan de dele deres VSME Comprehensive-rapport med jer, og I kan eksportere oversigten.",
+    subtitle: "Invitér leverandørerne enkeltvis eller mange ad gangen fra en CSV- eller Excel-fil. Når de har takket ja, kan de dele deres VS Comprehensive-rapport (tidl. VSME) med jer, og I kan eksportere oversigten.",
     primaryCta: {
       label: "Kom gratis i gang, helt uden binding",
       href: PRISER,
@@ -1244,14 +1244,14 @@ export const PR_LEVERANDOER: MarketingPageCopy = {
     imageAlt: "En indkøbschef og en leverandør sidder ved et lyst mødebord med kaffe og papirer og taler roligt sammen",
     trustLine: [
       "Invitationer enkeltvis eller i bulk",
-      "VSME Comprehensive som fælles format",
+      "VS Comprehensive som fælles format",
       "PCF og EPD fra leverandørerne",
     ],
     microLine: "Ingen kreditkort påkrævet · Personlig hjælp på +45 93 90 13 84",
   },
   intro: {
     heading: "Klimaregnskabet stopper ikke ved din egen dør",
-    body: "En stor del af udledningen ligger ofte hos dem, du køber af. Derfor spørger flere virksomheder deres leverandører om klimatal, og mange leverandører får de samme spørgsmål fra mange kunder.\n\nI qlim8 kan du invitere dine leverandører og få deres VSME Comprehensive-rapport samlet ét sted. Er du selv leverandør, kan du svare kunden med din egen rapport, når kunden har inviteret dig i qlim8.",
+    body: "En stor del af udledningen ligger ofte hos dem, du køber af. Derfor spørger flere virksomheder deres leverandører om klimatal, og mange leverandører får de samme spørgsmål fra mange kunder.\n\nI qlim8 kan du invitere dine leverandører og få deres VS Comprehensive-rapport samlet ét sted. Er du selv leverandør, kan du svare kunden med din egen rapport, når kunden har inviteret dig i qlim8.",
   },
   trust: {
     title: "Leverandørdata, der kan holde",
@@ -1264,7 +1264,7 @@ export const PR_LEVERANDOER: MarketingPageCopy = {
       {
         icon: "FileCheck",
         title: "Ét fælles format",
-        body: "Leverandøren deler sin VSME Comprehensive-rapport, så svarene følger den samme standard.",
+        body: "Leverandøren deler sin VS Comprehensive-rapport, så svarene følger den samme standard.",
       },
       {
         icon: "ShieldCheck",
@@ -1279,8 +1279,8 @@ export const PR_LEVERANDOER: MarketingPageCopy = {
       body: "Tilføj en leverandør ad gangen, eller importér hele leverandørlisten fra en CSV- eller Excel-fil. Hver leverandør får sin egen invitation.",
     },
     {
-      title: "Delt VSME Comprehensive-rapport",
-      body: "Når leverandøren har takket ja, kan leverandøren dele sin VSME Comprehensive-rapport med jer.",
+      title: "Delt VS Comprehensive-rapport",
+      body: "Når leverandøren har takket ja, kan leverandøren dele sin VS Comprehensive-rapport med jer.",
     },
     {
       title: "PCF og EPD fra leverandørerne",
@@ -1336,7 +1336,7 @@ export const PR_LEVERANDOER: MarketingPageCopy = {
       },
       {
         title: "Leverandøren takker ja og deler",
-        body: "Leverandøren accepterer invitationen og deler sin VSME Comprehensive-rapport med jer.",
+        body: "Leverandøren accepterer invitationen og deler sin VS Comprehensive-rapport med jer.",
       },
       {
         title: "Eksportér oversigten",
@@ -1360,8 +1360,8 @@ export const PR_LEVERANDOER: MarketingPageCopy = {
         body: "En PCF er et produkts klimaaftryk. En EPD er en miljøvaredeklaration efter en standard som EN 15804, som især bruges til byggevarer.\n\nI qlim8 uploades dokumentet som PDF eller XML efter EN 15804/ILCD og godkendes, før det tæller. Når en produktlinje er koblet til en godkendt PCF eller EPD, bruges leverandørens tal i stedet for den generiske faktor.",
       },
       {
-        summary: "VSME Comprehensive som fælles svar",
-        body: "Leverandøren deler den VSME Comprehensive-rapport, leverandøren selv har dannet. Det er den samme rapport til alle kunder, så leverandøren skal ikke svare forskelligt til hver.\n\nFor ordregiveren betyder det, at svarene fra forskellige leverandører følger den samme standard og kan sammenlignes på de samme punkter.",
+        summary: "VS Comprehensive som fælles svar",
+        body: "Leverandøren deler den VS Comprehensive-rapport, leverandøren selv har dannet. Det er den samme rapport til alle kunder, så leverandøren skal ikke svare forskelligt til hver.\n\nFor ordregiveren betyder det, at svarene fra forskellige leverandører følger den samme standard og kan sammenlignes på de samme punkter.",
       },
     ],
   },
@@ -1386,11 +1386,11 @@ export const PR_LEVERANDOER: MarketingPageCopy = {
       },
       {
         q: "Skal leverandøren bruge qlim8 for at dele sine klimatal?",
-        a: "Ja. Delingen sker i qlim8, så leverandøren skal have en konto. Når leverandøren har takket ja til invitationen, kan leverandøren dele sin VSME Comprehensive-rapport med kunden.",
+        a: "Ja. Delingen sker i qlim8, så leverandøren skal have en konto. Når leverandøren har takket ja til invitationen, kan leverandøren dele sin VS Comprehensive-rapport med kunden.",
       },
       {
         q: "Kan vi få leverandørens svar i vores eget spørgeskema?",
-        a: "Nej. qlim8 har ikke eksport skræddersyet til den enkelte kundes spørgeskema. Leverandøren deler sin VSME Comprehensive-rapport, som er den samme til alle kunder, og det er netop pointen med [en fælles standard](/blog/hvad-er-vsme-vs).",
+        a: "Nej. qlim8 har ikke eksport skræddersyet til den enkelte kundes spørgeskema. Leverandøren deler sin VS Comprehensive-rapport, som er den samme til alle kunder, og det er netop pointen med [en fælles standard](/blog/hvad-er-vsme-vs).",
       },
       {
         q: "Hvad er forskellen på en PCF og en EPD?",
@@ -1406,7 +1406,7 @@ export const PR_LEVERANDOER: MarketingPageCopy = {
       },
       {
         q: "Har qlim8 en leverandørportal?",
-        a: "En egentlig leverandørportal er planlagt, men ikke bygget. I dag foregår samarbejdet gennem invitationen og den delte VSME Comprehensive-rapport.",
+        a: "En egentlig leverandørportal er planlagt, men ikke bygget. I dag foregår samarbejdet gennem invitationen og den delte VS Comprehensive-rapport.",
       },
     ],
   },

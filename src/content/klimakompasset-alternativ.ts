@@ -189,7 +189,7 @@ export const artikel: Article = {
       type: 'paragraph',
       text: `qlim8 er det naturlige næste skridt for virksomheder, der har brugt Klimakompasset, fordi qlim8 bruger primært danske kilder, henter data fra bogføringen og Eloverblik, har audit trail på hver beregning og laver VS-rapporten.`,
     },
-    { type: 'h3', text: 'Kan Klimakompasset lave en VS-rapport (VSME)?' },
+    { type: 'h3', text: 'Kan Klimakompasset lave en VS-rapport (tidl. VSME)?' },
     {
       type: 'paragraph',
       text: `Nej, Klimakompasset laver ikke en VS-rapport, men giver datapunkter, der flugter med standarden, i miniberegneren for scope 1 og 2 og under E-nøgletal i den fulde version.`,

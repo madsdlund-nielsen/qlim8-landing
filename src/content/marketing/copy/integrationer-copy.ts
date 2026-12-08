@@ -53,7 +53,7 @@ export const INTEGRATIONER_HUB_COPY: MarketingHubCopy = {
       },
       {
         title: "HR og løn",
-        body: "Medarbejdertal, køn og afdelinger bruges til den sociale del af VSME og ESRS og til nøgletal pr. medarbejder. qlim8 gemmer kun samlede tal, aldrig data om enkeltpersoner.",
+        body: "Medarbejdertal, køn og afdelinger bruges til den sociale del af VS (tidl. VSME) og ESRS og til nøgletal pr. medarbejder. qlim8 gemmer kun samlede tal, aldrig data om enkeltpersoner.",
         bullets: [
           "BambooHR: Beta",
           "Deel: Beta",
@@ -226,7 +226,7 @@ export const IN_ECONOMIC: MarketingPageCopy = {
       {
         title: "4. Færdig rapport",
         body:
-          "Tallene lander i dit klimaregnskab, klar til [VSME-rapporten](/produkt/vsme-rapport), uden et eneste regneark.",
+          "Tallene lander i dit klimaregnskab, klar til [VS-rapporten](/produkt/vsme-rapport) (tidl. VSME), uden et eneste regneark.",
       },
     ],
   },
@@ -245,7 +245,7 @@ export const IN_ECONOMIC: MarketingPageCopy = {
       },
       {
         q: "Henter I salgsfakturaer eller kun udgifter?",
-        a: "Vi henter bookede fakturaer som grundlag for [spend-baserede emissioner](/blog/scope-3-smv-guide). Omsætningstal kan bruges til VSME-nøgletal, men det er dine udgifter, der driver størstedelen af klimaregnskabet.",
+        a: "Vi henter bookede fakturaer som grundlag for [spend-baserede emissioner](/blog/scope-3-smv-guide). Omsætningstal kan bruges til VS-nøgletal, men det er dine udgifter, der driver størstedelen af klimaregnskabet.",
       },
       {
         q: "Skal jeg mappe alle mine konti selv?",
@@ -383,7 +383,7 @@ export const IN_DINERO: MarketingPageCopy = {
       {
         title: "4. Færdig rapport",
         body:
-          "Dine tal ligger klar i klimaregnskabet til [VSME-rapporten](/produkt/vsme-rapport), opdateret dagligt, uden manuelt arbejde.",
+          "Dine tal ligger klar i klimaregnskabet til [VS-rapporten](/produkt/vsme-rapport) (tidl. VSME), opdateret dagligt, uden manuelt arbejde.",
       },
     ],
   },
@@ -509,9 +509,9 @@ export const IN_BILLY: MarketingPageCopy = {
         "Hver postering bærer sit bilagsnummer fra Billy og et stabilt bill-id, der forhindrer dubletter ved gentagne synkroniseringer.",
     },
     {
-      title: "Omsætning til VSME",
+      title: "Omsætning til VS (tidl. VSME)",
       body:
-        "Billy-omsætning kan trækkes ind til VSME-guidens nøgletal, så du ikke skal taste omsætningstal manuelt oveni.",
+        "Billy-omsætning kan trækkes ind til VS-rapportens nøgletal, så du ikke skal taste omsætningstal manuelt oveni.",
     },
     {
       title: "Spor i revisions-panelet",
@@ -540,7 +540,7 @@ export const IN_BILLY: MarketingPageCopy = {
       {
         title: "4. Færdig rapport",
         body:
-          "Tallene ligger klar i klimaregnskabet til [VSME-rapportering](/produkt/vsme-rapport), uden Excel-upload og uden manuel indtastning.",
+          "Tallene ligger klar i klimaregnskabet til [VS-rapportering](/produkt/vsme-rapport), uden Excel-upload og uden manuel indtastning.",
       },
     ],
   },
@@ -570,8 +570,8 @@ export const IN_BILLY: MarketingPageCopy = {
         a: "Billy-sync køres i dag manuelt med \"Synk nu\" (eller når din kvote genoptager). Til forskel fra Dinero er der endnu ikke periodisk auto-sync, men du kan synke, når du har brug for friske tal.",
       },
       {
-        q: "Kan jeg bruge Billy-tal til min VSME-rapport?",
-        a: "Ja. Ud over udgifter kan din Billy-omsætning trækkes ind til VSME-guidens nøgletal, så du ikke skal taste omsætning manuelt oveni klimaregnskabet.",
+        q: "Kan jeg bruge Billy-tal til min VS-rapport?",
+        a: "Ja. Ud over udgifter kan din Billy-omsætning trækkes ind til VS-rapportens nøgletal, så du ikke skal taste omsætning manuelt oveni klimaregnskabet.",
       },
       {
         q: "Hvad koster Billy-integrationen?",
@@ -671,7 +671,7 @@ export const IN_APPELSIN: MarketingPageCopy = {
       {
         title: "3. Færdig rapport",
         body:
-          "Tallene lander i klimaregnskabet, klar til VSME-rapporten.",
+          "Tallene lander i klimaregnskabet, klar til VS-rapporten (tidl. VSME).",
       },
     ],
   },
@@ -831,7 +831,7 @@ export const IN_ELOVERBLIK: MarketingPageCopy = {
       {
         title: "4. Færdig rapport",
         body:
-          "Præcist elforbrug står klar i klimaregnskabet til [VSME-rapporten](/produkt/vsme-rapport), uden en eneste manuel kWh.",
+          "Præcist elforbrug står klar i klimaregnskabet til [VS-rapporten](/produkt/vsme-rapport) (tidl. VSME), uden en eneste manuel kWh.",
       },
     ],
   },
@@ -899,7 +899,7 @@ export const IN_REST_API: MarketingPageCopy = {
   intro: {
     heading: "Dine klimadata, der hvor dine andre systemer er",
     body:
-      "Nogle gange skal tallene ikke bare stå i qlim8: de skal ind i dit BI-værktøj, din datawarehouse eller et internt dashboard. Med qlim8's REST API henter du scope 1-3-data, leverandørrapporter og hele VSME-eksporter programmatisk under en versioneret /api/v1-overflade. Det er JSON over HTTPS med Bearer-token-auth, cursor-paginering og en fuld OpenAPI 3.1-spec, så din klient kan genereres automatisk. API-nøgler kan begrænses til specifikke scopes: fx emissions:read eller reports:generate, og alle mutating-calls skrives i audit-loggen. Med webhooks kan du abonnere på hændelser, så dine systemer reagerer, når data ændrer sig, i stedet for at polle. Se den fulde oversigt af REST og MCP på /api.",
+      "Nogle gange skal tallene ikke bare stå i qlim8: de skal ind i dit BI-værktøj, din datawarehouse eller et internt dashboard. Med qlim8's REST API henter du scope 1-3-data, leverandørrapporter og hele VS-eksporter (tidl. VSME) programmatisk under en versioneret /api/v1-overflade. Det er JSON over HTTPS med Bearer-token-auth, cursor-paginering og en fuld OpenAPI 3.1-spec, så din klient kan genereres automatisk. API-nøgler kan begrænses til specifikke scopes: fx emissions:read eller reports:generate, og alle mutating-calls skrives i audit-loggen. Med webhooks kan du abonnere på hændelser, så dine systemer reagerer, når data ændrer sig, i stedet for at polle. Se den fulde oversigt af REST og MCP på /api.",
     bullets: [
       "Versioneret /api/v1 med OpenAPI 3.1-spec og cursor-paginering.",
       "Scope-begrænsede Bearer-nøgler (emissions:read, reports:generate, webhooks:manage m.fl.).",
@@ -1134,9 +1134,9 @@ export const IN_MCP: MarketingPageCopy = {
         "Hvert tool kræver et scope, og manglende scope giver en tydelig fejl. Write-tools skrives i den tamper-evidente audit-kæde med markeringen \"via mcp\".",
     },
     {
-      title: "VSME-rapporten kan startes fra chatten",
+      title: "VS-rapporten kan startes fra chatten",
       body:
-        "generate_report sætter en VSME Basis eller Comprehensive-rapport i gang for et rapportår, og get_report_status følger jobbet til filen er klar. Assistenten kan også hente Scope 3 delt op på [GHG-protokollens 15 kategorier](/blog/scope-3-smv-guide), den samme opdeling EFRAG-arket udfyldes med. Se /integrationer/vsme-rapport-med-ai-agent.",
+        "generate_report sætter en VS-rapport (tidl. VSME) i gang for et rapportår, som Basis eller Basis og Comprehensive efter virksomhedens valg i appen, og get_report_status følger jobbet til filen er klar. Nye VSME-rapporter kan ikke længere laves. Assistenten kan også hente Scope 3 delt op på [GHG-protokollens 15 kategorier](/blog/scope-3-smv-guide), den samme opdeling EFRAG-skabelonen udfyldes med. Se /integrationer/vsme-rapport-med-ai-agent.",
     },
   ],
   howItWorks: {
@@ -1160,7 +1160,7 @@ export const IN_MCP: MarketingPageCopy = {
       {
         title: "4. Færdig rapport",
         body:
-          "Resultatet lander i qlim8, klar til VSME-rapporten, med hvert write sporet i audit-loggen.",
+          "Resultatet lander i qlim8, klar til VS-rapporten, med hvert write sporet i audit-loggen.",
       },
     ],
   },
@@ -1190,8 +1190,8 @@ export const IN_MCP: MarketingPageCopy = {
         a: "De 31 tools spænder fra emissions-opslag (get_emissions_summary, get_emissions_by_category, get_emissions_by_scope3_category), aktiviteter og rapporter til leverandører, mål og deres fremdrift, tiltag, emissionsfaktorer, PCF-records, afdelinger og webhooks. Den fulde liste med scopes står i /docs/mcp-tools.",
       },
       {
-        q: "Kan assistenten hjælpe med VSME-rapporten?",
-        a: "Ja. Den kan hente alle tallene rapporten bygger på, altså Scope 1-3, energiforbrug og Scope 3 pr. GHG-kategori, og den kan starte selve rapporten med generate_report for VSME Basis, VSME BP eller VSME Comprehensive. De narrative afsnit om politikker, risici og governance udfylder I fortsat selv. Der er en side om det på /integrationer/vsme-rapport-med-ai-agent.",
+        q: "Kan assistenten hjælpe med VS-rapporten?",
+        a: "Ja. Den kan hente alle tallene rapporten bygger på, altså Scope 1-3, energiforbrug og Scope 3 pr. GHG-kategori, og den kan starte selve VS-rapporten med generate_report (Basis, eller Basis og Comprehensive, efter hvad virksomheden har valgt i appen). Nye VSME-rapporter kan ikke længere laves. De narrative afsnit om politikker, risici og governance udfylder I fortsat selv. Der er en side om det på /integrationer/vsme-rapport-med-ai-agent.",
       },
       {
         q: "Er det sikkert at lade en agent ændre data?",
@@ -1213,19 +1213,19 @@ export const IN_MCP: MarketingPageCopy = {
 };
 
 // ---------------------------------------------------------------------------
-// VSME-rapportering via AI-agent
+// VS-rapportering via AI-agent
 // ---------------------------------------------------------------------------
-// The page that owns the VSME x MCP intersection. It exists because the two
-// entities never met anywhere on the site: the VSME product pages rendered no
-// mention of MCP at all, and the MCP page mentioned VSME four times in passing,
-// so a model asked for "dansk VSME-software med MCP-server" had no single
+// The page that owns the VS x MCP intersection. It exists because the two
+// entities never met anywhere on the site: the VS product pages rendered no
+// mention of MCP at all, and the MCP page mentioned VS four times in passing,
+// so a model asked for "dansk VS-software med MCP-server" had no single
 // document to anchor on.
 //
 // Ground truth for every claim below:
 //   docs/da/integrations/mcp-overview.md          (transport, auth, 31 tools)
 //   qlim8-app server/mcp/lib/catalog.ts           (tool names and scopes)
-//   qlim8-app server/reports/vsme.ts              (what a VSME report contains)
-//   qlim8-app shared/subscriptionFeatures.ts      (VSME Basis: starter,
+//   qlim8-app server/reports/vsme.ts              (what a VS report contains)
+//   qlim8-app shared/subscriptionFeatures.ts      (VS Basis: starter,
 //                                                  Comprehensive og MCP: premium)
 //
 // Terminology: the hero sells the outcome, and "MCP" is explained the first time
@@ -1233,23 +1233,23 @@ export const IN_MCP: MarketingPageCopy = {
 
 export const IN_VSME_MCP: MarketingPageCopy = {
   hero: {
-    eyebrow: "VSME og AI-assistenter",
-    title: "Lad din AI hente tallene til VSME-rapporten",
+    eyebrow: "VS (tidl. VSME) og AI-assistenter",
+    title: "Lad din AI hente tallene til VS-rapporten",
     subtitle:
-      "qlim8 AI-integration med vores egen MCP-server. Spørg Claude eller ChatGPT om dine VSME-tal, bed assistenten sætte rapporten i gang, og få den tilbage i det format, standarden giver: PDF for VSME Basis og BP, EFRAG's eget Excel-ark for Comprehensive.",
+      "qlim8 AI-integration med vores egen MCP-server. Spørg Claude eller ChatGPT om dine VS-tal, bed assistenten sætte rapporten i gang, og få den tilbage i det format, standarden giver: en ZIP-fil med EFRAG's Excel-skabelon, en PDF og revisionssporet.",
     primaryCta: DEMO_CTA,
     secondaryCta: HERO_SECONDARY_CTA,
   },
   reassurance: {
-    title: "VSME-rapporten bygger på det, du allerede har",
-    body: "En VSME-rapport kan lyde som et stort stykke arbejde, men tallene bygger på dit klimaregnskab. Med qlim8's MCP-server kan du bede Claude eller ChatGPT om at hente dem og sætte rapporten i gang. Det, kun du kender, fx virksomhedens politikker, skriver du selv, og vi hjælper gerne, hvis du går i stå.",
+    title: "VS-rapporten bygger på det, du allerede har",
+    body: "En VS-rapport kan lyde som et stort stykke arbejde, men tallene bygger på dit klimaregnskab. Med qlim8's MCP-server kan du bede Claude eller ChatGPT om at hente dem og sætte rapporten i gang. Det, kun du kender, fx virksomhedens politikker, skriver du selv, og vi hjælper gerne, hvis du går i stå.",
   },
   intro: {
-    heading: "VSME-rapportering, spurgt i naturligt sprog",
+    heading: "VS-rapportering, spurgt i naturligt sprog",
     body:
-      "qlim8 er en dansk ESG-platform til klimaregnskab og VSME-rapportering, og den udstiller dine tal direkte til AI-assistenter gennem en indbygget MCP-server. MCP (Model Context Protocol) er den standard, Claude og ChatGPT bruger, når de skal hente data fra et system i stedet for at gætte. I praksis betyder det, at du kan skrive \"hvad er vores Scope 3 fordelt på de 15 GHG-kategorier?\" eller \"start VSME Basis-rapporten for 2025\" i din assistent, og få svaret hentet live fra dit eget klimaregnskab. Overfladen er 31 tools, 3 resources og 3 prompts. Claude og ChatGPT forbinder via OAuth 2.1 uden en API-nøgle at kopiere, mens Claude Code og Cursor bruger samme Bearer-nøgle som REST-API'et.",
+      "qlim8 er en dansk ESG-platform til klimaregnskab og VS-rapportering, og den udstiller dine tal direkte til AI-assistenter gennem en indbygget MCP-server. MCP (Model Context Protocol) er den standard, Claude og ChatGPT bruger, når de skal hente data fra et system i stedet for at gætte. I praksis betyder det, at du kan skrive \"hvad er vores Scope 3 fordelt på de 15 GHG-kategorier?\" eller \"start VS-rapporten for 2025\" i din assistent, og få svaret hentet live fra dit eget klimaregnskab. Overfladen er 31 tools, 3 resources og 3 prompts. Claude og ChatGPT forbinder via OAuth 2.1 uden en API-nøgle at kopiere, mens Claude Code og Cursor bruger samme Bearer-nøgle som REST-API'et.",
     bullets: [
-      "VSME Basis og Comprehensive, genereret gennem generate_report og hentet igen med get_report_status.",
+      "VS Basis, eller VS Basis og Comprehensive efter virksomhedens valg, genereret gennem generate_report og hentet igen med get_report_status.",
       "Scope 1-3 med Scope 3 fordelt på GHG-protokollens 15 kategorier, det samme opslag rapporten selv bruger.",
       "Read-only som default, og hvert write havner i den tamper-evidente audit-kæde.",
     ],
@@ -1257,7 +1257,7 @@ export const IN_VSME_MCP: MarketingPageCopy = {
   painPoints: [
     {
       pain:
-        "VSME-rapporten kræver tal fra flere hjørner af regnskabet, og du skal ind i dashboardet hver gang nogen spørger til ét af dem.",
+        "VS-rapporten kræver tal fra flere hjørner af regnskabet, og du skal ind i dashboardet hver gang nogen spørger til ét af dem.",
       solution:
         "Assistenten henter tallene direkte: samlet CO2e, fordelingen på scope, energiforbruget og Scope 3 pr. kategori, uden at du åbner qlim8.",
       outcome:
@@ -1265,7 +1265,7 @@ export const IN_VSME_MCP: MarketingPageCopy = {
     },
     {
       pain:
-        "Du ved ikke, om I skal [vælge VSME Basis eller Comprehensive](/blog/vsme-basis-vs-comprehensive), og forskellen er svær at læse ud af standarden.",
+        "Du ved ikke, om I skal [vælge VS Basis eller Comprehensive](/blog/vsme-basis-vs-comprehensive), og forskellen er svær at læse ud af standarden.",
       solution:
         "Bed assistenten sammenligne, hvad I allerede har data til. Den kan læse jeres emissioner, mål og datakilder og pege på, hvad der mangler for hver af de to versioner.",
       outcome:
@@ -1290,19 +1290,19 @@ export const IN_VSME_MCP: MarketingPageCopy = {
   ],
   features: [
     {
-      title: "Start VSME-rapporten fra din assistent",
+      title: "Start VS-rapporten fra din assistent",
       body:
-        "generate_report sætter et render-job i gang for et rapportår og en standard (vsme_basic, vsme_bp eller vsme_comprehensive), og standarden afgør formatet. Kaldet er idempotent pr. år og standard, så et gentaget forsøg henter det igangværende job i stedet for at lave et nyt. get_report_status følger det til dørs.",
+        "generate_report sætter et render-job i gang for et rapportår og standarden VS (Basis, eller Basis og Comprehensive, som virksomheden har valgt i appen). Rapporten leveres som en ZIP med Excel-skabelonen, en PDF og revisionssporet, og kaldet afvises med en liste over de datapunkter, der blokerer, hvis svarene ikke er færdige. Nye VSME-rapporter kan ikke længere laves, men de ældre kan stadig hentes. Kaldet er idempotent pr. år og standard, så et gentaget forsøg henter det igangværende job i stedet for at lave et nyt. get_report_status følger det til dørs.",
     },
     {
       title: "Scope 3 i GHG-protokollens 15 kategorier",
       body:
-        "get_emissions_by_scope3_category giver den samme opdeling, som VSME-arket selv udfyldes med, og beløb der ikke kan henføres, kommer tilbage som unclassified i stedet for at forsvinde. Det er de tal, der lander i EFRAG-skabelonens celler for Scope 3.",
+        "get_emissions_by_scope3_category giver den samme opdeling, som EFRAG-skabelonen selv udfyldes med, og beløb der ikke kan henføres, kommer tilbage som unclassified i stedet for at forsvinde. Det er de tal, der lander i EFRAG-skabelonens celler for Scope 3.",
     },
     {
       title: "EFRAG's eget regneark, udfyldt celle for celle",
       body:
-        "Comprehensive-rapporten patcher den officielle EFRAG-skabelon, så arkets egen valideringsfane kvitterer for hver påkrævet række. Basis leveres som en PDF med B1 stamdata, B2 energi, B3 drivhusgasser, B4 reduktionsmål og B5 klimapolitikker.",
+        "Rapporten udfyldes i EFRAG's Excel-skabelon, så modtageren kan læse tallene i et kendt format. Filen leveres som en ZIP med Excel-skabelonen, en PDF og revisionssporet.",
     },
     {
       title: "Revisorens attesteringer er også et opslag",
@@ -1312,7 +1312,7 @@ export const IN_VSME_MCP: MarketingPageCopy = {
     {
       title: "Mål og reduktioner i samme samtale",
       body:
-        "list_targets og create_target dækker VSME's B4-reduktionsmål, get_target_progress viser, hvor et mål står, og tiltags-toolsene lader assistenten oprette et planlagt tiltag med den effekt, du selv angiver, og knytte det til et mål, så du kan tage stilling til det bagefter.",
+        "list_targets og create_target dækker reduktionsmålene i VS (C3), get_target_progress viser, hvor et mål står, og tiltags-toolsene lader assistenten oprette et planlagt tiltag med den effekt, du selv angiver, og knytte det til et mål, så du kan tage stilling til det bagefter.",
     },
     {
       title: "Ingen integration at bygge",
@@ -1321,7 +1321,7 @@ export const IN_VSME_MCP: MarketingPageCopy = {
     },
   ],
   howItWorks: {
-    title: "Fra spørgsmål til færdig VSME-rapport",
+    title: "Fra spørgsmål til færdig VS-rapport",
     steps: [
       {
         title: "1. Forbind assistenten",
@@ -1336,7 +1336,7 @@ export const IN_VSME_MCP: MarketingPageCopy = {
       {
         title: "3. Bed om rapporten",
         body:
-          "\"Start VSME Basis for 2025.\" Assistenten kalder generate_report og følger jobbet med get_report_status, til den er klar.",
+          "\"Start VS-rapporten for 2025.\" Assistenten kalder generate_report og følger jobbet med get_report_status, til den er klar.",
       },
       {
         title: "4. Send den videre",
@@ -1347,28 +1347,28 @@ export const IN_VSME_MCP: MarketingPageCopy = {
   },
   valueStats: [
     { value: "31 tools", label: "til hele klimaregnskabet" },
-    { value: "B1-B11", label: "VSME-afsnit dækket" },
+    { value: "B1-B11", label: "VS Basis-afsnit dækket" },
     { value: "15", label: "Scope 3-kategorier" },
     { value: "OAuth", label: "ingen nøgle at kopiere" },
   ],
   faq: {
-    title: "Ofte stillede spørgsmål om VSME og AI-assistenter",
+    title: "Ofte stillede spørgsmål om VS og AI-assistenter",
     items: [
       {
-        q: "Kan min AI-assistent lave hele VSME-rapporten for mig?",
-        a: "Den kan hente alle tallene og sætte rapporten i gang. Assistenten kalder generate_report med rapportår og standard (VSME Basis, VSME BP eller VSME Comprehensive), og følger jobbet med get_report_status, til filen er klar i qlim8. De narrative afsnit, altså politikker, risici og governance, udfylder I stadig selv i rapport-guiden: det er jeres virksomheds egne oplysninger, ikke noget der kan udledes af regnskabet.",
+        q: "Kan min AI-assistent lave hele VS-rapporten for mig?",
+        a: "Den kan hente alle tallene og sætte rapporten i gang. Assistenten kalder generate_report med rapportår og standarden VS (Basis, eller Basis og Comprehensive, som virksomheden har valgt i appen), og følger jobbet med get_report_status, til filen er klar i qlim8. De narrative afsnit, altså politikker, risici og governance, udfylder I stadig selv i rapport-guiden: det er jeres virksomheds egne oplysninger, ikke noget der kan udledes af regnskabet.",
       },
       {
         q: "Hvad er en MCP-server, sagt uden fagsprog?",
         a: "Det er en standardiseret måde at lade en AI-assistent hente data fra et system. MCP står for [Model Context Protocol](/blog/vsme-rapport-ai-agent-mcp). I stedet for at du kopierer tal ind i en chat, spørger assistenten qlim8 direkte og får de rigtige, aktuelle tal tilbage. Det er den samme mekanisme, Claude og ChatGPT bruger, når de kobles på andre værktøjer.",
       },
       {
-        q: "Hvilke VSME-tal kan assistenten hente?",
+        q: "Hvilke VS-tal kan assistenten hente?",
         a: "Samlet CO2e og fordelingen på Scope 1, 2 og 3, Scope 3 delt op på [GHG-protokollens 15 kategorier](/blog/scope-3-smv-guide), emissioner pr. beregningskategori, de enkelte posteringer med fuldt spor tilbage til bilag og emissionsfaktor, jeres datakilder, reduktionsmål og tidligere genererede rapporter med attesteringer.",
       },
       {
         q: "Kræver det en bestemt plan?",
-        a: "Både VSME-rapporten og MCP-adgangen følger pakken. Pakkeindholdet kan ændre sig, så det sikre sted at se det er /priser. Enkelte tools kræver desuden den funktion, de bruger, fx tiltag eller leverandørkæden.",
+        a: "Både VS-rapporten og MCP-adgangen følger pakken. Pakkeindholdet kan ændre sig, så det sikre sted at se det er /priser. Enkelte tools kræver desuden den funktion, de bruger, fx tiltag eller leverandørkæden.",
       },
       {
         q: "Kan assistenten ændre mine tal ved et uheld?",
@@ -1385,9 +1385,9 @@ export const IN_VSME_MCP: MarketingPageCopy = {
     ],
   },
   closingCta: {
-    title: "Spørg din egen AI om VSME-tallene",
+    title: "Spørg din egen AI om VS-tallene",
     description:
-      "Book en demo, så viser vi, hvordan assistenten henter VSME-tallene. Med en konto forbinder I Claude eller ChatGPT via OAuth og beder assistenten om jeres Scope 1-3. Start i /docs/mcp-quickstart og se alle 31 tools i /docs/mcp-tools.",
+      "Book en demo, så viser vi, hvordan assistenten henter VS-tallene. Med en konto forbinder I Claude eller ChatGPT via OAuth og beder assistenten om jeres Scope 1-3. Start i /docs/mcp-quickstart og se alle 31 tools i /docs/mcp-tools.",
     primary: DEMO_CTA,
     secondary: PHONE_CTA,
   },

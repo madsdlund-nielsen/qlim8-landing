@@ -70,7 +70,7 @@ export const KUNDETYPER_NODES: MarketingNode[] = [
     blurb: "Ét klimaregnskab til kundernes skemaer og banken, bygget på bogføringen og elmåleren i hallen.",
     seoTitle: "ESG og klimaregnskab til produktionsvirksomheder",
     seoDescription:
-      "Klimaregnskab og VSME-rapport til dansk produktion og industri, bygget på bogføringen og elmåleren. Få styr på Scope 1, 2 og 3 uden konsulenttimer.",
+      "Klimaregnskab og VS-rapport (tidl. VSME) til dansk produktion og industri, bygget på bogføringen og elmåleren. Få styr på Scope 1, 2 og 3 uden konsulenttimer.",
     navGroup: "Brancher",
     featured: true,
     genericFaq: false,
@@ -85,9 +85,9 @@ export const KUNDETYPER_NODES: MarketingNode[] = [
     title: "Revisorer og rådgivere",
     navLabel: "Revisorer og rådgivere",
     blurb: "Klimaregnskab med faktor og kilde på hver linje, et revisionsspor og en gratis konto til revisor.",
-    seoTitle: "Klimaregnskab og VSME for revisorer og rådgivere",
+    seoTitle: "Klimaregnskab og VS for revisorer og rådgivere",
     seoDescription:
-      "Klimaregnskab og VSME til dine SMV-kunder: hver linje kan spores tilbage til bilaget, med faktor og kilde. Revisorens egen konto er gratis.",
+      "Klimaregnskab og VS (tidl. VSME) til dine SMV-kunder: hver linje kan spores tilbage til bilaget, med faktor og kilde. Revisorens egen konto er gratis.",
     navGroup: "Rådgivere",
     featured: true,
     genericFaq: false,

@@ -187,7 +187,7 @@ export const METHODOLOGY_COPY: MethodologyCopy = {
     paragraphs: [
       '[Vores audit trail](/produkt/audit-trail-og-revisor) kan ikke redigeres eller slettes i programmet. Det er en designbeslutning, ikke en bivirkning. Når en kategorisering ændres, en faktor opdateres, eller en bruger retter et input, tilføjes ændringen til audit trail, og den oprindelige post bliver stående. Når en linje skifter kategori, gemmes tidspunktet, hvem der ændrede den, og den tidligere værdi. qlim8 beder om en begrundelse, så ændringen ikke bare står som "rettet". For dine egne brugere er begrundelsen frivillig, men en konsulent skal altid give en. Den eneste undtagelse fra reglen om sletning er personoplysninger, som kan slettes efter en GDPR-anmodning.',
       "Hver audit trail får en unik hash, et langt fingeraftryk, som du kan se i beregningsdetaljerne. Hasherne hænger sammen i en kæde, så det kan ses, hvis en post er blevet ændret. Hashen hører til den enkelte audit trail, ikke til beregningen i sig selv. Derfor deler to identiske beregninger ikke hash, når de stammer fra forskellige posteringer med forskellig historik.",
-      "Rapporter er også uforanderlige. Når du genererer en VSME-rapport eller en PDF, fryser qlim8 et snapshot af det, rapporten bygger på: input, faktorer og audit trail. Rapporten får et versionsnummer, og den bliver ikke ændret bagefter. Genererer du igen, bliver det en ny version, så du om fem år kan trække præcis den rapport frem, du sendte. Det er det grundlæggende krav fra en revisor: kan du vise mig hvordan du nåede frem til det her tal, præcis som det stod på rapporten?",
+      "Rapporter er også uforanderlige. Når du genererer en VS-rapport (tidl. VSME) eller en PDF, fryser qlim8 et snapshot af det, rapporten bygger på: input, faktorer og audit trail. Rapporten får et versionsnummer, og den bliver ikke ændret bagefter. Genererer du igen, bliver det en ny version, så du om fem år kan trække præcis den rapport frem, du sendte. Det er det grundlæggende krav fra en revisor: kan du vise mig hvordan du nåede frem til det her tal, præcis som det stod på rapporten?",
     ],
     containsLabel: "Hvad audit trail indeholder:",
     contains: [
@@ -235,8 +235,8 @@ export const METHODOLOGY_COPY: MethodologyCopy = {
         body: "Specifik vejledning for de 15 kategorier i Scope 3.",
       },
       {
-        name: "VSME (Voluntary SME standard)",
-        body: "EFRAG's frivillige bæredygtighedsstandard for små og mellemstore virksomheder. Vi laver VSME-rapporter i både Basic- og Comprehensive-modulet. De genereres direkte fra EFRAG's egen Excel-skabelon, så de er maskinlæsbare for modtageren, fx banken.",
+        name: "VS (Voluntary Standard), tidligere VSME",
+        body: "Den frivillige bæredygtighedsstandard for små og mellemstore virksomheder, udviklet af EFRAG og siden 24. september 2026 fastsat som bilag I til delegeret forordning (EU) 2026/1560. Den afløser VSME-anbefalingen fra 2025. Vi laver VS-rapporter i både Basis- og Comprehensive-modulet. De genereres ud fra EFRAG's egen Excel-skabelon, så de er maskinlæsbare for modtageren, fx banken.",
       },
     ],
     callout: {

@@ -2,16 +2,16 @@ import type { Article } from './article'
 
 export const artikel: Article = {
   slug: 'vsme-rapport-ai-agent-mcp',
-  title: 'Derfor byggede vi en MCP-server til VSME-rapportering',
+  title: 'Derfor byggede vi en MCP-server til VS-rapportering (tidl. VSME)',
   description:
-    'Vi har givet qlim8 en indbygget MCP-server, så Claude og ChatGPT kan hente dit klimaregnskab og starte VSME-rapporten. Her er hvorfor, hvad den kan, og hvad vi bevidst ikke lod den gøre.',
+    'Vi har givet qlim8 en indbygget MCP-server, så Claude og ChatGPT kan hente dit klimaregnskab og starte VS-rapporten (tidl. VSME). Her er hvorfor, hvad den kan, og hvad vi bevidst ikke lod den gøre.',
   category: 'Integration',
   publishedAt: '2026-08-15',
   readingTime: 9,
   sections: [
     {
       type: 'lead',
-      text: 'De fleste, der skal lave en VSME-rapport, har ikke lyst til at lære et dashboard at kende. De vil vide, hvad tallet er, og om banken kan få det på fredag.',
+      text: 'De fleste, der skal lave en VS-rapport (tidl. VSME), har ikke lyst til at lære et dashboard at kende. De vil vide, hvad tallet er, og om banken kan få det på fredag.',
     },
     {
       type: 'paragraph',
@@ -36,10 +36,10 @@ export const artikel: Article = {
       text: 'I praksis: du skriver "hvor stor en del af vores Scope 3 kommer fra de fem største leverandører?" i Claude, og den henter svaret fra qlim8, mens du venter.',
     },
 
-    { type: 'h2', text: 'Hvorfor det giver særlig mening for VSME' },
+    { type: 'h2', text: 'Hvorfor det giver særlig mening for VS' },
     {
       type: 'richtext',
-      html: '<p><a href="/blog/hvad-er-vsme-vs">En VSME-rapport</a> er ikke ét tal. Den er et opslagsværk. Basis-modulet dækker afsnittene B1 til B11: stamdata, energiforbrug, drivhusgasser, reduktionsmål og klimapolitikker. Comprehensive lægger C1 til C9 oveni med strategi, risici, governance og en langt bredere social del.</p>',
+      html: '<p><a href="/blog/hvad-er-vsme-vs">En VS-rapport</a> er ikke ét tal. Den er et opslagsværk. Basis-modulet dækker afsnittene B1 til B11: grundlaget for rapporten, energi og drivhusgasser, forurening, biodiversitet, vand, ressourcer, medarbejdere, arbejdsmiljø og korruption. Comprehensive lægger C1 til C9 oveni med strategi, reduktionsmål, klimarisici, governance og en langt bredere social del.</p>',
     },
     {
       type: 'paragraph',
@@ -53,23 +53,23 @@ export const artikel: Article = {
     { type: 'h2', text: 'Hvad serveren faktisk kan' },
     {
       type: 'richtext',
-      html: '<p>Overfladen er <a href="/integrationer/mcp-server">31 tools, 3 resources og 3 prompts</a>. De vigtigste for VSME-arbejdet er:</p>',
+      html: '<p>Overfladen er <a href="/integrationer/mcp-server">31 tools, 3 resources og 3 prompts</a>. De vigtigste for VS-arbejdet er:</p>',
     },
     {
       type: 'list',
       items: [
         'get_emissions_summary: samlet CO2e fordelt på Scope 1, 2 og 3, eller måned for måned.',
-        'get_emissions_by_scope3_category: Scope 3 delt op på GHG-protokollens 15 kategorier, den samme opdeling EFRAG-arket udfyldes med.',
+        'get_emissions_by_scope3_category: Scope 3 delt op på GHG-protokollens 15 kategorier, den samme opdeling EFRAG-skabelonen udfyldes med.',
         'get_emission_lineage: hele sporet for en enkelt postering, fra kildeaktivitet over emissionsfaktor til audit-hashes.',
         'get_factor_citations: hvilke posteringer der har brugt en bestemt faktor, så revisoren kan tjekke efter uden at bede om et udtræk.',
-        'generate_report: starter en VSME Basis, VSME BP eller VSME Comprehensive-rapport for et rapportår. Standarden afgør formatet: PDF for Basis og BP, EFRAG\'s Excel-ark for Comprehensive.',
+        'generate_report: starter en VS-rapport for et rapportår, som Basis eller Basis og Comprehensive efter virksomhedens valg i appen. Rapporten leveres som en ZIP med EFRAG\'s Excel-skabelon, en PDF og revisionssporet. Nye VSME-rapporter kan ikke længere laves.',
         'get_report_status: følger render-jobbet, til filen er klar.',
         'get_report_attestations: tredjeparts-underskrifter, låst til den præcise version revisoren skrev under på.',
       ],
     },
     {
       type: 'paragraph',
-      text: 'Comprehensive-rapporten er værd at fremhæve, fordi den ikke er en PDF, vi selv har designet. Vi udfylder EFRAG\'s eget regneark celle for celle, så arkets indbyggede valideringsfane kvitterer for hver påkrævet række. Scope 3 lander i cellerne for de 15 kategorier, ikke som ét samlet tal.',
+      text: 'Rapporten er værd at fremhæve, fordi den ikke bare er en PDF, vi selv har designet. Den udfyldes i EFRAG\'s Excel-skabelon, så modtageren kan læse tallene i et kendt format.',
     },
 
     { type: 'h2', text: 'Det vi bevidst ikke lod den gøre' },
@@ -79,7 +79,7 @@ export const artikel: Article = {
     },
     {
       type: 'richtext',
-      html: '<p>De narrative afsnit i VSME, altså politikker, risikovurderinger og governance, handler om, hvad jeres virksomhed faktisk gør. De kan ikke udledes af et regnskab. En sprogmodel, der bliver bedt om at udfylde dem, vil skrive noget plausibelt, og plausibelt er præcis det forkerte i et dokument, banken læser som en erklæring. Så <a href="/integrationer/vsme-rapport-med-ai-agent">assistenten henter tallene og starter rapporten</a>. Teksten om jeres politikker skriver I selv, i rapport-guiden.</p>',
+      html: '<p>De narrative afsnit i VS, altså politikker, risikovurderinger og governance, handler om, hvad jeres virksomhed faktisk gør. De kan ikke udledes af et regnskab. En sprogmodel, der bliver bedt om at udfylde dem, vil skrive noget plausibelt, og plausibelt er præcis det forkerte i et dokument, banken læser som en erklæring. Så <a href="/integrationer/vsme-rapport-med-ai-agent">assistenten henter tallene og starter rapporten</a>. Teksten om jeres politikker skriver I selv, i rapport-guiden.</p>',
     },
     {
       type: 'paragraph',

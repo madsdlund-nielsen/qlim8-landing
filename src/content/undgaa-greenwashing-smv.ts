@@ -113,7 +113,7 @@ export const artikel: Article = {
     { type: 'paragraph', text: 'Der er en fundamental forskel mellem to typer klimahandling, og den forskel skal være krystalklar i jeres kommunikation:' },
     {
       type: 'paragraph',
-      text: 'Reel reduktion sker inden for jeres egne grænser eller værdikæde. I udskifter dieselvarevogne med el. I køber grøn strøm til værkstedet. I stiller krav til leverandører om materialer med lavere aftryk. I forlænger maskinernes levetid. I omlægger leveringsruter. Det er reduktion i jeres egen Scope 1, 2 eller 3 udledning, og det er det, der reelt tæller i et klimaregnskab, en VSME-rapport og en bankens kreditvurdering.',
+      text: 'Reel reduktion sker inden for jeres egne grænser eller værdikæde. I udskifter dieselvarevogne med el. I køber grøn strøm til værkstedet. I stiller krav til leverandører om materialer med lavere aftryk. I forlænger maskinernes levetid. I omlægger leveringsruter. Det er reduktion i jeres egen Scope 1, 2 eller 3 udledning, og det er det, der reelt tæller i et klimaregnskab, en VS-rapport (tidl. VSME) og en bankens kreditvurdering.',
     },
     {
       type: 'paragraph',
@@ -129,7 +129,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Det er præcis det her princip, vi har bygget ind som en hård regel i qlim8. Når brugere arbejder med reduktionsmål og tiltag, tæller kompensation og kreditter aldrig med i reduktionsfremdriften. Det kan ikke ved en fejl præsenteres som en reduktion i en VSME-rapport. Det er ikke en feature, det er en grundregel, fordi det er den ene fejl, der koster mest, hvis I laver den.',
+      text: 'Det er præcis det her princip, vi har bygget ind som en hård regel i qlim8. Når brugere arbejder med reduktionsmål og tiltag, tæller kompensation og kreditter aldrig med i reduktionsfremdriften. Det kan ikke ved en fejl præsenteres som en reduktion i en VS-rapport. Det er ikke en feature, det er en grundregel, fordi det er den ene fejl, der koster mest, hvis I laver den.',
     },
 
     { type: 'h2', text: 'Hvordan dokumentation faktisk fungerer som skjold' },
@@ -159,7 +159,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'For det fjerde: Standardisering hjælper. Hvis jeres beregning følger en anerkendt standard: GHG Protocol Corporate Standard, VSME, ISO 14064. Så har I en kraftig ramme om jeres dokumentation. Det er meget sværere at angribe et tal, der er beregnet efter GHG Protocol-metodologi, end et tal, I selv har konstrueret. I qlim8 følger vi GHG Protocol Corporate Standard og Scope 3 Standard, og VSME-rapporter genereres direkte fra EFRAGs officielle Excel-skabelon. Det er ikke for at imponere: det er fordi standardisering er den mest effektive form for juridisk forsikring.',
+      text: 'For det fjerde: Standardisering hjælper. Hvis jeres beregning følger en anerkendt standard: GHG Protocol Corporate Standard, VS, ISO 14064. Så har I en kraftig ramme om jeres dokumentation. Det er meget sværere at angribe et tal, der er beregnet efter GHG Protocol-metodologi, end et tal, I selv har konstrueret. I qlim8 følger vi GHG Protocol Corporate Standard og Scope 3 Standard, og VS-rapporter genereres direkte fra EFRAGs officielle Excel-skabelon. Det er ikke for at imponere: det er fordi standardisering er den mest effektive form for juridisk forsikring.',
     },
     {
       type: 'paragraph',

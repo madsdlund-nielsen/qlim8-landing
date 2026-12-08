@@ -348,7 +348,7 @@ export const STORE_FUNKTIONER: Funktion[] = [
   { key: "danskKontor", label: "Kontor i Danmark" },
   { key: "regnskab", label: "Danske regnskabssystemer" },
   { key: "eloverblik", label: "Elforbrug fra Eloverblik" },
-  { key: "vs", label: "VS-rapport (VSME)" },
+  { key: "vs", label: "VS-rapport (tidl. VSME)" },
   { key: "esrs", label: "CSRD/ESRS-rapportering" },
   { key: "dma", label: "Dobbelt væsentlighedsanalyse" },
   { key: "leverandoer", label: "Leverandørportal" },

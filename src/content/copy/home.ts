@@ -165,7 +165,7 @@ export const HOME_COPY: HomeCopy = {
       {
         icon: "Landmark",
         title: "Til banken",
-        body: "Spørger banken til jeres klimatal, deler du den samme rapport som alle andre steder. Den bygger på VSME og GHG-protokollen.",
+        body: "Spørger banken til jeres klimatal, deler du den samme rapport som alle andre steder. Den bygger på den frivillige standard VS (tidl. VSME) og GHG-protokollen.",
       },
       {
         icon: "Calculator",
@@ -175,7 +175,7 @@ export const HOME_COPY: HomeCopy = {
       {
         icon: "Users",
         title: "Til dine kunder",
-        body: "Spørger en større kunde, sender du rapporten som PDF eller Excel. Inviterer kunden dig i qlim8, deler du din udvidede VSME-rapport direkte.",
+        body: "Spørger en større kunde, sender du rapporten som PDF eller Excel. Inviterer kunden dig i qlim8, deler du din udvidede VS-rapport direkte.",
       },
     ],
   },
@@ -234,10 +234,10 @@ export const HOME_COPY: HomeCopy = {
         linkLabel: "Se rapportering",
       },
       {
-        title: "VSME-rapporten uden hovedbrud",
-        body: "Både Basic- og Comprehensive-modulet, med de tal, der allerede ligger i platformen, som udgangspunkt.",
+        title: "VS-rapporten uden hovedbrud",
+        body: "Både Basis- og Comprehensive-modulet, med de tal, der allerede ligger i platformen, som udgangspunkt.",
         href: "/produkt/vsme-rapport",
-        linkLabel: "Se VSME-rapporten",
+        linkLabel: "Se VS-rapporten",
       },
     ],
   },
@@ -272,10 +272,10 @@ export const HOME_COPY: HomeCopy = {
       {
         key: "starter",
         name: "Basis",
-        tag: "Til SMV'er der skal levere VSME-rapport til banken og vil have det overstået ordentligt.",
+        tag: "Til SMV'er der skal levere VS-rapport til banken og vil have det overstået ordentligt.",
         features: [
           "Alt i Gratis",
-          "VSME Basis-rapport med wizard",
+          "VS Basis-rapport med wizard",
           "Reduktionsmål på kategorier i scope 1 og 2",
           "Ubegrænsede brugere og revisoradgang",
           "Op til 5 forbindelser, også lønsystemer",
@@ -289,8 +289,8 @@ export const HOME_COPY: HomeCopy = {
         tag: "Til virksomheder der vil bruge ESG aktivt, reducere udledninger og dele resultater.",
         features: [
           "Alt i Basis",
-          "VSME Comprehensive med wizard",
-          "Reduktionsmål på hele scopes, med i VSME-rapportens C3",
+          "VS Comprehensive med wizard",
+          "Reduktionsmål på hele scopes, med i VS-rapportens C3",
           "Reduktionstiltag: egne tiltag, pakker og overgangsplan",
           "Analyse af kategorier, leverandører og udvikling",
           "Offentlig profil og badge",
@@ -314,7 +314,7 @@ export const HOME_COPY: HomeCopy = {
       {
         key: "enterprise",
         name: "Koncern",
-        tag: "Til organisationer der skal indsamle VSME-rapporter fra deres supply chain.",
+        tag: "Til organisationer der skal indsamle VS-rapporter fra deres supply chain.",
         features: [
           "Alt i Komplet",
           "Hele værdikæden via CVR",

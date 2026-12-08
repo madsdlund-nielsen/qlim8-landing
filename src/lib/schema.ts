@@ -14,7 +14,7 @@
 // Language note: the `featureList` strings are deliberately English while the
 // site is Danish. They are read by crawlers and answer engines, not rendered to
 // a visitor, and the English entity names ("Model Context Protocol (MCP)
-// server", "VSME") are the strings a model matches an English query against.
+// server", "VS", "VSME") are the strings a model matches an English query against.
 // See "Terminology" in CLAUDE.md.
 
 import { stripInlineLinks } from "@/lib/inlineLinks";
@@ -40,7 +40,7 @@ export const ORGANIZATION = {
     url: `${BASE_URL}/favicon.svg`,
   },
   description:
-    "qlim8 er en dansk ESG-platform, der automatiserer klimaregnskab (Scope 1-3) og VSME-rapportering for små og mellemstore virksomheder.",
+    "qlim8 er en dansk ESG-platform, der automatiserer klimaregnskab (Scope 1-3) og rapportering efter den frivillige standard VS (tidl. VSME) for små og mellemstore virksomheder.",
   address: { "@type": "PostalAddress", addressCountry: "DK" },
   contactPoint: {
     "@type": "ContactPoint",
@@ -80,12 +80,12 @@ export const WEBSITE = {
  * What the product actually does, in the terms a model matches a query against.
  *
  * Every entry is traceable: the tool count to qlim8-app
- * `server/mcp/lib/catalog.ts`, the VSME split to `server/reports/vsme.ts`, the
+ * `server/mcp/lib/catalog.ts`, the VS split to the app's report generator, the
  * tiers to `shared/subscriptionFeatures.ts`.
  */
 export const SOFTWARE_FEATURE_LIST = [
   "Model Context Protocol (MCP) server with 31 tools for AI agents",
-  "VSME Basic and VSME Comprehensive sustainability reporting (EFRAG)",
+  "VS Basic and VS Comprehensive sustainability reporting (the voluntary standard, formerly VSME; EFRAG)",
   "Scope 1, 2 and 3 greenhouse gas accounting",
   "Scope 3 split across the 15 GHG Protocol categories",
   "Automatic data import from Danish accounting systems (Dinero, e-conomic, Billy)",

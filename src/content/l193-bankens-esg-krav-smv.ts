@@ -53,7 +53,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Det her er det, jeg vil bede dig hænge fast i: tilsynet stiller bankerne til ansvar for at have data på de mindre kunder, ikke kun de store. Det betyder, at presset på SMV\'erne kommer indirekte gennem bankerne: uanset hvad EU måtte beslutte om CSRD-tærsklerne, og uanset om regeringen vil "trykke på pauseknappen" andre steder i ESG-regelsættet.',
+      text: 'Det her er det, jeg vil bede dig hænge fast i: tilsynet stiller bankerne til ansvar for at have data på de mindre kunder, ikke kun de store. Det betyder, at presset på SMV\'erne kommer indirekte gennem bankerne: uanset hvor EU har lagt CSRD-tærsklerne, og uanset om regeringen vil "trykke på pauseknappen" andre steder i ESG-regelsættet.',
     },
     {
       type: 'paragraph',
@@ -110,14 +110,14 @@ export const artikel: Article = {
       text: 'Det er ikke en udtømmende liste, og det er ikke spørgsmål, du behøver besvare med 30 sider af dokumentation. Men det er den slags spørgsmål, du bør have konkrete, dokumenterede svar på, før du sætter dig til bankmødet.',
     },
 
-    { type: 'h2', text: 'VSME som det fælles sprog' },
+    { type: 'h2', text: 'VS (tidl. VSME) som det fælles sprog' },
     {
       type: 'paragraph',
-      text: 'Når jeg taler med revisorer og bankrådgivere om, hvilket format dokumentationen bør have, peger næsten alle på samme standard: VSME, Voluntary Sustainability Reporting Standard for SMEs.',
+      text: 'Når jeg taler med revisorer og bankrådgivere om, hvilket format dokumentationen bør have, peger næsten alle på samme standard: VS, den frivillige standard for bæredygtighedsrapportering, der tidligere hed VSME (Voluntary Sustainability Reporting Standard for SMEs).',
     },
     {
       type: 'paragraph',
-      text: 'VSME er udviklet af EFRAG, den europæiske organisation der står bag de officielle bæredygtighedsstandarder (ESRS). Den er bygget specifikt til små og mellemstore virksomheder som et tilgængeligt alternativ til den tunge CSRD-rapportering.',
+      text: 'VS er udviklet af EFRAG, den europæiske organisation der står bag de officielle bæredygtighedsstandarder (ESRS). Den er bygget specifikt til små og mellemstore virksomheder som et tilgængeligt alternativ til den tunge CSRD-rapportering. Siden 24. september 2026 er den en del af EU-retten som bilag I til delegeret forordning (EU) 2026/1560 og afløser VSME-anbefalingen fra 2025. Den er stadig frivillig.',
     },
     {
       type: 'paragraph',
@@ -125,11 +125,11 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'For de fleste SMV-bankmøder er VSME Basis nok. Bankerne har konvergeret om det, og store revisionshuse (Beierholm, BDO og andre) kalder det "adgangsbilletten" for SMV-kunder, der vil sikre kapitaladgang på fornuftige vilkår.',
+      text: 'For de fleste SMV-bankmøder er VS Basis nok. Bankerne har konvergeret om det, og store revisionshuse (Beierholm, BDO og andre) kalder det "adgangsbilletten" for SMV-kunder, der vil sikre kapitaladgang på fornuftige vilkår.',
     },
     {
       type: 'paragraph',
-      text: 'VSME-skabelonen leveres af EFRAG som et Excel-dokument. Det er bevidst, og det er vigtigt. Excel-formatet kan maskinaflæses af bankernes systemer, hvilket betyder, at de kan trække jeres data direkte ind i deres egne kreditmodeller uden manuel indtastning. Hvis du leverer din ESG-dokumentation som en pæn PDF i et hjemmelavet design, er der en god chance for, at bankrådgiveren skal indtaste tallene i hånden, eller at dokumentationen overhovedet ikke kommer ind i kreditmodellen.',
+      text: 'VS-skabelonen leveres af EFRAG som et Excel-dokument. Det er bevidst, og det er vigtigt. Excel-formatet kan maskinaflæses af bankernes systemer, hvilket betyder, at de kan trække jeres data direkte ind i deres egne kreditmodeller uden manuel indtastning. Hvis du leverer din ESG-dokumentation som en pæn PDF i et hjemmelavet design, er der en god chance for, at bankrådgiveren skal indtaste tallene i hånden, eller at dokumentationen overhovedet ikke kommer ind i kreditmodellen.',
     },
     {
       type: 'paragraph',
@@ -144,7 +144,7 @@ export const artikel: Article = {
     { type: 'h3', text: 'Vej 1: Hyr en konsulent' },
     {
       type: 'paragraph',
-      text: 'En dygtig bæredygtighedskonsulent koster typisk mellem 1.200 og 1.800 kroner i timen, og et komplet VSME Basis-regnskab tager erfaringsmæssigt 30-50 konsulenttimer for en mellemstor SMV. Det giver en regning på 36.000-90.000 kroner for ét regnskab.',
+      text: 'En dygtig bæredygtighedskonsulent koster typisk mellem 1.200 og 1.800 kroner i timen, og et komplet VS Basis-regnskab tager erfaringsmæssigt 30-50 konsulenttimer for en mellemstor SMV. Det giver en regning på 36.000-90.000 kroner for ét regnskab.',
     },
     {
       type: 'paragraph',
@@ -162,7 +162,7 @@ export const artikel: Article = {
     { type: 'h3', text: 'Vej 3: Brug software' },
     {
       type: 'paragraph',
-      text: 'Det er den vej, jeg har bygget qlim8 til. Ideen er enkel: dataindsamling, kategorisering, beregning og rapport-eksport er en computer-opgave, ikke en menneske-opgave. Hvis software kan trække fakturaerne direkte fra dit regnskabssystem, kategorisere dem ved hjælp af AI, slå emissionsfaktorer op i et opdateret katalog og bygge en VSME-rapport. Hvorfor skulle et menneske gøre det manuelt?',
+      text: 'Det er den vej, jeg har bygget qlim8 til. Ideen er enkel: dataindsamling, kategorisering, beregning og rapport-eksport er en computer-opgave, ikke en menneske-opgave. Hvis software kan trække fakturaerne direkte fra dit regnskabssystem, kategorisere dem ved hjælp af AI, slå emissionsfaktorer op i et opdateret katalog og bygge en VS-rapport. Hvorfor skulle et menneske gøre det manuelt?',
     },
     {
       type: 'paragraph',
@@ -188,7 +188,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'For det fjerde: din rapport skal være i et format, banken kan bruge. Det betyder VSME-skabelonen fra EFRAG. Helst i Excel-format hvor de kan trække data ud automatisk. PDF-rapporter kan supplere, men ikke erstatte, det maskinlæsbare format.',
+      text: 'For det fjerde: din rapport skal være i et format, banken kan bruge. Det betyder VS-skabelonen fra EFRAG. Helst i Excel-format hvor de kan trække data ud automatisk. PDF-rapporter kan supplere, men ikke erstatte, det maskinlæsbare format.',
     },
     {
       type: 'paragraph',
@@ -214,7 +214,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Start med VSME Basis. Sigt på at have en baseline klar. Det udvidede Comprehensive-modul med reduktionsstrategi og målsætninger er der ingen grund til at starte med: bygges ovenpå senere, når banken eller en stor kunde beder om det.',
+      text: 'Start med VS Basis. Sigt på at have en baseline klar. Det udvidede Comprehensive-modul med reduktionsstrategi og målsætninger er der ingen grund til at starte med: bygges ovenpå senere, når banken eller en stor kunde beder om det.',
     },
     {
       type: 'paragraph',

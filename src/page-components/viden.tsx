@@ -35,7 +35,7 @@ export default function Viden({ articles = bundledArticles }: { articles?: Viden
           ESG-viden uden konsulentjargon
         </h1>
         <p className="text-lead text-foreground max-w-(--measure-body)">
-          Konkrete guides til SMV'er om klimaregnskab, scope 1-3, VSME, L193 og hvad banken egentlig spørger om. Skrevet af mennesker der har bygget systemet.
+          Konkrete guides til SMV'er om klimaregnskab, scope 1-3, VS (tidl. VSME), L193 og hvad banken egentlig spørger om. Skrevet af mennesker der har bygget systemet.
         </p>
       </section>
 
