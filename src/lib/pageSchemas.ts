@@ -150,8 +150,8 @@ const API_FAQ = [
     a: "Ja. https://app.qlim8.com/api/mcp/schema er et uautentificeret discovery-dokument med alle 31 tools, deres scopes, annotationer og konventioner for paginering, datoer og fejl.",
   },
   {
-    q: "Kan en AI-agent lave en VSME-rapport?",
-    a: "Ja. generate_report sætter en VSME Basis eller Comprehensive-rapport i gang for et rapportår, og get_report_status følger jobbet. Kaldet er idempotent pr. år og standard. Hvilke pakker der giver MCP-adgang, står på /priser.",
+    q: "Kan en AI-agent lave en VS-rapport (tidl. VSME)?",
+    a: "Ja. generate_report sætter en VS-rapport i gang for et rapportår (VS Basis, eller VS Basis og Udvidet, efter hvad virksomheden har valgt). Nye VSME-rapporter kan ikke længere laves, og get_report_status følger jobbet. Kaldet er idempotent pr. år og standard. Hvilke pakker der giver MCP-adgang, står på /priser.",
   },
 ];
 export const API_PAGE_SCHEMA = [
@@ -161,7 +161,7 @@ export const API_PAGE_SCHEMA = [
     "@id": pageId("/api"),
     name: "API og MCP: programmatisk adgang til klimaregnskabsdata",
     description:
-      "qlim8's REST API v1 og MCP-server giver programmatisk adgang til Scope 1-3 emissioner, VSME-rapporter, leverandørdata og webhooks.",
+      "qlim8's REST API v1 og MCP-server giver programmatisk adgang til Scope 1-3 emissioner, VS-rapporter (tidl. VSME), leverandørdata og webhooks.",
     url: `${BASE_URL}/api`,
     inLanguage: "da-DK",
     isPartOf: { "@id": WEBSITE_ID },

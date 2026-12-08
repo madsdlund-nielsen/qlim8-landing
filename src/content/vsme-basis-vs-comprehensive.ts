@@ -2,16 +2,16 @@ import type { Article } from './article'
 
 export const artikel: Article = {
   slug: 'vsme-basis-vs-comprehensive',
-  title: 'Den ultimative VSME-guide: Skal din SMV vælge Basis- eller Comprehensive-modulet?',
+  title: 'Den ultimative guide til VS (tidl. VSME): Skal din SMV vælge Basis- eller Comprehensive-modulet?',
   description:
-    'EFRAG har defineret to moduler af VSME-standarden, Basis og Comprehensive. Den rigtige beslutning afhænger af, hvem der spørger efter jeres data og hvor I står strategisk. Her er den ærlige guide.',
+    'Den frivillige standard VS (tidl. VSME) har to moduler, Basis og Comprehensive. Den rigtige beslutning afhænger af, hvem der spørger efter jeres data og hvor I står strategisk. Her er den ærlige guide.',
   category: 'Compliance',
   publishedAt: '2026-05-06',
   readingTime: 14,
   sections: [
     {
       type: 'lead',
-      text: 'Det er det spørgsmål, jeg får mest fra danske SMV-ejere lige nu: Skal vi nøjes med VSME Basis-modulet, eller skal vi gå hele vejen og lave Comprehensive?',
+      text: 'Det er det spørgsmål, jeg får mest fra danske SMV-ejere lige nu: Skal vi nøjes med Basis-modulet i VS (tidl. VSME), eller skal vi gå hele vejen og lave Comprehensive?',
     },
     {
       type: 'paragraph',
@@ -19,36 +19,36 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Lad mig først give dig en hurtig opdatering på hvad VSME egentlig er i 2026, fordi det har ændret sig betydeligt siden standarden blev udgivet, og fordi der er en ny, vigtig udvikling, langt de fleste SMV\'er endnu ikke har hørt om.',
+      text: 'Lad mig først give dig en hurtig opdatering på hvad VS egentlig er i 2026, fordi standarden har skiftet navn og status siden den blev udgivet, og fordi der er en ny, vigtig udvikling, langt de fleste SMV\'er endnu ikke har hørt om.',
     },
 
-    { type: 'h2', text: 'VSME i 2026: Mere end en frivillig standard' },
+    { type: 'h2', text: 'VS i 2026: Frivillig, men med et lovfæstet loft over kundernes krav' },
     {
       type: 'paragraph',
-      text: 'VSME: Voluntary Sustainability Reporting Standard for non-listed SMEs, blev udviklet af EFRAG (European Financial Reporting Advisory Group) og godkendt i november 2024. Standarden blev finaliseret i december samme år, og den 30. juli 2025 vedtog EU-Kommissionen den officielt som Recommendation 2025/1710. Det betyder, at den nu er en formel europæisk anbefaling, ikke en juridisk bindende rapporteringspligt, men en officielt anerkendt fælles standard.',
+      text: 'Standarden hed oprindelig VSME (Voluntary Sustainability Reporting Standard for non-listed SMEs). Den blev udviklet af EFRAG (European Financial Reporting Advisory Group) og godkendt i november 2024, og den 30. juli 2025 vedtog EU-Kommissionen den som Recommendation 2025/1710: en anbefaling, ikke en juridisk bindende rapporteringspligt. I 2026 er anbefalingen afløst af VS, den frivillige standard. VS er Bilag I til Kommissionens delegerede forordning (EU) 2026/1560 af 3. juli 2026, der blev offentliggjort i EU-Tidende den 21. september 2026 og trådte i kraft den 24. september 2026. Fra den dato har VSME-anbefalingen ikke længere retsvirkninger. Standarden er stadig frivillig, der kræves ingen assurance, og opbygningen er den samme: Basis (B1-B11) og Comprehensive (C1-C9).',
     },
     {
       type: 'paragraph',
-      text: 'Det interessante er, hvad der skete kort efter. Den 24. februar 2026 vedtog EU Omnibus I-direktivet, der blandt andet introducerede en såkaldt Value Chain Cap. Det betyder, at store CSRD-omfattede virksomheder ikke længere må kræve mere ESG-data fra deres SMV-leverandører end det, VSME specificerer.',
+      text: 'Det interessante er, hvad der skete i mellemtiden. Omnibus I-direktivet (direktiv (EU) 2026/470) blev offentliggjort i EU-Tidende den 26. februar 2026 og trådte i kraft den 18. marts 2026. Det indførte blandt andet en såkaldt Value Chain Cap. Fra regnskabsår, der begynder den 1. januar 2027 eller senere, må virksomheder omfattet af CSRD ikke kræve mere ESG-data fra leverandører med højst 1.000 ansatte end de datapunkter, der er opregnet i bilag II til VS. Det er en delmængde af VS, ikke hele standarden.',
     },
     {
       type: 'paragraph',
-      text: 'Det er en bestemmelse, jeg synes alle danske SMV\'er burde kende. Hvis jeres største kunde har sendt et 40-siders ESG-spørgeskema med krav, der går langt ud over VSME, har I nu et juridisk grundlag for at sige nej. I behøver ikke svare på alt. I skal svare på VSME, hverken mere eller mindre. Det er et juridisk loft, ikke et gulv.',
+      text: 'Det er en bestemmelse, jeg synes alle danske SMV\'er burde kende. Hvis jeres største kunde har sendt et 40-siders ESG-spørgeskema med krav, der går langt ud over bilag II til VS, har I fra regnskabsåret 2027 et juridisk grundlag for at sige nej. Kunden må gerne spørge om mere, men skal oplyse, hvilke af de ønskede oplysninger der ligger over loftet, og at I har ret til at afslå. Kontraktvilkår, der kræver mere, er ikke bindende. Det er et juridisk loft, ikke et gulv. Loftet gælder kundens egen bæredygtighedsrapportering. Det dækker ikke forespørgsler til andre formål, fx due diligence, kreditvurdering eller risikostyring.',
     },
     {
       type: 'paragraph',
-      text: 'Det her flytter VSME fra at være "endnu en compliance-byrde" til at være et juridisk skjold. Bankerne har konvergeret om standarden, EU-kommissionen har officielt anbefalet den, og storkunder har nu fået en lovbestemt grænse for, hvor meget de må kræve. Hvis I vælger at lave VSME ordentligt, har I dokumentation, der er beskyttet af både regulatorisk konsensus og direktiv-tekst.',
+      text: 'Det her flytter VS fra at være "endnu en compliance-byrde" til at være et delvist juridisk skjold. Bankerne har konvergeret om standarden, EU-Kommissionen har fastsat den som den frivillige standard, og storkunder har fået en lovbestemt grænse for, hvor meget de må kræve til deres egen rapportering. Hvis I vælger at lave VS ordentligt, har I dokumentation, der passer til loftet, og som I kan henvise både bank og kunder til.',
     },
     { type: 'paragraph', text: 'Det er den verden, jeres beslutning om Basis eller Comprehensive bliver truffet i.' },
 
     { type: 'h2', text: 'Basis-modulet: Det stærke fundament' },
     {
       type: 'paragraph',
-      text: 'VSME Basis er det modul, der dækker hvad I faktisk har gjort. Det er bagudskuende, kvantitativt og fokuseret på de data, der typisk allerede findes i jeres systemer.',
+      text: 'VS Basis er det modul, der dækker hvad I faktisk har gjort. Det er bagudskuende, kvantitativt og fokuseret på de data, der typisk allerede findes i jeres systemer.',
     },
     {
       type: 'paragraph',
-      text: 'Konkret dækker Basis-modulet otte hovedområder. På miljøsiden: energiforbrug, drivhusgasudledninger i Scope 1, 2 og 3, vandforbrug, og biodiversitet (med begrænset omfang for SMV\'er, der ikke arbejder direkte med naturpåvirkning). På den sociale side: medarbejderforhold, arbejdsmiljø, og en grundlæggende beskrivelse af forretningsetik og governance. På styringssiden: beskrivelse af bæredygtighedspolitikker og hvem i organisationen, der har ansvar.',
+      text: 'Konkret dækker Basis-modulet (B1-B11) disse hovedområder. På miljøsiden: energiforbrug, drivhusgasudledninger i Scope 1, 2 og 3, vandforbrug, og biodiversitet (med begrænset omfang for SMV\'er, der ikke arbejder direkte med naturpåvirkning). På den sociale side: medarbejderforhold, arbejdsmiljø, og en grundlæggende beskrivelse af forretningsetik og governance. På styringssiden: beskrivelse af bæredygtighedspolitikker og hvem i organisationen, der har ansvar.',
     },
     {
       type: 'paragraph',
@@ -56,11 +56,11 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'EFRAG har udgivet en officiel Excel-skabelon, og det er den, bankerne foretrækker. Den er maskinaflæselig, så bankrådgiveren kan trække jeres tal direkte ind i deres egne kreditmodeller uden manuel indtastning. Hvis I afleverer en pæn hjemmelavet PDF, der ikke følger skabelonens struktur, er der en god chance for, at jeres dokumentation aldrig kommer ind i bankens system. Det er sådan en lille teknisk detalje, som koster reel værdi for jer, hvis I rammer forkert.',
+      text: 'EFRAG har udgivet en officiel digital skabelon til VS (Excel og en XBRL-taxonomi, version 2.0.1 fra 1. december 2026), og det er det format, bankerne foretrækker. EFRAG markerer de ældre VSME-skabeloner som forældede. Skabelonen er maskinaflæselig, så bankrådgiveren kan trække jeres tal direkte ind i deres egne kreditmodeller uden manuel indtastning. Hvis I afleverer en pæn hjemmelavet PDF, der ikke følger skabelonens struktur, er der en god chance for, at jeres dokumentation aldrig kommer ind i bankens system. Det er sådan en lille teknisk detalje, som koster reel værdi for jer, hvis I rammer forkert.',
     },
     {
       type: 'richtext',
-      html: '<p>For en almindelig dansk SMV med 15-50 ansatte og en tilkoblet datakilde tager VSME Basis typisk få timer at færdiggøre med den rigtige software, og 3-6 uger med <a href="/blog/klimaregnskab-excel">manuelt arbejde i Excel</a>.</p>',
+      html: '<p>For en almindelig dansk SMV med 15-50 ansatte og en tilkoblet datakilde tager VS Basis typisk få timer at færdiggøre med den rigtige software, og 3-6 uger med <a href="/blog/klimaregnskab-excel">manuelt arbejde i Excel</a>.</p>',
     },
     {
       type: 'paragraph',
@@ -79,7 +79,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Modulet indeholder syv specifikke disclosure-områder, C1 til C7. EFRAG udgav i december 2025 detaljerede Supporting Guides for tre af de mest centrale, og udgav i februar 2026 en serie pædagogiske videoer for at hjælpe SMV\'er med at navigere dem. Det giver et indtryk af kompleksiteten: når EFRAG selv vurderer, at SMV\'er har brug for videoinstruktion til at forstå Comprehensive, så er det ikke noget, man læser en eftermiddag og udfylder.',
+      text: 'Modulet indeholder ni specifikke disclosure-områder, C1 til C9. EFRAG udgav i december 2025 detaljerede Supporting Guides for tre af de mest centrale, og udgav i februar 2026 en serie pædagogiske videoer for at hjælpe SMV\'er med at navigere dem. Det giver et indtryk af kompleksiteten: når EFRAG selv vurderer, at SMV\'er har brug for videoinstruktion til at forstå Comprehensive, så er det ikke noget, man læser en eftermiddag og udfylder.',
     },
     { type: 'paragraph', text: 'De tre centrale disclosures er:' },
     {
@@ -92,11 +92,11 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'C7: Medarbejderforhold og leverandørkæde-hensyn. En udvidet beskrivelse af, hvordan I behandler både egne medarbejdere og dem i jeres værdikæde.',
+      text: 'C7: Alvorlige hændelser inden for menneskerettigheder i egen arbejdsstyrke og værdikæde. En udvidet beskrivelse af, hvordan I forebygger og håndterer dem.',
     },
     {
       type: 'paragraph',
-      text: 'De øvrige disclosures (C1, C4, C5, C6) dækker emner som finansielle bæredygtighedsrisici, due diligence-processer, og sektorspecifikke forhold. De er typisk mindre tunge, men kræver stadig arbejde.',
+      text: 'De øvrige disclosures (C1, C4, C5, C6, C8 og C9) dækker emner som finansielle bæredygtighedsrisici, due diligence-processer, og sektorspecifikke forhold. De er typisk mindre tunge, men kræver stadig arbejde.',
     },
     {
       type: 'paragraph',
@@ -114,11 +114,11 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Banken spørger næsten altid efter Basis. Bankerne kører i kreditmodeller, der har brug for kvantificerbare data: udledning, energiforbrug, eksponering mod fysiske og omstillingsrisici. De har ikke brug for at vide, om I har en politik for medarbejderudvikling formuleret i fem afsnit. Min erfaring fra at tale med bankrådgivere over hele Danmark (Nykredit, Jyske Bank, Danske Bank Erhverv, Sparekassen Sjælland-Fyn, og flere mindre lokalbanker) er at de stort set alle tager imod VSME Basis som tilstrækkelig dokumentation, så længe tallene er sporbare og rapporten er i det officielle format.',
+      text: 'Banken spørger næsten altid efter Basis. Bankerne kører i kreditmodeller, der har brug for kvantificerbare data: udledning, energiforbrug, eksponering mod fysiske og omstillingsrisici. De har ikke brug for at vide, om I har en politik for medarbejderudvikling formuleret i fem afsnit. Min erfaring fra at tale med bankrådgivere over hele Danmark (Nykredit, Jyske Bank, Danske Bank Erhverv, Sparekassen Sjælland-Fyn, og flere mindre lokalbanker) er at de stort set alle tager imod VS Basis (tidligere VSME Basis) som tilstrækkelig dokumentation, så længe tallene er sporbare og rapporten er i det officielle format. Værdikædeloftet beskytter ikke mod en banks kreditvurdering, så her gælder bankens egne krav.',
     },
     {
       type: 'paragraph',
-      text: 'Store CSRD-kunder spørger efter Comprehensive, men kun til en grænse. Det er her, Value Chain Cap fra Omnibus I-direktivet bliver afgørende. Hvis jeres største kunde er en CSRD-omfattet virksomhed med over 1.000 medarbejdere, må de stille spørgsmål om VSME-indhold, men de må ikke længere kræve mere end det. Hvis I har lavet VSME Basis og en mindre del af Comprehensive, typisk C3 om reduktionsmål, som er det, store kunder primært bruger til deres egen Scope 3-rapportering. Så har I dækket, hvad I lovligt skal levere. Hvis kunden alligevel kræver mere, har I et legitimt grundlag for at sige nej eller forhandle.',
+      text: 'Store CSRD-kunder spørger efter mere end Basis, men kun til en grænse. Det er her, værdikædeloftet fra Omnibus I-direktivet bliver afgørende. Hvis jeres største kunde er CSRD-omfattet (over 1.000 ansatte og over 450 mio. euro i nettoomsætning), og I selv har højst 1.000 ansatte, må kunden fra regnskabsåret 2027 ikke kræve flere datapunkter til sin egen bæredygtighedsrapportering end dem, der står i bilag II til VS: dele af B1, B3, B6, B7, B8, B9 og B10 og, hvis I har mere end 10 ansatte, dele af C1, C5, C6 og C7. C3 om reduktionsmål er ikke med. Så har I dækket, hvad kunden kan kræve. Hvis kunden alligevel beder om mere, skal kunden oplyse, hvad der ligger over loftet, og at I har ret til at sige nej eller forhandle.',
     },
     {
       type: 'paragraph',
@@ -126,7 +126,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Forbrugere og medier spørger sjældent direkte. Men hvis I markedsfører jer som "klimavenlig", "grøn" eller "bæredygtig", forventer Forbrugerombudsmanden, at I kan dokumentere det. Et VSME Comprehensive med konkrete mål og handlinger er en del af det dokumentationsgrundlag. Et tomt brand-statement uden underliggende strategi er det, der typisk udløser greenwashing-anklager.',
+      text: 'Forbrugere og medier spørger sjældent direkte. Men hvis I markedsfører jer som "klimavenlig", "grøn" eller "bæredygtig", forventer Forbrugerombudsmanden, at I kan dokumentere det. Et VS Comprehensive med konkrete mål og handlinger er en del af det dokumentationsgrundlag. Et tomt brand-statement uden underliggende strategi er det, der typisk udløser greenwashing-anklager.',
     },
     {
       type: 'paragraph',
@@ -137,15 +137,15 @@ export const artikel: Article = {
     { type: 'paragraph', text: 'Lad mig være konkret om arbejdsmængden, fordi det er det, de fleste artikler holder mystisk.' },
     {
       type: 'paragraph',
-      text: 'VSME Basis i praksis for en typisk SMV med tilkoblet regnskabssystem og eldeklaration: dataindsamling sker automatisk eller på få timer; kategorisering og validering tager typisk 2-4 timer; rapport-generering i den officielle skabelon tager 5-10 minutter med den rigtige software. Total: en halv arbejdsdag for første rapport, mindre for de efterfølgende, forudsat at dataindsamlingen kører i baggrunden.',
+      text: 'VS Basis i praksis for en typisk SMV med tilkoblet regnskabssystem og eldeklaration: dataindsamling sker automatisk eller på få timer; kategorisering og validering tager typisk 2-4 timer; rapport-generering i den officielle skabelon tager 5-10 minutter med den rigtige software. Total: en halv arbejdsdag for første rapport, mindre for de efterfølgende, forudsat at dataindsamlingen kører i baggrunden.',
     },
     {
       type: 'paragraph',
-      text: 'Hvis I gør det manuelt i Excel, ganger I tiden med 30-50, fordi I selv skal slå emissionsfaktorer op, opdatere dem løbende, og bygge VSME-strukturen fra bunden. Det er ikke umuligt: det er bare meget mere arbejde.',
+      text: 'Hvis I gør det manuelt i Excel, ganger I tiden med 30-50, fordi I selv skal slå emissionsfaktorer op, opdatere dem løbende, og bygge VS-strukturen fra bunden. Det er ikke umuligt: det er bare meget mere arbejde.',
     },
     {
       type: 'paragraph',
-      text: 'VSME Comprehensive i praksis for samme virksomhed: Basis-data er stadig grundlaget, men dertil kommer mindst tre faser. Først en strategiproces, hvor ledelsen definerer reduktionsmål og handlinger, typisk en workshop på en halv eller hel dag. Derefter en plan for tiltagene, hvor I vælger de tiltag, der skal bringe jer til målet, og vurderer deres effekt: udskiftning af bilflåde, energirenovering og lignende. Den del har vi bygget reduktionsmål og en tiltagsplan til: I skriver selv tiltagene ind med jeres eget skøn over effekten, helst sammen med en rådgiver, og knytter dem til målet. Og endelig dokumentation i de specifikke disclosures C1-C7 efter EFRAG\'s Supporting Guides: det er typisk her, en konsulent eller intern facilitator gør størst forskel, fordi det handler om at oversætte strategi til den rigtige form.',
+      text: 'VS Comprehensive i praksis for samme virksomhed: Basis-data er stadig grundlaget, men dertil kommer mindst tre faser. Først en strategiproces, hvor ledelsen definerer reduktionsmål og handlinger, typisk en workshop på en halv eller hel dag. Derefter en plan for tiltagene, hvor I vælger de tiltag, der skal bringe jer til målet, og vurderer deres effekt: udskiftning af bilflåde, energirenovering og lignende. Den del har vi bygget reduktionsmål og en tiltagsplan til: I skriver selv tiltagene ind med jeres eget skøn over effekten, helst sammen med en rådgiver, og knytter dem til målet. Og endelig dokumentation i de specifikke disclosures C1-C9 efter EFRAG\'s Supporting Guides: det er typisk her, en konsulent eller intern facilitator gør størst forskel, fordi det handler om at oversætte strategi til den rigtige form.',
     },
     {
       type: 'paragraph',
@@ -153,7 +153,7 @@ export const artikel: Article = {
     },
     { type: 'paragraph', text: 'Det er ikke en byrde, der vælter en SMV. Men det er heller ikke noget, man bare lige snupper med ved siden af.' },
 
-    { type: 'h2', text: 'Bliver VSME obligatorisk? Mit ærlige bud' },
+    { type: 'h2', text: 'Bliver VS obligatorisk? Mit ærlige bud' },
     {
       type: 'paragraph',
       text: 'Det er det spørgsmål, der ofte kommer hen mod slutningen af samtaler med SMV-ejere: "Hvorfor skal vi overhovedet gøre det, hvis det er frivilligt? Kan vi ikke bare vente?"',
@@ -161,16 +161,16 @@ export const artikel: Article = {
     { type: 'paragraph', text: 'Lad mig give dig den nuancerede version, fordi den er vigtig.' },
     {
       type: 'paragraph',
-      text: 'Juridisk er VSME frivilligt i dag, og det forbliver formelt frivilligt i hvert fald de næste par år. EU-Kommissionen har i deres Omnibus-pakke fra februar 2025 foreslået, at VSME skal kunne bruges som basis for en fremtidig delegeret retsakt, der gælder for virksomheder mellem 250 og 1.000 medarbejdere, altså som en obligatorisk standard for det segment, der er for stort til at være "rigtig SMV" men for lille til at være omfattet af CSRD. Den proces er igangværende, men der er ingen klar tidslinje, og det politiske klima er præget af modsatrettede signaler. Det danske erhvervsministerium har eksplicit talt om at "trykke på pauseknappen" på dele af ESG-regelsættet, og en del af CSRD-tærsklerne diskuteres aktivt i Bruxelles.',
+      text: 'Juridisk er VS frivilligt. Der er ingen rapporteringspligt og intet krav om assurance. Omnibus I har tværtimod indsnævret, hvem der er omfattet af CSRD: virksomheder med over 1.000 ansatte og over 450 mio. euro i nettoomsætning. I Danmark blev L 7, der gennemfører forenklingen, vedtaget den 1. december 2026 og træder i kraft den 1. januar 2027. Kravet om at rapportere bæredygtighed efter årsregnskabsloven gælder derefter store virksomheder, der i to regnskabsår i træk overstiger både 3.530 mio. kr. i nettoomsætning og i gennemsnit 1.000 fuldtidsansatte. Loven indfører også værdikædeloftet i dansk ret fra regnskabsåret 2027. Ingen af delene gør VS obligatorisk for SMV\'er.',
     },
     {
       type: 'paragraph',
-      text: 'Min ærlige vurdering: Jeg ville ikke planlægge ud fra, at VSME bliver juridisk obligatorisk for danske SMV\'er under 250 medarbejdere de næste fem år. Det er ikke umuligt, særligt hvis EU\'s politik for bæredygtighedsstandarder tager en mere ekspansiv retning igen, men det er heller ikke sandsynligt på kort sigt.',
+      text: 'Min ærlige vurdering: Jeg ville ikke planlægge ud fra, at VS bliver juridisk obligatorisk for danske SMV\'er. Standarden er frivillig efter sin egen tekst, og lovgivningen går i øjeblikket i den modsatte retning: færre virksomheder er omfattet af pligten.',
     },
     { type: 'paragraph', text: 'Det er bare ikke det interessante spørgsmål.' },
     {
       type: 'paragraph',
-      text: 'Det interessante spørgsmål er, om VSME bliver kommercielt obligatorisk. Og det er allerede sket. Banker har konvergeret om det. Store CSRD-kunder har konvergeret om det. EU-Kommissionen har officielt anbefalet det. Value Chain Cap har gjort det til det juridiske loft for hvad nogen må kræve af jer. Det er ikke et lovkrav: det er det facto-standard for bæredygtighedsdokumentation i SMV-segmentet i Europa, og det er stort set sikkert at forblive det.',
+      text: 'Det interessante spørgsmål er, om VS bliver kommercielt forventet. Banker har konvergeret om det. Store CSRD-kunder har konvergeret om det. EU-Kommissionen har fastsat det som den frivillige standard. Og værdikædeloftet gør VS til rammen for, hvad store kunder må kræve til deres egen rapportering. Det er ikke et lovkrav: det er en de facto-standard for bæredygtighedsdokumentation i SMV-segmentet i Europa, og der er intet, der tyder på, at det ændrer sig.',
     },
     {
       type: 'paragraph',
@@ -178,7 +178,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Pointen er ikke "lov siger I skal". Pointen er, at I uanset hvad bliver mødt med kravet i en kommerciel sammenhæng, hvor det at have ordentlig VSME-dokumentation reelt giver jer kapitaladgang, kunder og udbudsmuligheder. Det er en investering, ikke en compliance-byrde. Det er præcis den slags investering, hvor det er bedre at komme i gang lidt før end lidt for sent.',
+      text: 'Pointen er ikke "lov siger I skal". Pointen er, at I uanset hvad bliver mødt med kravet i en kommerciel sammenhæng, hvor det at have ordentlig VS-dokumentation reelt giver jer kapitaladgang, kunder og udbudsmuligheder. Det er en investering, ikke en compliance-byrde. Det er præcis den slags investering, hvor det er bedre at komme i gang lidt før end lidt for sent.',
     },
 
     { type: 'h2', text: 'Min konkrete anbefaling' },
@@ -200,31 +200,31 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Undgå at vælge Comprehensive af de forkerte grunde. Det er ikke "den seriøse" version af VSME. Det er en anden version, til et andet formål. At lave Comprehensive uden et reelt formål er præcis den slags overinvestering, der får SMV\'er til at miste tilliden til hele ESG-projektet.',
+      text: 'Undgå at vælge Comprehensive af de forkerte grunde. Det er ikke "den seriøse" version af VS. Det er en anden version, til et andet formål. At lave Comprehensive uden et reelt formål er præcis den slags overinvestering, der får SMV\'er til at miste tilliden til hele ESG-projektet.',
     },
 
     { type: 'h2', text: 'Hvordan vi håndterer det i qlim8' },
     {
       type: 'paragraph',
-      text: 'For klarhedens skyld om hvordan vi har struktureret det i platformen: qlim8 Basis dækker VSME Basis fuldt ud med wizard, audit trail og den officielle EFRAG Excel-eksport. Det er bygget til at få dig fra "jeg har et regnskabssystem" til "jeg har en bankklar Basis-rapport" på under en arbejdsdag.',
+      text: 'For klarhedens skyld om hvordan vi har struktureret det i platformen: qlim8 Basis dækker VS Basis fuldt ud med wizard, audit trail og en Excel-eksport i EFRAG\'s skabelon. Det er bygget til at få dig fra "jeg har et regnskabssystem" til "jeg har en bankklar Basis-rapport" på under en arbejdsdag.',
     },
     {
       type: 'paragraph',
-      text: 'qlim8 Udvidet tilføjer VSME Comprehensive med wizard for C1-C7 samt analyse af kategorier, leverandører og udvikling. Det er bygget til den virksomhed, der har taget skridtet og vil arbejde med ESG strategisk. Mål for Scope 1 og 2 sætter I i qlim8, og de skrives ind i C3 sammen med de tiltag, I har knyttet til dem. Hvilke reduktionsfunktioner der følger med hver pakke, står på /priser.',
+      text: 'qlim8 Udvidet tilføjer VS Comprehensive (i appen: VS Udvidet) med wizard for C1-C9 samt analyse af kategorier, leverandører og udvikling. Det er bygget til den virksomhed, der har taget skridtet og vil arbejde med ESG strategisk. Mål for Scope 1 og 2 sætter I i qlim8, og de skrives ind i C3 sammen med de tiltag, I har knyttet til dem. Hvilke reduktionsfunktioner der følger med hver pakke, står på /priser.',
     },
     {
       type: 'paragraph',
-      text: 'Forskellen er ikke kun feature-niveau. Det er en anden brugersituation. Hvis I er i tvivl om hvilken I skal vælge, så start med qlim8 Basis, brug et eller to kvartaler på at få VSME Basis på plads, og opgrader når I har et konkret behov for Comprehensive. Det er den rækkefølge, vi anbefaler alle nye kunder, der ikke kommer ind med et akut Comprehensive-krav fra en kunde. Basis og Udvidet køber I direkte i appen, og priserne står på /priser. Vil du se forskellen i praksis først, så book en demo, eller ring til mig på +45 93 90 13 84.',
+      text: 'Forskellen er ikke kun feature-niveau. Det er en anden brugersituation. Hvis I er i tvivl om hvilken I skal vælge, så start med qlim8 Basis, brug et eller to kvartaler på at få VS Basis på plads, og opgrader når I har et konkret behov for Comprehensive. Det er den rækkefølge, vi anbefaler alle nye kunder, der ikke kommer ind med et akut Comprehensive-krav fra en kunde. Basis og Udvidet køber I direkte i appen, og priserne står på /priser. Vil du se forskellen i praksis først, så book en demo, eller ring til mig på +45 93 90 13 84.',
     },
 
-    { type: 'h2', text: 'VSME er et skjold, ikke kun en byrde' },
+    { type: 'h2', text: 'VS er et skjold, ikke kun en byrde' },
     {
       type: 'paragraph',
-      text: 'Lad mig slutte med at vende tilbage til Value Chain Cap, fordi det er den vigtigste enkelte udvikling i dansk SMV-ESG i 2026, og fordi den ændrer, hvordan I bør tænke om hele VSME-projektet.',
+      text: 'Lad mig slutte med at vende tilbage til værdikædeloftet, fordi det er den vigtigste enkelte udvikling i dansk SMV-ESG i 2026, og fordi det ændrer, hvordan I bør tænke om hele VS-projektet.',
     },
     {
       type: 'paragraph',
-      text: 'Hvis I gør VSME ordentligt, og det er ligegyldigt om I starter med Basis eller går hele vejen til Comprehensive, så har I dokumentation, der er beskyttet af både regulatorisk konsensus, EU-anbefaling og direktiv-tekst. Jeres bankrådgiver kan ikke kræve mere end VSME. Jeres store CSRD-kunde kan ikke kræve mere end VSME. Den uendelige række af stadigt mere detaljerede spørgeskemaer, som mange SMV\'er har frygtet, har nu et juridisk loft.',
+      text: 'Hvis I gør VS ordentligt, og det er ligegyldigt om I starter med Basis eller går hele vejen til Comprehensive, så har I dokumentation, der passer til det loft, EU nu har lagt over, hvad store virksomheder må kræve af deres leverandører. Jeres store CSRD-kunde kan fra regnskabsåret 2027 ikke kræve mere til sin egen rapportering end bilag II til VS, hvis I har højst 1.000 ansatte. Banken har sine egne behov og er ikke omfattet af loftet, men den kan bruge samme rapport. Den uendelige række af stadigt mere detaljerede spørgeskemaer, som mange SMV\'er har frygtet, har fået et juridisk loft, når de bruges til kundens bæredygtighedsrapportering.',
     },
     {
       type: 'paragraph',
@@ -235,6 +235,6 @@ export const artikel: Article = {
       text: 'Det er værdien af at vælge en standard og holde sig til den. Og det er den ene gang, hvor jeg vil sige, at en mindre, men løbende investering i et godt setup giver mere værdi end et større ad-hoc-projekt, der laves om hvert år.',
     },
     { type: 'paragraph', text: 'Start hvor I er. Vælg den modul-version, der dækker dem, der spørger jer i dag. Byg ovenpå, når en ny situation opstår.' },
-    { type: 'paragraph', text: 'Det er det. Det er den ultimative VSME-guide. Resten er detaljer.' },
+    { type: 'paragraph', text: 'Det er det. Det er den ultimative VS-guide. Resten er detaljer.' },
   ],
 }

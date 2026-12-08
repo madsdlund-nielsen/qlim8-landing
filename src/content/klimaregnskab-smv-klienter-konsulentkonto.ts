@@ -16,7 +16,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Efter Omnibus I gælder CSRD kun virksomheder med over 1.000 ansatte og over 450 mio. euro i omsætning. Det er cirka 220 danske virksomheder, og deres leverandører er ofte SMV\'er.',
+      text: 'Efter Omnibus I gælder CSRD kun virksomheder med over 1.000 ansatte og over 450 mio. euro i nettoomsætning. I Danmark gælder pligten fra 1. januar 2027 virksomheder over både 1.000 ansatte og 3.530 mio. kr. i nettoomsætning i to år i træk (L 7, vedtaget 1. december 2026). Det er cirka 220 danske virksomheder, og deres leverandører er ofte SMV\'er.',
     },
     {
       type: 'paragraph',
@@ -100,7 +100,7 @@ export const artikel: Article = {
       text: 'Tiltagene kan samles i pakker. For virksomheder i brancher med stor klimapåvirkning samler qlim8 dem også i en overgangsplan.',
     },
 
-    { type: 'h2', text: 'Hvilke politikker skal en virksomhed have til en VS-rapport (VSME)?' },
+    { type: 'h2', text: 'Hvilke politikker skal en virksomhed have til en VS-rapport (tidl. VSME)?' },
     {
       type: 'paragraph',
       text: 'VS er frivillig at bruge og kræver hverken dobbelt væsentlighedsanalyse eller revision. Basismodulet beder i B2 om praksis, politikker og initiativer for omstillingen. Det udvidede modul uddyber det i C2 og beder i C6 om politikker og processer for menneskerettigheder.',
@@ -189,7 +189,7 @@ export const artikel: Article = {
     },
 
     { type: 'h2', text: 'Ofte stillede spørgsmål' },
-    { type: 'h3', text: 'Er VS (VSME) en pligt for SMV\'er?' },
+    { type: 'h3', text: 'Er VS (tidl. VSME) en pligt for SMV\'er?' },
     {
       type: 'richtext',
       html: '<p>Nej. <a href="/blog/hvad-er-vsme-vs">VS er frivillig at bruge</a>. Den er EU-forordning (EU) 2026/1560 og har været i kraft siden 24. september 2026.</p>',

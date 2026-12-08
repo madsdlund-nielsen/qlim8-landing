@@ -25,9 +25,9 @@ const TOOLS = [
   { name: "list_emissions", description: "Raw emission entries, cursor-paginated" },
   { name: "get_emission_lineage", description: "Full lineage for one entry: source activity, factor, audit hashes" },
   { name: "list_activities", description: "Invoices and transactions behind the emissions" },
-  { name: "list_reports", description: "Previously generated reports (VSME, ESG report)" },
+  { name: "list_reports", description: "Previously generated reports (VS, older VSME reports, ESG report)" },
   { name: "get_report_status", description: "Poll a report render job" },
-  { name: "generate_report", description: "Start a VSME Basic, VSME BP or VSME Comprehensive report" },
+  { name: "generate_report", description: "Start a VS report (the voluntary standard: Basic, or Basic and Comprehensive) as a ZIP with the Excel template, a PDF and the audit trail. VSME reports can no longer be made" },
   { name: "get_report_attestations", description: "Third-party auditor sign-offs, version-locked to a report" },
   { name: "list_data_sources", description: "Connected accounting systems and their sync status" },
   { name: "get_quota_status", description: "Invoice ingestion quota" },
@@ -55,7 +55,7 @@ const TOOLS = [
 const DISCOVERY = {
   name: "qlim8",
   description:
-    "Danish ESG platform for carbon accounting and VSME sustainability reporting. Query Scope 1-3 greenhouse gas emissions, generate VSME Basic and Comprehensive reports against EFRAG's workbook, trace any figure to its source invoice and emission factor, and plan reductions.",
+    "Danish ESG platform for carbon accounting and sustainability reporting under VS, the voluntary standard (formerly VSME). Query Scope 1-3 greenhouse gas emissions, generate VS Basic and Comprehensive reports in EFRAG's Excel template, trace any figure to its source invoice and emission factor, and plan reductions.",
   homepage: "https://qlim8.com",
   documentation: "https://developers.qlim8.com/mcp/",
   remote: {

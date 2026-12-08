@@ -2,8 +2,8 @@
 //
 // English prose over Danish page links, deliberately. The pages themselves stay
 // Danish (CLAUDE.md), but this file is never rendered to a visitor, and the
-// query that prompted this work ("Danish software for VSME reports with an MCP
-// server") is the kind that gets asked in English. The entity names a model
+// query that prompted this work ("Danish software for VS (formerly VSME) reports
+// with an MCP server") is the kind that gets asked in English. The entity names a model
 // matches against belong here in the language of the question.
 //
 // Kept in step with the site by construction: the page list comes from
@@ -96,12 +96,13 @@ export async function GET() {
 
   const body = `# qlim8
 
-> qlim8 is a Danish ESG platform for carbon accounting and VSME sustainability
-> reporting, built for small and medium-sized enterprises. It calculates Scope 1,
+> qlim8 is a Danish ESG platform for carbon accounting and sustainability
+> reporting under VS (the voluntary standard, formerly VSME), built for small and
+> medium-sized enterprises. It calculates Scope 1,
 > 2 and 3 greenhouse gas emissions directly from Danish accounting systems
 > (Dinero, e-conomic, Billy) and metered electricity from Eloverblik/Energinet,
-> and produces VSME Basic and VSME Comprehensive reports against EFRAG's own
-> workbook. It exposes that data to AI agents through a built-in Model Context
+> and produces VS Basic, or VS Basic and Comprehensive, reports in EFRAG's
+> own Excel template. It exposes that data to AI agents through a built-in Model Context
 > Protocol (MCP) server. The website is in Danish; this file and the API surface
 > are in English.
 
@@ -133,14 +134,17 @@ Representative tools: \`get_emissions_summary\`, \`get_emissions_by_scope3_categ
 \`get_report_attestations\`, \`list_suppliers\`, \`get_value_chain_coverage\`,
 \`list_targets\`, \`create_target\`, \`get_target_progress\`, \`list_actions\`, \`create_webhook\`.
 
-## VSME reporting
+## VS reporting (formerly VSME)
 
-VSME (Voluntary SME standard) is EFRAG's voluntary sustainability reporting
-standard for SMEs. qlim8 produces both versions and an AI agent can start either
-one with \`generate_report\`.
+VS is the EU's voluntary standard for sustainability reporting (Annex I to
+Commission Delegated Regulation (EU) 2026/1560, in force 24 September 2026). It
+replaces the VSME recommendation. qlim8 produces VS Basic, or VS Basic and
+Comprehensive, and an AI agent can start the report with \`generate_report\`.
+New VSME reports can no longer be made; existing ones can still be listed and
+downloaded.
 
-- [VSME reporting](${BASE_URL}/produkt/vsme-rapport.md): VSME Basic and Comprehensive in one place, and the data each module asks for
-- [VSME reporting via an AI agent](${BASE_URL}/integrationer/vsme-rapport-med-ai-agent.md)
+- [VS reporting (formerly VSME)](${BASE_URL}/produkt/vsme-rapport.md): VS Basic and Comprehensive in one place, and the data each module asks for
+- [VS reporting via an AI agent](${BASE_URL}/integrationer/vsme-rapport-med-ai-agent.md)
 
 ## Developer surfaces
 

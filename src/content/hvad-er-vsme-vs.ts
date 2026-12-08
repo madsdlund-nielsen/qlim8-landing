@@ -113,15 +113,15 @@ export const artikel: Article = {
     { type: 'h3', text: 'Hvad betyder det i Danmark?' },
     {
       type: 'paragraph',
-      text: 'Regeringen fremsatte den 7. oktober 2026 lovforslaget, der fører ændringerne ind i årsregnskabsloven. Det var sat til første behandling i Folketinget den 23. oktober, og loven foreslås at træde i kraft den 1. januar 2027.',
+      text: 'Regeringen fremsatte den 7. oktober 2026 lovforslaget (L 7), der fører ændringerne ind i årsregnskabsloven. Folketinget vedtog det den 1. december 2026, og loven træder i kraft den 1. januar 2027.',
     },
     { type: 'paragraph', text: 'I danske tal betyder det:' },
     {
       type: 'list',
       items: [
-        'CSRD gælder kun for virksomheder med over 1.000 ansatte og en nettoomsætning over 3.530 millioner kroner i to år i træk.',
-        'Antallet af danske virksomheder med pligt til bæredygtighedsrapportering falder fra cirka 2.200 til cirka 220.',
-        'Kravet om en redegørelse for samfundsansvar efter årsregnskabslovens § 99 a ophæves for store virksomheder fra regnskabsåret 2026. Et nyt krav i ledelsesberetningen dækker de ikke-finansielle forhold, der er nødvendige for at forstå virksomhedens udvikling.',
+        'Pligten til at rapportere om bæredygtighed gælder store virksomheder, der i to regnskabsår i træk overstiger både 1.000 fuldtidsansatte i gennemsnit og en nettoomsætning på 3.530 millioner kroner.',
+        'Cirka 220 danske virksomheder forventes at være omfattet. Børsnoterede SMV\'er er ikke med.',
+        'Kravet om en redegørelse for samfundsansvar ophæves fra regnskabsår, der begynder den 1. januar 2026 eller senere. Efter høringsudkastet dækker et nyt krav i ledelsesberetningen de miljø- og personaleforhold, der er nødvendige for at forstå virksomhedens udvikling, for store virksomheder uden pligt til at rapportere om bæredygtighed.',
       ],
     },
     {
@@ -369,7 +369,7 @@ export const artikel: Article = {
       type: 'richtext',
       html:
         '<ol>' +
-        '<li>Afklar jeres position. Har I over 1.000 ansatte og over 3.530 millioner kroner i omsætning, er I omfattet af CSRD. Er I uden CSRD-pligt og har op til 1.000 ansatte, er I en beskyttet virksomhed.</li>' +
+        '<li>Afklar jeres position. Har I i to regnskabsår i træk over 1.000 ansatte og over 3.530 millioner kroner i nettoomsætning, er I omfattet af den danske rapporteringspligt. Er I uden den pligt og har op til 1.000 ansatte, er I en beskyttet virksomhed.</li>' +
         '<li>Tæl jeres ansatte. Grænsen ved 10 ansatte afgør, hvor meget en CSRD-kunde kan kræve af jer.</li>' +
         '<li>Byg basismodulet først. Energi og scope 1 og 2 kommer fra el-, varme- og brændstofregninger. Medarbejderdata, arbejdsmiljø og uddannelse ligger i lønsystemet og HR. Det meste findes allerede i bogholderiet.</li>' +
         '<li>Spørg kunderne og banken. Find ud af, hvad jeres største kunder og jeres bank har brug for, før spørgeskemaet lander.</li>' +
