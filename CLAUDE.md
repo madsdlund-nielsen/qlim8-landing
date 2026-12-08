@@ -186,7 +186,7 @@ from the CMS, as a photo does.
 **Photos are never in this repo.** They are uploaded in the app's `/admin` and
 carried by image fields: `landing.images` (`hero`, `feature1` to `feature3`) and
 `about.images` (`founder`, the portrait in every ContactBox, with
-`public/branding/founder-mugshot.png` as the fallback) as their own page keys, and `hero.imageUrl` (with `imageAlt` in the
+the bundled fallbacks in `public/branding/`: `founder-portrait.jpg` (4:5) in the ContactBox, `founder-landscape.jpg` (3:2) on `/events/dma`, `founder-headshot.jpg` (square) on `/om-os`; each is cropped for the frame it fills, since `Photo` crops from the centre) as their own page keys, and `hero.imageUrl` (with `imageAlt` in the
 copy) on every marketing page and hub. A page without a photo renders without
 one: the `Photo` component (`src/components/ds/Photo.tsx`) makes no placeholder
 box, so a missing photo is never a hole in the layout. The order list, the style

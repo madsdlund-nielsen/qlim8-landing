@@ -1,6 +1,6 @@
 // The contact box (design-system/komponenter/ContactBox.md): a human to talk
 // to. A portrait (the CMS image about.images.founder, with the bundled
-// public/branding/founder-mugshot.png as the fallback), the phone number and
+// public/branding/founder-portrait.jpg as the fallback), the phone number and
 // the mail as links in sage, and one full-width primary button. `children`
 // stands above the card on the right (the homepage puts the Quote there).
 import * as React from "react";
@@ -11,7 +11,7 @@ import { getSelfServe } from "@/lib/selfServe";
 import { resolveCta } from "@/lib/packageView";
 import { CONTACT_EMAIL, CONTACT_EMAIL_HREF, PHONE_DISPLAY, PHONE_HREF } from "@/content/cta";
 
-const FALLBACK_PORTRAIT = "/branding/founder-mugshot.png";
+const FALLBACK_PORTRAIT = "/branding/founder-portrait.jpg";
 
 /** `text` with the first `needle` turned into a link: the number and the address stay one source of truth (cta.ts). */
 function linkify(text: string, needle: string, href: string): React.ReactNode {

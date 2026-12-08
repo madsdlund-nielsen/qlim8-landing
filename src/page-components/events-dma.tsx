@@ -10,7 +10,7 @@ import { resolveCta } from "@/lib/packageView";
 import { CONTACT_EMAIL, CONTACT_EMAIL_HREF, PHONE_DISPLAY, PHONE_HREF } from "@/content/cta";
 import { DMA_BOOKING_URL, DMA_COPY } from "@/content/copy/events-dma";
 
-const FALLBACK_PORTRAIT = "/branding/founder-mugshot.png";
+const FALLBACK_PORTRAIT = "/branding/founder-landscape.jpg";
 
 // /events/dma: the double materiality screening. A server component; only
 // DmaAnalysis (the questions, the matrix and the profile) is "use client".
