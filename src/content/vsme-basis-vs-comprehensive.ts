@@ -118,7 +118,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Store CSRD-kunder spørger efter mere end Basis, men kun til en grænse. Det er her, værdikædeloftet fra Omnibus I-direktivet bliver afgørende. Hvis jeres største kunde er CSRD-omfattet (over 1.000 ansatte og over 450 mio. euro i nettoomsætning), og I selv har højst 1.000 ansatte, må kunden fra regnskabsåret 2027 ikke kræve flere datapunkter til sin egen bæredygtighedsrapportering end dem, der står i bilag II til VS: dele af B1, B3, B6, B7, B8, B9 og B10 og, hvis I har mere end 10 ansatte, dele af C1, C5, C6 og C7. C3 om reduktionsmål er ikke med. Så har I dækket, hvad kunden kan kræve. Hvis kunden alligevel beder om mere, skal kunden oplyse, hvad der ligger over loftet, og at I har ret til at sige nej eller forhandle.',
+      text: 'Store CSRD-kunder spørger efter mere end Basis, men kun til en grænse. Det er her, værdikædeloftet fra Omnibus I-direktivet bliver afgørende. Hvis jeres største kunde er CSRD-omfattet (over 1.000 ansatte og over 450 mio. euro i nettoomsætning), og I selv har højst 1.000 ansatte, må kunden fra regnskabsåret 2027 ikke kræve flere datapunkter til sin egen bæredygtighedsrapportering end dem, der står i bilag II til VS: dele af B1, B8, B9 og B10 og, hvis I har mere end 10 ansatte, dele af B3, B6, B7, C1, C5, C6 og C7. C3 om reduktionsmål er ikke med. Så har I dækket, hvad kunden kan kræve. Hvis kunden alligevel beder om mere, skal kunden oplyse, hvad der ligger over loftet, og at I har ret til at sige nej eller forhandle.',
     },
     {
       type: 'paragraph',
