@@ -11,7 +11,7 @@ import { ABOUT_COPY, type AboutCopy } from "@/content/copy/about";
 // the bundled public asset.
 export default function About({
   copy = ABOUT_COPY,
-  founderImage = "/branding/founder-mugshot.png",
+  founderImage = "/branding/founder-headshot.jpg",
 }: {
   copy?: AboutCopy;
   founderImage?: string;

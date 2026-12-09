@@ -295,7 +295,7 @@ Fordel køn og alder over siderne. Brug gerne rigtige folk fra branchen frem for
 - **Motiv:** Mads ved et lyst træbord. Kroppen er let lænet frem med underarmene på bordet. Direkte øjenkontakt med kameraet og et roligt smil, ikke et stort grin. Uformel striktrøje i dæmpet mørkegrøn eller marineblå. Tag begge. Briller som til daglig. Blød, uskarp baggrund med en plante eller træ, fx en reol eller et træpanel. Ingen bærbar i billedet.
 - **Komposition og stemning:** Fra bordkanten til lidt over hovedet. Ansigtet i øverste tredjedel og midt i billedet, så Om os kan beskære til et kvadrat uden at miste ansigt og skuldre. Blødt vindueslys fra siden. Varm og imødekommende, et menneske man har lyst til at ringe til. I farver. Det erstatter det nuværende portræt, som er sort-hvidt, med mørk baggrund, blik væk fra kameraet og en blazer, og som derfor strider mod BRAND.md. Grøn.
 - **Format:** Portræt 4:5, mindst 1.600 × 2.000 px. Tag også en version i landskab 3:2 med Mads i højre tredjedel. Den kan bruges senere.
-- **Prioritet:** Før lancering. Uden det nye portræt viser alle sider det gamle.
+- **Prioritet:** Før lancering. Siden december 2026 er de bundlede reservebilleder i `public/branding/` det nye portræt (`founder-portrait.jpg` 4:5 i kontaktboksen, `founder-landscape.jpg` 3:2 på `/events/dma`, `founder-headshot.jpg` kvadratisk på Om os), så siderne viser det nye portræt, også før det er lagt i CMS'et. Et billede i feltet `founder` vinder over alle tre.
 - **Alt-tekst (som i copy, Om os):** "Mads Dahlén Lund-Nielsen, stifter af qlim8"
 - **Filnavn:** `qlim8-kontaktboks-mads-portraet.jpg`
 

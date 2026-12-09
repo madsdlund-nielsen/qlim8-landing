@@ -297,7 +297,7 @@ The alt texts are entered in Danish on the site; each is given in Danish with an
 - **Subject:** Mads at a light wooden table. His body leans slightly forward with his forearms on the table. Direct eye contact with the camera and a calm smile, not a big grin. An informal knitted jumper in muted dark green or navy. Shoot both. Glasses as he wears them every day. A soft, out-of-focus background with a plant or wood, for example a shelf or a wooden panel. No laptop in the picture.
 - **Composition and mood:** From the table edge to a little above the head. The face in the upper third and centred, so the About page can crop to a square without losing face and shoulders. Soft window light from the side. Warm and approachable, a person you want to call. In colour. It replaces the current portrait, which is black-and-white, with a dark background, a look away from the camera and a blazer, and so breaks BRAND.md. Green.
 - **Format:** Portrait 4:5, at least 1,600 × 2,000 px. Also take a landscape 3:2 version with Mads in the right third. It can be used later.
-- **Priority:** Before launch. Without the new portrait every page shows the old one.
+- **Priority:** Before launch. Since December 2026 the bundled fallbacks in `public/branding/` are the new portrait (`founder-portrait.jpg` 4:5 in the contact box, `founder-landscape.jpg` 3:2 on `/events/dma`, `founder-headshot.jpg` square on the About page), so the pages show the new portrait even before it is in the CMS. An image in the `founder` field overrides all three.
 - **Alt text (as in the copy, About page):** "Mads Dahlén Lund-Nielsen, stifter af qlim8" (Mads Dahlén Lund-Nielsen, founder of qlim8.)
 - **File name:** `qlim8-kontaktboks-mads-portraet.jpg`
 
