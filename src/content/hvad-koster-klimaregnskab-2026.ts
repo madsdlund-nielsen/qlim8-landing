@@ -31,7 +31,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'For det andet en formel rapport i et format, der kan bruges. Det er typisk VSME-skabelonen fra EFRAG, den europæiske organisation, der står bag bæredygtighedsstandarderne. VSME findes som Basis (bagudskuende historiske data) eller Comprehensive (med politikker, handlinger og målsætninger). Bankerne har konvergeret om VSME som det fælles sprog for SMV\'er, og de foretrækker den i Excel-format, fordi det kan maskinaflæses.',
+      text: 'For det andet en formel rapport i et format, der kan bruges. Det er typisk VS-skabelonen (tidl. VSME) fra EFRAG, den europæiske organisation, der står bag bæredygtighedsstandarderne. VS findes som Basis (bagudskuende historiske data) eller Comprehensive (med politikker, handlinger og målsætninger). Bankerne har konvergeret om VS som det fælles sprog for SMV\'er, og de foretrækker den i Excel-format, fordi det kan maskinaflæses.',
     },
     {
       type: 'paragraph',
@@ -50,7 +50,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Et komplet VSME Basis-regnskab for en mellemstor SMV, lad os sige 15-50 ansatte med en almindelig fakturamængde, tager erfaringsmæssigt 30-50 konsulenttimer. Det inkluderer dataindsamling, kategorisering, beregning, rapport-skrivning og to-tre møder.',
+      text: 'Et komplet VS Basis-regnskab for en mellemstor SMV, lad os sige 15-50 ansatte med en almindelig fakturamængde, tager erfaringsmæssigt 30-50 konsulenttimer. Det inkluderer dataindsamling, kategorisering, beregning, rapport-skrivning og to-tre møder.',
     },
     {
       type: 'paragraph',
@@ -73,7 +73,7 @@ export const artikel: Article = {
     { type: 'paragraph', text: 'Det her er den løsning, der ser gratis ud, og som de færreste regner ærligt på.' },
     {
       type: 'richtext',
-      html: '<p>For en mellemstor SMV tager det første komplette <a href="/blog/klimaregnskab-excel">klimaregnskab i Excel</a> typisk 3-6 ugers internt arbejde. Det er typisk direktøren, bogholderen eller en koordineret indsats mellem flere. Dataindsamling alene kan tage to uger: fakturaerne skal hentes, kategoriseres, og linkes til de rigtige emissionsfaktorer fra Klimakompasset, EXIOBASE eller andre kilder. Beregningerne tager en uge mere. Rapport-skrivning og formatering til VSME-skabelonen tager den sidste uge.</p>',
+      html: '<p>For en mellemstor SMV tager det første komplette <a href="/blog/klimaregnskab-excel">klimaregnskab i Excel</a> typisk 3-6 ugers internt arbejde. Det er typisk direktøren, bogholderen eller en koordineret indsats mellem flere. Dataindsamling alene kan tage to uger: fakturaerne skal hentes, kategoriseres, og linkes til de rigtige emissionsfaktorer fra Klimakompasset, EXIOBASE eller andre kilder. Beregningerne tager en uge mere. Rapport-skrivning og formatering til VS-skabelonen tager den sidste uge.</p>',
     },
     {
       type: 'paragraph',
@@ -177,7 +177,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Krav: VSME-kompatibilitet. Slutproduktet skal eksporteres i EFRAG\'s officielle skabelon, helst Excel-format. Hvis I får en pæn PDF-rapport, der ikke følger VSME-strukturen, kan banken eller den store kunde ikke importere den i deres systemer, og I står tilbage med et dokument, der ser pænt ud, men som ingen andre kan bruge.',
+      text: 'Krav: VS-kompatibilitet. Slutproduktet skal eksporteres i EFRAG\'s officielle skabelon, helst Excel-format. Hvis I får en pæn PDF-rapport, der ikke følger VS-strukturen, kan banken eller den store kunde ikke importere den i deres systemer, og I står tilbage med et dokument, der ser pænt ud, men som ingen andre kan bruge.',
     },
     {
       type: 'paragraph',

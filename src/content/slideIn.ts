@@ -33,16 +33,16 @@ export const COPY = {
   brandSub: "Gratis whitepaper",
   close: "Minimér",
   pillStart: "Få dit gratis whitepaper",
-  pillStartSub: "Din første VSME-rapport",
+  pillStartSub: "Din første VS-rapport",
   pillResume: "Fortsæt, hvor du slap",
   pillResumeSub: "Dit gratis whitepaper",
 
   welcomeTitle: "ESG behøver ikke være svært",
   welcomeLead: (bookTitle: string) =>
-    `Få vores gratis whitepaper på tre sider om at lave jeres første VSME-rapport i syv trin, ${
+    `Få vores gratis whitepaper på tre sider om at lave jeres første VS-rapport (tidl. VSME) i syv trin, ${
       bookTitle ? `efter metoden fra bogen »${bookTitle}«` : "efter vores metode"
     }.`,
-  freebieTitle: "Whitepaper: Din første VSME-rapport",
+  freebieTitle: "Whitepaper: Din første VS-rapport",
   freebieSmall: "Gratis PDF, 3 sider",
   welcomeCta: "Send mig whitepaperet",
   notNow: "Ikke nu",
@@ -79,12 +79,12 @@ export const COPY = {
   thanksLeadBefore: "Whitepaperet er på vej til ",
   thanksLeadAfter: ". Dukker det ikke op om få minutter, så kig i spamfilteret.",
   alsoSending: (topics: string) => `Vi sender dig også noget om: ${topics}.`,
-  followupTitle: "Næste skridt: VSME-skabelonen",
+  followupTitle: "Næste skridt: Excel-skabelonen",
   followupText:
-    "Til guiden hører vores VSME-skabelon i Excel. Den følger de samme syv trin. Vil du have den tilsendt også?",
+    "Til guiden hører vores skabelon i Excel. Den følger de samme syv trin. Vil du have den tilsendt også?",
   followupYes: "Ja, send mig skabelonen",
   followupNo: "Nej tak, luk",
-  vsmeSentStrong: "VSME-skabelonen er på vej.",
+  vsmeSentStrong: "Skabelonen er på vej.",
   vsmeSentRest: " Du får den på samme email.",
   closeDone: "Luk",
 } as const;

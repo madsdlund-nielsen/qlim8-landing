@@ -29,12 +29,12 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: `VS er den frivillige standard, der tidligere hed VSME. Fem situationer peger mod en stor platform.`,
+      text: `VS er den frivillige standard, der tidligere hed VSME. VS er frivillig at bruge og kræver ingen revision. Fem situationer peger mod en stor platform.`,
     },
     {
       type: 'list',
       items: [
-        `CSRD-pligt: Virksomheder med over 1.000 ansatte og over 450 mio. euro i omsætning skal rapportere efter ESRS. Alle syv platforme oplyser ESRS-rapportering, helt eller delvist. qlim8 har også ESRS-rapportering, men en CSRD-virksomhed har ofte flere selskaber, og qlim8 har endnu ikke flere CVR-numre i én organisation.`,
+        `CSRD-pligt: Virksomheder med over 1.000 ansatte og over 450 mio. euro i nettoomsætning er omfattet og rapporterer efter ESRS. I Danmark gælder pligten fra 1. januar 2027 virksomheder over både 1.000 ansatte og 3.530 mio. kr. i nettoomsætning i to år i træk. Alle syv platforme oplyser ESRS-rapportering, helt eller delvist. qlim8 har også ESRS-rapportering, men en CSRD-virksomhed har ofte flere selskaber, og qlim8 har endnu ikke flere CVR-numre i én organisation.`,
         `Krav om ISO 27001 eller SOC 2: Persefoni, Coolset og Terrascope oplyser både ISO 27001 og SOC 2. Watershed, Position Green, Greenly og Plan A oplyser SOC 2. qlim8 har hverken ISO 27001 eller SOC 2.`,
         `SBTi-mål: Greenly, Coolset og Plan A oplyser SBTi-mål som en funktion. qlim8 har SBTi-mål på planen, men ikke i produktet i dag.`,
         `Produkt-LCA: Spørg hver platform, om den kan beregne livscyklus for jeres produkter. qlim8 kan modtage PCF- og EPD-dokumenter som upload.`,

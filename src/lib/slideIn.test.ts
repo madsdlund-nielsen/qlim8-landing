@@ -127,7 +127,7 @@ test("pages without the slide-in", () => {
 test("the copy: the approved welcome text, with and without a book", () => {
   assert.equal(
     COPY.welcomeLead("ESG er nemt"),
-    "Få vores gratis whitepaper på tre sider om at lave jeres første VSME-rapport i syv trin, efter metoden fra bogen »ESG er nemt«.",
+    "Få vores gratis whitepaper på tre sider om at lave jeres første VS-rapport (tidl. VSME) i syv trin, efter metoden fra bogen »ESG er nemt«.",
   );
   assert.match(COPY.welcomeLead(""), /efter vores metode\.$/);
   assert.equal(COPY.thanks("Mette"), "Tak, Mette");

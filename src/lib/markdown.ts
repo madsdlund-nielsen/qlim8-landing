@@ -559,7 +559,7 @@ async function renderBlogIndex(): Promise<string> {
   return join([
     frontMatter({
       title: "Viden om ESG og klimaregnskab",
-      description: "Artikler og guides om klimaregnskab, VSME, Scope 1-3 og ESG-compliance.",
+      description: "Artikler og guides om klimaregnskab, VS (tidl. VSME), Scope 1-3 og ESG-compliance.",
       url: `${BASE_URL}/blog`,
     }),
     "# Blog",

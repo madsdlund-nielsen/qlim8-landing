@@ -6,7 +6,7 @@ import Nyhedsbrev from "@/page-components/nyhedsbrev";
 export const metadata: Metadata = {
   title: "Nyhedsbrev",
   description:
-    "Få konkrete guides til klimaregnskab, scope 1-3, VSME og L193 direkte i indbakken. Skrevet til danske SMV'er, uden konsulentjargon og uden spam.",
+    "Få konkrete guides til klimaregnskab, scope 1-3, VS (tidl. VSME) og L193 direkte i indbakken. Skrevet til danske SMV'er, uden konsulentjargon og uden spam.",
   alternates: { canonical: "https://qlim8.com/nyhedsbrev" },
   openGraph: {
     title: "Nyhedsbrev | qlim8",

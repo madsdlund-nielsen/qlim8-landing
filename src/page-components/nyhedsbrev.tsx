@@ -4,7 +4,7 @@ import { SiteFooter } from '@/components/public/SiteFooter'
 import { NewsletterForm } from '@/components/public/NewsletterForm'
 
 const HIGHLIGHTS = [
-  'Guides til klimaregnskab, scope 1-3, VSME og L193, skrevet i almindeligt dansk.',
+  'Guides til klimaregnskab, scope 1-3, VS (tidl. VSME) og L193, skrevet i almindeligt dansk.',
   'Hvad banker, kunder og revisorer faktisk spørger om, og hvordan du svarer.',
   'Nye artikler og produktudgivelser, når de er der. Ikke oftere.',
 ]

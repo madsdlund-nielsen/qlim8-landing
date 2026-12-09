@@ -20,7 +20,7 @@ const SHOWN = [
   "Dashboardet med scope 1, 2 og 3 måned for måned, og hvor præcise data tallene bygger på.",
   "Én linje foldet ud til sin egen beregning, så revisoren kan følge den.",
   "Et reduktionsmål skrevet med egne ord og bekræftet felt for felt.",
-  "Den færdige VSME-rapport og en forespørgsel til MCP-serveren.",
+  "Den færdige VS-rapport og en forespørgsel til MCP-serveren.",
 ];
 
 export default async function Demo() {
@@ -36,7 +36,7 @@ export default async function Demo() {
           Se qlim8 i praksis
         </h1>
         <p className="max-w-(--measure-body) text-lead text-foreground">
-          En film på godt to minutter, der følger en ny bruger fra oprettelse til en færdig VSME-rapport.
+          En film på godt to minutter, der følger en ny bruger fra oprettelse til en færdig VS-rapport (tidl. VSME).
           Teksten står i billedet, så du kan se den uden lyd.
         </p>
       </section>

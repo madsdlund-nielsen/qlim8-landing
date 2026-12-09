@@ -93,7 +93,7 @@ export const artikel: Article = {
     { type: 'h2', text: 'Spend-baseret modellens skjulte fælder' },
     {
       type: 'paragraph',
-      text: 'Lad mig blive teknisk et øjeblik, fordi spend-baseret beregning har nogle fælder, der er værd at kende, før I baserer en VSME-rapport på den.',
+      text: 'Lad mig blive teknisk et øjeblik, fordi spend-baseret beregning har nogle fælder, der er værd at kende, før I baserer en VS-rapport (tidl. VSME) på den.',
     },
     {
       type: 'paragraph',
@@ -136,7 +136,7 @@ export const artikel: Article = {
     { type: 'paragraph', text: 'Det handler om at gøre det rigtige arbejde der, hvor det rykker, og spare tid der, hvor det ikke gør.' },
     {
       type: 'paragraph',
-      text: 'For SMV\'er der leverer til CSRD-omfattede virksomheder, er der en ekstra dimension her. Den nye Value Chain Cap fra Omnibus I-direktivet, som trådte i kraft 24. februar 2026, betyder, at store kunder ikke længere må kræve mere Scope 3-data fra jer end det, VSME-standarden specificerer. Det giver jer en juridisk grænse for, hvor langt I skal gå med jeres egen Scope 3-detaljering for at imødekomme leverandørkrav. I behøver ikke gå længere end VSME, selvom kunden måtte bede om det. Det er beskyttelse, der er værd at kende, før I bruger måneder på at indhente data, ingen lov kræver, at I afleverer.',
+      text: 'For SMV\'er der leverer til CSRD-omfattede virksomheder, er der en ekstra dimension her. Værdikædeloftet (Value Chain Cap) fra Omnibus I-direktivet, som trådte i kraft 18. marts 2026, gælder fra regnskabsår, der begynder 1. januar 2027 eller senere, og beskytter virksomheder med højst 1.000 ansatte. Scope 3 står ikke i bilag II til VS, så en stor kunde må gerne bede om jeres Scope 3-data, men skal oplyse, at det ligger over loftet, og at I har ret til at afslå. Det giver jer en juridisk grænse for, hvor langt I skal gå med jeres egen Scope 3-detaljering for at imødekomme leverandørkrav. Loftet gælder ikke forespørgsler til andre formål, fx due diligence eller kreditvurdering. Det er beskyttelse, der er værd at kende, før I bruger måneder på at indhente data, ingen lov kræver, at I afleverer.',
     },
 
     { type: 'h2', text: 'Hybrid: Den realistiske vej' },
@@ -147,7 +147,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'For de 3-5 store, materiale indkøbskategorier i Scope 3: Stræb efter aktivitetsbaseret beregning hvor muligt, og overvej direkte leverandørdata for de allerstørste leverandører. Hvis I har en hovedleverandør, der udgør 15 procent af jeres samlede indkøb, så er det værd at spørge dem om deres klimaregnskab. CSRD-omfattede virksomheder er typisk forpligtet til at kunne svare på det, og leverandører der ikke er CSRD-omfattede, har ofte alligevel data fra deres egen VSME-rapportering.',
+      text: 'For de 3-5 store, materiale indkøbskategorier i Scope 3: Stræb efter aktivitetsbaseret beregning hvor muligt, og overvej direkte leverandørdata for de allerstørste leverandører. Hvis I har en hovedleverandør, der udgør 15 procent af jeres samlede indkøb, så er det værd at spørge dem om deres klimaregnskab. CSRD-omfattede virksomheder er typisk forpligtet til at kunne svare på det, og leverandører der ikke er CSRD-omfattede, har ofte alligevel data fra deres egen VS- eller VSME-rapportering.',
     },
     {
       type: 'paragraph',
@@ -175,7 +175,7 @@ export const artikel: Article = {
     },
     {
       type: 'paragraph',
-      text: 'Trin 4: Spørg jeres tre største leverandører. Hvis I har en eller tre leverandører der står for 30-50 procent af jeres samlede indkøb, så er det værd at spørge dem direkte. CSRD-omfattede leverandører kan typisk svare. SMV-leverandører kan typisk pege på deres egen VSME-rapport, hvis de har en.',
+      text: 'Trin 4: Spørg jeres tre største leverandører. Hvis I har en eller tre leverandører der står for 30-50 procent af jeres samlede indkøb, så er det værd at spørge dem direkte. CSRD-omfattede leverandører kan typisk svare. SMV-leverandører kan typisk pege på deres egen VS- eller VSME-rapport, hvis de har en.',
     },
     {
       type: 'paragraph',

@@ -51,7 +51,7 @@ export default function Page() {
           Klimaregnskab som API
         </h1>
         <p className="text-lead text-foreground mb-9 max-w-(--measure-body)">
-          Træk scope 1-3-data, leverandørrapporter eller hele VSME-eksporter ud af qlim8 via REST eller MCP. Til store kunder, BI-værktøjer og custom-flows, eller til CSRD-leverandører, der har brug for konsoliderede tal på tværs af jeres SMV-leverandører.
+          Træk scope 1-3-data, leverandørrapporter eller hele VS-rapporter (tidl. VSME) ud af qlim8 via REST eller MCP. Til store kunder, BI-værktøjer og custom-flows, eller til CSRD-leverandører, der har brug for konsoliderede tal på tværs af jeres SMV-leverandører.
         </p>
         <div className="flex flex-col sm:flex-row gap-3">
           <Button href="mailto:kontakt@qlim8.com?subject=Anmod%20om%20API-adgang">

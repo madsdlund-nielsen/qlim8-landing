@@ -207,13 +207,13 @@ export const KT_BYGGERI: MarketingPageCopy = {
       },
       {
         title: "Hent rapporten, og send den videre",
-        body: "Rapporten bygger på VSME og GHG-protokollen og kan dannes som PDF eller Excel. Den samme rapport kan sendes til hovedentreprenøren, bygherren og banken. Hver udledningslinje kan spores tilbage til bilaget.",
+        body: "Rapporten bygger på VS (tidl. VSME) og GHG-protokollen og kan dannes som PDF eller Excel. Den samme rapport kan sendes til hovedentreprenøren, bygherren og banken. Hver udledningslinje kan spores tilbage til bilaget.",
       },
     ],
   },
   checks: {
     title: "Mere end CO2: folk, sikkerhed og orden på pladsen",
-    intro: "En VSME-rapport handler også om mennesker, og her har mange håndværksvirksomheder en god historie. Tallene står ikke i bogføringen, så du taster dem selv ind. Kun medarbejdertal og FTE kan hentes automatisk.",
+    intro: "En VS-rapport handler også om mennesker, og her har mange håndværksvirksomheder en god historie. Tallene står ikke i bogføringen, så du taster dem selv ind. Kun medarbejdertal og FTE kan hentes automatisk.",
     items: [
       {
         title: "Arbejdsulykker og nærved-hændelser",
@@ -278,7 +278,7 @@ export const KT_BYGGERI: MarketingPageCopy = {
       },
       {
         q: "Hovedentreprenøren har sendt et spørgeskema. Hvad gør jeg?",
-        a: "Skemaerne spørger tit til brændstof, el, indkøb, affald og medarbejdere, og i qlim8 har du de tal samlet ét sted. Bruger hovedentreprenøren selv qlim8, kan de invitere dig som leverandør, så du kan dele din VSME Comprehensive-rapport med dem.",
+        a: "Skemaerne spørger tit til brændstof, el, indkøb, affald og medarbejdere, og i qlim8 har du de tal samlet ét sted. Bruger hovedentreprenøren selv qlim8, kan de invitere dig som leverandør, så du kan dele din VS Comprehensive-rapport med dem.",
       },
       {
         q: "Hvad koster det at komme i gang med qlim8?",
@@ -396,7 +396,7 @@ export const KT_TRANSPORT: MarketingPageCopy = {
   },
   checks: {
     title: "Vis kunderne, at I har styr på chauffører, sikkerhed og ordentlige forhold",
-    intro: "En ESG-rapport efter VSME, EU's frivillige standard for mindre virksomheder, handler også om mennesker. Tallene skriver du selv ind, så de står samlet i rapporten.",
+    intro: "En ESG-rapport efter VS (tidl. VSME), EU's frivillige standard for mindre virksomheder, handler også om mennesker. Tallene skriver du selv ind, så de står samlet i rapporten.",
     items: [
       {
         title: "Arbejdsulykker og nærved-hændelser",
@@ -449,7 +449,7 @@ export const KT_TRANSPORT: MarketingPageCopy = {
       },
       {
         q: "Kan jeg give en kunde eller speditør vores CO2-tal?",
-        a: "Ja. Du sender rapporten fra qlim8 som PDF eller Excel. Den viser jeres samlede udledning og bygger på VSME og GHG-protokollen. Det er den samme rapport til alle, ikke tal for en bestemt kunde eller rute. Bruger kunden selv qlim8, kan de invitere jer som leverandør, så du kan dele din VSME Comprehensive-rapport med dem.",
+        a: "Ja. Du sender rapporten fra qlim8 som PDF eller Excel. Den viser jeres samlede udledning og bygger på VS og GHG-protokollen. Det er den samme rapport til alle, ikke tal for en bestemt kunde eller rute. Bruger kunden selv qlim8, kan de invitere jer som leverandør, så du kan dele din VS Comprehensive-rapport med dem.",
       },
       {
         q: "Kan jeg regne på et skift fra diesel til el?",
@@ -484,7 +484,7 @@ export const KT_PRODUKTION: MarketingPageCopy = {
   hero: {
     eyebrow: "Produktion og industri",
     title: "Få styr på energi, råvarer og kundekrav i ét trygt klimaregnskab",
-    subtitle: "Kunderne sender skemaer, og banken spørger til CO2. qlim8 bygger klimaregnskabet og VSME-rapporten på din bogføring og elmåleren i hallen, så du svarer alle med de samme tal. Du behøver ikke hyre en konsulent.",
+    subtitle: "Kunderne sender skemaer, og banken spørger til CO2. qlim8 bygger klimaregnskabet og VS-rapporten (tidl. VSME) på din bogføring og elmåleren i hallen, så du svarer alle med de samme tal. Du behøver ikke hyre en konsulent.",
     primaryCta: {
       label: "Kom gratis i gang, helt uden binding",
       href: PRISER,
@@ -511,8 +511,8 @@ export const KT_PRODUKTION: MarketingPageCopy = {
         body: "Én vil have Scope 1 og 2, en anden spørger til energi og affald, en tredje til arbejdsmiljø. Hver gang starter du forfra med at finde tallene.",
       },
       {
-        title: "Én VSME-rapport til alle, der spørger",
-        body: "qlim8 samler dine tal efter [VSME, EU's frivillige standard for SMV'er](/blog/hvad-er-vsme-vs), i én rapport, du kan sende til hver kunde. Skemaerne forsvinder ikke helt, men du udfylder dem ud fra de samme tal.",
+        title: "Én VS-rapport til alle, der spørger",
+        body: "qlim8 samler dine tal efter [VS, EU's frivillige standard for SMV'er](/blog/hvad-er-vsme-vs), i én rapport, du kan sende til hver kunde. Skemaerne forsvinder ikke helt, men du udfylder dem ud fra de samme tal.",
       },
       {
         title: "Banken får den samme rapport",
@@ -561,7 +561,7 @@ export const KT_PRODUKTION: MarketingPageCopy = {
       },
       {
         title: "Én rapport, du kan stå inde for",
-        body: "Du danner VSME-rapporten og deler den med kunder og bank. Hver linje kan spores tilbage til bilaget eller måleraflæsningen, og revisoren kan få læseadgang uden at kunne ændre tal.",
+        body: "Du danner VS-rapporten og deler den med kunder og bank. Hver linje kan spores tilbage til bilaget eller måleraflæsningen, og revisoren kan få læseadgang uden at kunne ændre tal.",
       },
     ],
   },
@@ -616,7 +616,7 @@ export const KT_PRODUKTION: MarketingPageCopy = {
       },
       {
         q: "Kan vi give kunden CO2-tallet for et bestemt emne, vi producerer?",
-        a: "Ikke i dag. qlim8 opgør klimaregnskabet for hele virksomheden og fordeler ikke udledningen på produkter, emner eller kunder. Kunden kan få virksomhedens samlede tal i VSME-rapporten. Bruger kunden selv qlim8, kan de invitere dig som leverandør, og du kan dele din VSME Comprehensive-rapport med dem.",
+        a: "Ikke i dag. qlim8 opgør klimaregnskabet for hele virksomheden og fordeler ikke udledningen på produkter, emner eller kunder. Kunden kan få virksomhedens samlede tal i VS-rapporten. Bruger kunden selv qlim8, kan de invitere dig som leverandør, og du kan dele din VS Comprehensive-rapport med dem.",
       },
       {
         q: "Vi bruger et andet ERP end e-conomic, Dinero og Billy. Kan vi stadig bruge qlim8?",
@@ -654,7 +654,7 @@ export const KT_PRODUKTION: MarketingPageCopy = {
 export const KT_REVISORER: MarketingPageCopy = {
   hero: {
     eyebrow: "For revisorer og rådgivere",
-    title: "Klimaregnskaber og VSME-rapporter, der kan efterprøves linje for linje",
+    title: "Klimaregnskaber og VS-rapporter, der kan efterprøves linje for linje",
     subtitle: "Brug timerne på kontrol og rådgivning frem for datarensning i regneark. qlim8 bygger klimaregnskabet på kundens bogføring, og hver udledningslinje kan spores tilbage til bilaget eller måleraflæsningen.",
     primaryCta: {
       label: "Book en teknisk gennemgang (30 min)",
@@ -667,7 +667,7 @@ export const KT_REVISORER: MarketingPageCopy = {
     imageUrl: "",
     imageAlt: "En revisor ved et lyst træbord sammenligner en udledningslinje i qlim8 med bilaget på sin bærbare",
     trustLine: [
-      "Bygger på GHG-protokollen og VSME",
+      "Bygger på GHG-protokollen og VS (tidl. VSME)",
       "Danske og internationale faktorer med kilde",
       "Revisionsspor, der ikke kan redigeres i programmet",
     ],
@@ -727,7 +727,7 @@ export const KT_REVISORER: MarketingPageCopy = {
       },
       {
         a: "Rapportering",
-        b: "VSME i Basic-modulet og Comprehensive-modulet. Rapporterne findes som Excel og PDF og bygger på VSME og GHG-protokollen.",
+        b: "VS i Basis-modulet og Comprehensive-modulet. Rapporterne findes som Excel og PDF og bygger på VS og GHG-protokollen.",
         c: "Samme rapport til erklæringsarbejdet, banken og bestyrelsen.",
       },
     ],
@@ -776,7 +776,7 @@ export const KT_REVISORER: MarketingPageCopy = {
         title: "Kunden bruger qlim8 og inviterer dig som revisor",
         body: "Kunden står selv for opsamlingen og inviterer dig til kontrol eller attestering. Du får læseadgang til udledningslinjer, revisionsspor, bilag og rapporter og kan ikke ændre tal.",
         bullets: [
-          "Download de rapporter, kunden har dannet, også VSME-Excel",
+          "Download de rapporter, kunden har dannet, også VS-Excel",
           "Attestér en rapport direkte i qlim8",
           "Revisorens egen konto er gratis",
         ],
@@ -785,7 +785,7 @@ export const KT_REVISORER: MarketingPageCopy = {
   },
   contact: {
     title: "Vil du se beregningsmotoren og datamodellen indefra?",
-    body: "Når du booker en gennemgang, taler du direkte med mig og ikke med en sælger. Vi går datamodellen, emissionsfaktorerne, revisionssporet og VSME-strukturen igennem ud fra dine spørgsmål.",
+    body: "Når du booker en gennemgang, taler du direkte med mig og ikke med en sælger. Vi går datamodellen, emissionsfaktorerne, revisionssporet og VS-strukturen igennem ud fra dine spørgsmål.",
     personName: "Mads Dahlén Lund-Nielsen",
     personRole: "Civilingeniør og stifter",
     phoneLine: "Ring direkte til mig på +45 93 90 13 84",
