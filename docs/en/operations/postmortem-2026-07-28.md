@@ -189,7 +189,7 @@ Both bugs were real and both had to be fixed.
 | 3 | Re-issue landing certificate via webroot; rewrite lineage to `authenticator = webroot` | ✅ Done, verified, valid to Oct 26 |
 | 4 | 6h `nginx -s reload` loop so renewals reach the running server | ✅ Done (qlim8-landing#26), verified running |
 | 5 | Remove the conflicting host-level certbot cron and standalone provisioning | ✅ Done, absent from the host |
-| 6 | Monitor the marketing site (apex + www) | ✅ Done, `synthetic-prod-health.yml` |
+| 6 | Monitor the marketing site (apex + www) | ✅ Done, `synthetic-prod-health.yml` (in qlim8-app then, in this repo since December 2026) |
 | 7 | Certificate-expiry monitoring, all three hostnames: fail <10 days, warn <21 | ✅ Done, falsified in both directions before shipping |
 | 8 | Post-deploy check so a deploy that leaves prod unreachable fails | ✅ Done, verified failing (run #379) and passing (run #385) |
 | 9 | Read-only SSH diagnostic workflows in both repos | ✅ Done |
