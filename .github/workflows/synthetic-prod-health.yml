@@ -1,0 +1,230 @@
+name: "Synthetic: prod health"
+
+# Backstop monitoring of both production hosts, for the things no external
+# monitor covers. It only curls public URLs and reads public TLS certificates:
+# no checkout, no secrets.
+#
+# Why it lives here: this repo is public, and Actions minutes for a public repo
+# on standard runners are free. Until December 2026 the workflow lived in
+# qlim8-app, which is private, so every job billed with a one minute floor
+# (about 85 minutes a month at 2 jobs, 4 runs a day). It monitors the app host
+# too, which is fine: it needs nothing from either repo but the URLs.
+#
+# Run logs are public here. They hold only HTTP status codes, the first bytes
+# of a failing response from a public URL, and certificate dates of public
+# hosts, all of which anyone can fetch themselves.
+#
+# app.qlim8.com is watched by PingPuffin on a 60 second interval, including
+# certificate expiry, so reachability and TLS for that host are NOT checked
+# here: they would be pure duplication. What PingPuffin cannot express is an
+# expected status code (it does simple pings), so the /api/* 401 contract
+# checks stay.
+#
+# The marketing site has no external monitor at all. PingPuffin's free plan
+# covers exactly one site, and that slot is spent on the app. So qlim8.com and
+# www.qlim8.com keep both their reachability and their certificate checks here,
+# and that is the main reason this workflow exists: the only genuine incident
+# it has ever caught was the landing certificate expiring on 2026-07-28 (see
+# docs/en/operations/postmortem-2026-07-28.md).
+#
+# Two hosts on two independent servers, each with its own nginx and certbot
+# (qlim8-app's docs/*/operations/incident-runbook.md):
+#   app.qlim8.com  -> 178.104.200.17, host nginx + PM2
+#   qlim8.com      -> 91.107.239.106, dockerised nginx + certbot (this repo)
+#
+# Anything that depends on the app's rendered DOM is covered by typecheck,
+# build and unit/integration tests in qlim8-app's ci.yml, which gate its
+# deploy. See qlim8-app's tests/TESTING_PLAN.md, "E2E suite: retired".
+#
+# Failure means the workflow run shows up red in this repo's Actions tab and
+# GitHub emails the repo admins.
+#
+# KNOWN LIMIT: GitHub disables scheduled workflows in a public repo after ~60
+# days without repository activity. This repo is active, so it should not
+# happen, but if every scheduled workflow here (this one and cms-contract.yml)
+# stops running at once, that is why.
+#   Check:      `gh workflow list` shows "disabled_inactivity"
+#   Re-enable:  `gh workflow enable synthetic-prod-health.yml`
+
+on:
+  schedule:
+    # Every 6 hours. In qlim8-app it once ran every 15 minutes, used up that
+    # private repo's Actions allowance at the end of July 2026 and took its CI
+    # down with it, so it was cut to 6-hourly there. Minutes are free here, but
+    # a tighter cron would buy little: GitHub throttles scheduled workflows and
+    # never honoured */15 anyway (observed gaps of 1h12m to 3h30m). Fast
+    # detection for app.qlim8.com is PingPuffin's job. The tradeoff this leaves
+    # is that landing downtime can go up to ~6h unnoticed; closing that needs a
+    # second external monitor, not a tighter cron.
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Don't pile up runs if a previous one is still going.
+concurrency:
+  group: synthetic-prod-health
+  cancel-in-progress: false
+
+jobs:
+  landing:
+    name: Verify landing site + certificates
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # The marketing site runs on a SEPARATE server and had no monitoring at all
+    # until 2026-07-28. Its certificate expired 2026-07-27 20:16Z and every
+    # visitor got NET::ERR_CERT_DATE_INVALID for ~12h before a human noticed.
+    # Every check here is deliberately TLS-verifying (no -k): an expired or
+    # mismatched certificate must fail this job.
+    #
+    # Every curl below uses --connect-timeout/--max-time + --retry so a stalled
+    # connection fails in seconds with a clear error instead of hanging.
+    # Without these, a transient blip once left curl waiting until the runner
+    # was force-cancelled at 15m (run #287): a red "Failure" with no useful log.
+    steps:
+      - name: GET https://qlim8.com/ → 200
+        run: |
+          set -eo pipefail
+          url="https://qlim8.com/"
+          echo "Fetching $url"
+          code=$(curl -sS --connect-timeout 10 --max-time 30 \
+            --retry 3 --retry-delay 5 --retry-connrefused \
+            -o /tmp/landing.html -w "%{http_code}" "$url")
+          echo "HTTP $code"
+          if [ "$code" != "200" ]; then
+            echo "::error::Expected 200 from $url, got $code"
+            echo "::group::Response body"
+            head -c 2000 /tmp/landing.html
+            echo "::endgroup::"
+            exit 1
+          fi
+          echo "✓ landing root returns 200"
+
+      - name: GET https://www.qlim8.com/ → 301 to apex
+        # This repo's nginx.conf redirects www to the apex inside the 443
+        # server block, so reaching the redirect at all also proves the
+        # certificate covers the www SAN.
+        run: |
+          set -eo pipefail
+          url="https://www.qlim8.com/"
+          echo "Fetching $url"
+          code=$(curl -sS --connect-timeout 10 --max-time 30 \
+            --retry 3 --retry-delay 5 --retry-connrefused \
+            -o /dev/null -w "%{http_code}" "$url")
+          echo "HTTP $code"
+          if [ "$code" != "301" ]; then
+            echo "::error::Expected 301 from $url, got $code"
+            exit 1
+          fi
+          echo "✓ www redirects to apex"
+
+      - name: Certificates must have >10 days remaining
+        # Renewal breakage is silent until the moment it isn't: a Let's Encrypt
+        # cert simply stops working mid-flight. The reachability checks above
+        # only go red once visitors are already affected, so this step is the
+        # one that buys lead time: certbot renews at 30 days remaining, so
+        # failing at 10 means roughly 20 days of missed renewals before this
+        # fires.
+        #
+        # This was a fail-fast:false matrix of one job per host. It is a loop in
+        # a single job now, to cut billable minutes. The accumulator preserves
+        # what fail-fast:false bought: every host is reported in one run, so a
+        # widespread renewal failure isn't hidden behind the first host to fail.
+        # Note there is no `set -e` here for the same reason.
+        run: |
+          set -uo pipefail
+          WARN_DAYS=21
+          FAIL_DAYS=10
+          failed=0
+
+          for host in qlim8.com www.qlim8.com; do
+            echo "Reading certificate from ${host}:443"
+            # s_client keeps printing the peer certificate when validation fails
+            # (OpenSSL 3.x exits 0 on a verify error), so an already-expired
+            # cert parses fine here and is reported below as a negative day
+            # count.
+            #
+            # The `|| true` covers the OTHER case: when the host is unreachable
+            # and there is no certificate at all, the pipeline exits non-zero.
+            # With `|| true` the empty-result branch below runs and prints a
+            # usable message instead of a bare red X, which is exactly what
+            # app.qlim8.com being down looked like on 2026-07-28. Both
+            # behaviours were verified against a local nginx and a dead port.
+            cert=$(echo \
+              | openssl s_client -connect "${host}:443" -servername "${host}" 2>/dev/null || true)
+            end_date=$(printf '%s\n' "$cert" \
+              | openssl x509 -noout -enddate 2>/dev/null \
+              | cut -d= -f2 || true)
+
+            if [ -z "$end_date" ]; then
+              echo "::error::Could not read a TLS certificate from ${host}:443, host unreachable or TLS handshake failed"
+              failed=1
+              continue
+            fi
+
+            exp_ts=$(date -d "$end_date" +%s)
+            now_ts=$(date +%s)
+            days=$(( (exp_ts - now_ts) / 86400 ))
+            echo "${host} expires ${end_date} (${days} days remaining)"
+
+            if [ "$days" -lt "$FAIL_DAYS" ]; then
+              echo "::error::${host} certificate expires in ${days} days (<${FAIL_DAYS}). Renewal is broken, check certbot on that host"
+              failed=1
+              continue
+            fi
+            if [ "$days" -lt "$WARN_DAYS" ]; then
+              echo "::warning::${host} certificate expires in ${days} days (<${WARN_DAYS}), renewal may be failing"
+            fi
+            echo "✓ ${host} certificate valid for ${days} more days"
+          done
+
+          exit $failed
+
+  app-api:
+    name: Verify app API contract
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    # PingPuffin covers "is app.qlim8.com up" far better than a throttled cron
+    # can, so the old GET /auth check is gone. What it cannot do is assert a
+    # specific status code, and that is the failure this job exists for. Two
+    # shapes, both verified against qlim8-app's server/index.ts:
+    #   - a single route disappears: `app.use("/api", apiNotFound)` terminates it
+    #     as a JSON 404 (qlim8-app's server/apiNotFound.ts).
+    #   - the whole /api mount fails to register, so apiNotFound never mounts
+    #     either: serveStatic's `app.use("*")` answers 200 + text/html instead.
+    # Neither is 401, and an uptime ping stays green through both.
+    steps:
+      - name: GET /api/user → 401 (unauthenticated)
+        run: |
+          set -eo pipefail
+          url="https://app.qlim8.com/api/user"
+          echo "Fetching $url"
+          # curl exits non-zero on 4xx with -f, so we don't pass -f here.
+          code=$(curl -sS --connect-timeout 10 --max-time 30 \
+            --retry 3 --retry-delay 5 --retry-connrefused \
+            -o /tmp/api-user.json -w "%{http_code}" "$url")
+          echo "HTTP $code"
+          if [ "$code" != "401" ]; then
+            echo "::error::Expected 401 from $url, got $code"
+            echo "::group::Response body"
+            cat /tmp/api-user.json
+            echo "::endgroup::"
+            exit 1
+          fi
+          echo "✓ /api/user returns 401 as expected"
+
+      - name: GET /api/quota/usage → 401 (unauthenticated)
+        # Smoke-check one more API endpoint so a broken `/api/*` mount surfaces
+        # even if /api/user is special-cased somewhere.
+        run: |
+          set -eo pipefail
+          url="https://app.qlim8.com/api/quota/usage"
+          code=$(curl -sS --connect-timeout 10 --max-time 30 \
+            --retry 3 --retry-delay 5 --retry-connrefused \
+            -o /dev/null -w "%{http_code}" "$url")
+          if [ "$code" != "401" ]; then
+            echo "::error::Expected 401 from $url, got $code"
+            exit 1
+          fi
+          echo "✓ /api/quota/usage returns 401 as expected"

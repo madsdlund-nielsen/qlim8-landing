@@ -557,6 +557,11 @@ Push to `main` → `.github/workflows/ci.yml` (lint, typecheck, test, build) →
 `nginx.conf` + certbot run on the marketing host (91.107.239.106), which shares
 nothing with the app host.
 
+`synthetic-prod-health.yml` is the scheduled health check of both production
+hosts (qlim8.com and www.qlim8.com reachability and certificates, the
+app.qlim8.com `/api` 401 contract). It lives here, not in qlim8-app, because
+this repo is public and its Actions minutes are free; it uses no secrets.
+
 `docs/da/` and `docs/en/` are internal engineering documentation, never served
 to visitors (`docs/README.md` is the index). Keep the two language trees in
 step; the English twin of `marketing/fotoliste.md` is `marketing/photo-list.md`,

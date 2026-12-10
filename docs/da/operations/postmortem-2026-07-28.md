@@ -194,7 +194,7 @@ Begge fejl var reelle, og begge skulle rettes.
 | 3 | Genudsted landing-certifikat via webroot; omskriv lineage til `authenticator = webroot` | ✅ Færdig, verificeret, gyldigt til 26. okt |
 | 4 | 6-timers `nginx -s reload`-løkke så fornyelser når den kørende server | ✅ Færdig (qlim8-landing#26), verificeret kørende |
 | 5 | Fjern den konflikterende host-certbot-cron og standalone-provisionering | ✅ Færdig, fraværende på hosten |
-| 6 | Overvåg marketing-sitet (apex + www) | ✅ Færdig, `synthetic-prod-health.yml` |
+| 6 | Overvåg marketing-sitet (apex + www) | ✅ Færdig, `synthetic-prod-health.yml` (dengang i qlim8-app, i dette repo siden december 2026) |
 | 7 | Overvågning af certifikatudløb, alle tre hostnavne: fejl <10 dage, advar <21 | ✅ Færdig, falsificeret i begge retninger før levering |
 | 8 | Post-deploy-tjek så et deploy der efterlader prod utilgængelig fejler | ✅ Færdig, verificeret fejlende (#379) og bestående (#385) |
 | 9 | Read-only SSH-diagnostik-workflows i begge repos | ✅ Færdig |
