@@ -279,7 +279,7 @@ export const LEGAL_PRIVACY_COPY: LegalCopy = {
 <p>Når en kunde forbinder sit regnskabssystem (fx e-conomic, Dinero, Billy, Uniconta, Xero, QuickBooks, Business Central eller NetSuite), henter vi kontoplan og posteringer med beløb, datoer, kontonumre og bilagstekst, leverandøroplysninger og de bilag, der er nødvendige for at kategorisere udgifterne. Oplysninger om enkeltmandsvirksomheder er personoplysninger.</p>
 <p>Fra lønsystemer henter vi kun samlede tal (fx antal ansatte og lønsum), ikke oplysninger om den enkelte medarbejder. Pendlerdata, som en kunde uploader, gemmes kun samlet for grupper på mindst fem personer og uden postnumre.</p>
 <h3>3.10 Sprogmodeller (kunstig intelligens)</h3>
-<p>For at kategorisere posteringer, læse data ud af fakturaer og produktdokumenter og besvare spørgsmål i Klimaagenten sender platformen bilagstekst, dokumenter og spørgsmål til Ordbogen.ai, der driver sprogmodellerne i Danmark. CPR-numre fjernes fra posteringernes tekst, før den sendes. Ordbogen.ai behandler oplysningerne som vores databehandler og kun for at levere svaret.</p>
+<p>For at kategorisere posteringer og læse data ud af fakturaer og produktdokumenter sender platformen bilagstekst og dokumenter til Ordbogen.ai, der driver sprogmodellerne i Danmark. CPR-numre fjernes fra posteringernes tekst, før den sendes. Ordbogen.ai behandler oplysningerne som vores databehandler og kun for at levere svaret.</p>
 <h2>4. Formål og retsgrundlag</h2>
 <ul>
 <li><strong>Konto, platform og kundeforhold</strong> (oprettelse, bekræftelse, firmaopslag, drift, support, fornyelsesvarsler): opfyldelse af aftale, GDPR art. 6, stk. 1, litra b, for kundens kontaktpersoner, og legitim interesse, litra f, for øvrige brugere, fordi det er nødvendigt for at levere platformen til kunden.</li>
@@ -413,7 +413,7 @@ export const LEGAL_DPA_COPY: LegalCopy = {
 </thead>
 <tbody>
 <tr><td>Hetzner Online GmbH, Tyskland</td><td>Servere, database, fillager og sikkerhedskopier</td><td>Tyskland</td></tr>
-<tr><td>Ordbogen.ai, Danmark</td><td>Sprogmodeller til kategorisering, udtræk fra dokumenter og Klimaagenten</td><td>Danmark</td></tr>
+<tr><td>Ordbogen.ai, Danmark</td><td>Sprogmodeller til kategorisering og udtræk fra dokumenter</td><td>Danmark</td></tr>
 <tr><td>Resend, Inc., USA</td><td>Udsendelse af e-mails og notifikationer</td><td>EU og USA (kontodata, logs og metadata i USA)</td></tr>
 <tr><td>PostHog, Inc., USA</td><td>Fejlregistrering og produktanalyse, herunder sessionsoptagelse med skjulte indtastningsfelter, når brugeren har givet samtykke</td><td>EU</td></tr>
 </tbody>
