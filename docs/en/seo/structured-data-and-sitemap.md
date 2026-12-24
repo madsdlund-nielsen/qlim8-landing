@@ -86,7 +86,7 @@ API would give `#software` to the app's own answers, committed in
 "fra" price). v4 is the current answer: it adds `paymentMethods` and
 `demoAlongside` and sells Komplet by itself. v1 to v3 are older answers kept as they
 were, to prove the site still reads an API without those fields; they are not
-regenerated (see `CLAUDE.md`, Self-serve).
+regenerated (see the skill `qlim8-priser-og-signup`).
 
 ## 3. Content is in the HTML
 
@@ -116,8 +116,8 @@ the file-based guards can see it. `scripts/check-cms-copy.mjs` (in
 key the site reads, plus every CMS article, and fails on an internal link to
 a non-route or on anything the copy rules in `scripts/lib/salesLed.mjs`
 forbid: a typed package price or entry-price phrasing ("fra N kr"; a price
-token `[[ {pris:key} ]]` is allowed, see `CLAUDE.md`), a hard-coded signup or
-checkout link, a trial. A link to a retired address (a redirect source) is a
+token `[[ {pris:key} ]]` is allowed, see the skill `qlim8-priser-og-signup`), a
+hard-coded signup or checkout link, a trial. A link to a retired address (a redirect source) is a
 warning, not a failure: it still works, one hop later. `scripts/check-sales-led.mjs` applies the
 same rules to the bundled copy in `npm run lint`, both exempt the legal
 documents, and `scripts/lib/salesLed.test.mjs` holds the rules to known
