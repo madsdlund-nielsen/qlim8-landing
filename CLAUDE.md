@@ -339,6 +339,12 @@ hosts (qlim8.com and www.qlim8.com reachability and certificates, the
 app.qlim8.com `/api` 401 contract). It lives here, not in qlim8-app, because
 this repo is public and its Actions minutes are free; it uses no secrets.
 
+`.claude/settings.json` denies reading the env files, `git reset --hard`, `git clean`
+and ssh to both production hosts. The rules load only when the session has this repo
+alone (tested December 2026: with two repositories attached, repo settings are not
+loaded), and they match only the usual spelling of a command, so they are a safety net
+and not a guarantee.
+
 `docs/da/` and `docs/en/` are internal engineering documentation, never served
 to visitors (`docs/README.md` is the index). Keep the two language trees in
 step; the English twin of `marketing/fotoliste.md` is `marketing/photo-list.md`,
