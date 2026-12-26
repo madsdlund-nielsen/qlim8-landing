@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-settings.json",
+  "permissions": {
+    "deny": [
+      "Read(.env)",
+      "Read(.env.local)",
+      "Read(.env.production)",
+      "Bash(git reset *--hard*)",
+      "Bash(git clean *)",
+      "Bash(ssh *91.107.239.106*)",
+      "Bash(ssh *178.104.200.17*)"
+    ]
+  }
+}

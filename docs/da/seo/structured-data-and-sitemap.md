@@ -89,7 +89,7 @@ API'et ville give `#software`, op mod app'ens egne svar, committet i
 for en skjult eller "fra"-pris). v4 er det aktuelle svar: det har `paymentMethods`
 og `demoAlongside` og sælger Komplet selv. v1 til v3 er ældre svar, bevaret som de
 var, for at bevise, at sitet stadig kan læse et API uden de felter; de regenereres
-ikke (se `CLAUDE.md`, Self-serve).
+ikke (se skillen `qlim8-priser-og-signup`).
 
 ## 3. Indholdet er i HTML'en
 
@@ -118,8 +118,8 @@ af de filbaserede guards kan se den. `scripts/check-cms-copy.mjs` (i
 sitet læser, plus alle CMS-artikler, og fejler på et internt link til en
 ikke-rute eller på alt hvad copy-reglerne i `scripts/lib/salesLed.mjs`
 forbyder: en skrevet pakkepris eller en startpris-formulering ("fra N kr"; et
-pristegn `[[ {pris:key} ]]` er tilladt, se `CLAUDE.md`), et hardkodet signup-
-eller checkout-link, en prøveperiode. Et link til en udgået adresse (en
+pristegn `[[ {pris:key} ]]` er tilladt, se skillen `qlim8-priser-og-signup`), et
+hardkodet signup- eller checkout-link, en prøveperiode. Et link til en udgået adresse (en
 redirect-kilde) er en advarsel og ikke en fejl: det virker stadig, bare et
 hop senere.
 `scripts/check-sales-led.mjs` anvender de samme regler på den bundlede copy i

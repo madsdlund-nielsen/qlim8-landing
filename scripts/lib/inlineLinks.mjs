@@ -12,7 +12,8 @@
 //     answers, one 301 hop later, and the hop costs the link its weight);
 //   - not /integrationer/appelsin;
 //   - not a signup, register or checkout address (the packages API names those,
-//     and they are never typed in copy: CLAUDE.md, "What copy may not say");
+//     and they are never typed in copy: the skill qlim8-priser-og-signup,
+//     "What copy may not say");
 //   - not the .md twin and not with a trailing slash (both are a hop or a
 //     different document);
 //   - not the page the link sits on, where that is known.

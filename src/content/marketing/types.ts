@@ -31,8 +31,9 @@
 //      href into the demo CTA (src/lib/packageView.ts).
 //   6. A price in copy is never typed. A sentence that names one is wrapped in
 //      double square brackets and holds a pris token for the package, monthly
-//      or yearly (syntax and rules: src/lib/priceTokens.ts, CLAUDE.md under
-//      "What copy may not say"); it disappears when the price is unknown.
+//      or yearly (syntax and rules: src/lib/priceTokens.ts, and the skill
+//      qlim8-priser-og-signup, "What copy may not say"); it disappears when the
+//      price is unknown.
 //
 // MarketingNode carries what the CMS must not touch: `sectionOrder` (the order
 // the blocks render in), `highlight` (a featured hub card), `genericFaq`

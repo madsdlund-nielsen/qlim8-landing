@@ -60,7 +60,8 @@ This repository is the **marketing site** (qlim8.com). For the **whole-system ar
 - 📈 Cookieless website analytics (`src/lib/siteEvents.ts`, `app/api/site-events/route.ts`):
   the events, the daily visitor hash and the sources are documented in qlim8-app,
   `docs/en/marketing/website-analytics.md` (🇩🇰 `docs/da/marketing/website-analytics.md`),
-  next to the `/admin` tab that shows them. The short version is in `CLAUDE.md`.
+  next to the `/admin` tab that shows them. The short version is in the skill
+  `qlim8-leads-og-maaling` (`.claude/skills/`).
 
 ## Legal
 
@@ -100,4 +101,5 @@ These are **synced copies**. The canonical, always-current architecture docs liv
 > → `/api/newsletter/signup`, the CMS reads, the packages API, the signup URL the API names, and
 > the "Log ind" link for existing customers. Since October 2026 the pages also read optional copy
 > blocks, fill price tokens from the packages API and answer 301 for retired addresses; see §5
-> of the architecture doc, and "Self-serve" and "Site structure and redirects" in `CLAUDE.md`.
+> of the architecture doc, the skill `qlim8-priser-og-signup` (`.claude/skills/`), and "Site
+> structure and redirects" in `CLAUDE.md`.
